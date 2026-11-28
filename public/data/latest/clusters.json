@@ -1,5 +1,56 @@
 [
   {
+    "cluster_id": "e9b0e8d5a8f91e0c",
+    "topic_label": "U.S. Army Land Leasing Initiative for Power and Data Infrastructure",
+    "event_window_start": "2026-11-28T19:33:40.000Z",
+    "event_window_end": "2026-11-28T19:33:40.000Z",
+    "article_ids": [
+      "art_1795902589993_ctp5o",
+      "art_1795902590533_uz1pa"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T23:29:10.536Z",
+    "updated_at": "2026-11-28T23:29:10.536Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "Infrastructure",
+    "synthesis": "The U.S. Army has initiated a land-use program offering 25-year leases on underutilized sections of nine military bases to private developers. The primary objective is the construction of commercial power generation facilities and collocated data centers to ensure energy security and continuity for military installations during potential public grid failures. Concurrently, a proposed $5 billion private data center project in Prince George's County, Maryland, has entered a development freeze due to local activist opposition and organized protests.",
+    "consensus": [
+      "The U.S. Army opened bidding for 25-year land leases on nine military bases on Nov. 20.",
+      "The Army's goal is to facilitate the construction of commercial power plants and data centers on base property.",
+      "A $5 billion data center project in Prince George's County, Maryland, is currently on hold.",
+      "Local protests and advocacy groups, including Veterans for Public Lands, have campaigned against data center expansion."
+    ],
+    "divergence": [
+      "Fox and Fox-US both emphasize potential 'China-linked' foreign influence and the role of the Party for Socialism and Liberation in the local protests, framing the environmental/land use opposition as a proxy for geopolitical interference.",
+      "The reporting lacks detail on specific base locations or the technical specifications of the power generation requirements mandated by the Army, focusing instead on the narrative of foreign-influenced dissent against infrastructure development."
+    ],
+    "sources": [
+      {
+        "id": "art_1795902589993_ctp5o",
+        "url": "https://www.foxnews.com/us/us-army-courts-data-center-developers-keep-military-bases-powered-potential-grid-outages",
+        "source": "fox",
+        "title": "US Army courts data center developers to keep military bases powered during potential grid outages"
+      },
+      {
+        "id": "art_1795902590533_uz1pa",
+        "url": "https://www.foxnews.com/us/us-army-courts-data-center-developers-keep-military-bases-powered-potential-grid-outages",
+        "source": "fox-us",
+        "title": "US Army courts data center developers to keep military bases powered during potential grid outages"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "d845ee449bf369e0",
     "topic_label": "Israeli Kinetic Strike on MSF Clinical Facility in Gaza City",
     "event_window_start": "2026-11-28T01:55:03.000Z",
@@ -59,52 +110,156 @@
     "model_used": "gemini-3.1-flash-lite"
   },
   {
-    "cluster_id": "23a88dee0ba87f2e",
-    "topic_label": "Israeli Airstrike Targeting Khalil al-Hayya's Family in Gaza",
-    "event_window_start": "2026-11-27T19:53:25.000Z",
-    "event_window_end": "2026-11-27T20:18:45.000Z",
+    "cluster_id": "3d0d6dbbb10c75f3",
+    "topic_label": "Myanmar Military Aerial Bombardment of Civil Infrastructure",
+    "event_window_start": "2026-11-28T15:59:08.000Z",
+    "event_window_end": "2026-11-28T16:53:20.000Z",
     "article_ids": [
-      "art_1795822285940_r5jda",
-      "art_1795822286500_x31vf"
+      "art_1795902591815_22zd0",
+      "art_1795902592405_ypz5w"
     ],
     "source_ids": [
+      "bbc",
       "aljazeera"
     ],
     "article_count": 2,
-    "source_count": 1,
+    "source_count": 2,
     "qualification_status": "qualified",
     "qualification_score": 0.9,
     "primary_geography": null,
     "topic_type": null,
-    "created_at": "2026-11-28T18:10:14.070Z",
-    "updated_at": "2026-11-28T18:10:14.070Z",
-    "region_tag": "middle-east",
-    "severity": "HIGH",
-    "incident_type": "Airstrike / Targeted Killings",
-    "synthesis": "Israeli forces conducted an airstrike in Gaza on Friday, targeting the immediate family of Hamas leader Khalil al-Hayya. While Izzeldeen al-Hayya and other family members survived the strike, the operation resulted in multiple injuries among relatives, including the daughter-in-law of the Hamas leader. This action occurred amidst ongoing Israeli combat operations in the strip, despite the existence of a stated ceasefire agreement. The strike represents a continuation of a multi-year campaign by Israeli forces to target the lineage of Hamas leadership.",
+    "created_at": "2026-11-28T23:29:10.536Z",
+    "updated_at": "2026-11-28T23:29:10.536Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Military Kinetic Operations",
+    "synthesis": "The Myanmar military executed coordinated aerial bombardment missions targeting civilian infrastructure, specifically a wedding venue in Moe Bye village, Shan State, and a school in In Yon village, Magway region. The strikes resulted in at least 41 confirmed civilian fatalities, including children, students, and teachers. The deployment of air assets against non-combatant concentrations constitutes a direct kinetic engagement of civilian targets within the ongoing civil conflict.",
     "consensus": [
-      "An Israeli airstrike occurred in Gaza on Friday.",
-      "The target was the family of Hamas leader Khalil al-Hayya.",
-      "Izzeldeen al-Hayya survived the strike.",
-      "Several family members, including a daughter-in-law, sustained injuries.",
-      "Four of Khalil al-Hayya's sons have been killed by Israeli forces in previous operations between 2008 and 2025."
+      "Myanmar military conducted air strikes in Moe Bye village, Shan State.",
+      "Air strikes resulted in at least 21 deaths at a wedding venue.",
+      "Air strikes conducted in In Yon village, Magway region, killed at least 20 people including students and teachers.",
+      "The Myanmar military government has issued no formal statement regarding these operations."
     ],
     "divergence": [
-      "Al Jazeera includes contextual framing regarding the failure of the year-old ceasefire, whereas the reporting focuses on the survival of the target rather than the tactical success of the weapon impact.",
-      "The provided text fragments are both from Al Jazeera; therefore, there is no cross-syndicate divergence to report, but both articles rely exclusively on claims from Hamas official Basem Naim and Hamas sources for verification of the strike outcome."
+      "BBC explicitly identifies the targets as a 'wedding venue' and 'school' and notes the involvement of the National Unity Government (NUG) in reporting the Magway casualties.",
+      "Al Jazeera emphasizes the presence of children among the 21 fatalities at the wedding venue and frames the event within the broader timeline of the post-2021 civil war.",
+      "BBC reports on the military activity in Mrauk-U, which is omitted by Al Jazeera."
     ],
     "sources": [
       {
-        "id": "art_1795822285940_r5jda",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza"
+        "id": "art_1795902591815_22zd0",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school"
       },
       {
-        "id": "art_1795822286500_x31vf",
-        "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
+        "id": "art_1795902592405_ypz5w",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
         "source": "aljazeera",
-        "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike"
+        "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "648281cd994e4990",
+    "topic_label": "Explosion of Mining Explosives in Asadabad, Afghanistan",
+    "event_window_start": "2026-11-28T12:49:44.000Z",
+    "event_window_end": "2026-11-28T20:41:24.000Z",
+    "article_ids": [
+      "art_1795902600252_3exfm",
+      "art_1795874838964_ftik0"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T23:29:10.536Z",
+    "updated_at": "2026-11-28T23:29:10.536Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Explosive Ordnance Incident",
+    "synthesis": "An explosion occurred in a residential building utilized as a storage facility for commercial mining explosives in Asadabad, Kunar province, Afghanistan. The blast destroyed the structure and impacted the adjacent Shagai Middle School, resulting in the deaths of at least 10 children and injuries to approximately 110 others. Taliban interior ministry officials attribute the event to negligence during the preparation of explosives for rock blasting.",
+    "consensus": [
+      "Explosion occurred on Saturday morning in Asadabad, Kunar province.",
+      "Blast originated from an explosives storage site in a house near Shagai Middle School.",
+      "Casualties include at least 10 dead and approximately 110 injured.",
+      "Materials involved were explosives intended for mining and rock blasting operations.",
+      "Taliban interior ministry has initiated an investigation citing negligence."
+    ],
+    "divergence": [
+      "Al Jazeera describes the material as 'dynamite' while BBC references general 'explosives' for mining.",
+      "Al Jazeera identifies the event as a 'deadly blast' with a focus on the impact on the school, whereas the BBC includes specific attribution to the Taliban interior ministry spokesperson's statement on X regarding 'negligence and carelessness'.",
+      "Al Jazeera omits the specific named neighborhood (Anderseir) provided by the BBC report."
+    ],
+    "sources": [
+      {
+        "id": "art_1795902600252_3exfm",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Afghan school rocked by deadly blast"
+      },
+      {
+        "id": "art_1795874838964_ftik0",
+        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "6b7d3282f7982727",
+    "topic_label": "Controlled detonation of lead azide stockpile at Iowa Army Ammunition Plant",
+    "event_window_start": "2026-11-28T02:50:44.000Z",
+    "event_window_end": "2026-11-28T02:50:44.000Z",
+    "article_ids": [
+      "art_1795842422048_pt1aa",
+      "art_1795842422584_rvmsy"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T09:57:06.399Z",
+    "updated_at": "2026-11-28T09:57:06.399Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "Infrastructure / Environmental Remediation",
+    "synthesis": "On Wednesday, authorities conducted a controlled detonation of a lead azide stockpile located at the Iowa Army Ammunition Plant. EPA Administrator Lee Zeldin reported that four air monitoring stations situated downwind of the detonation site recorded no detectable levels of airborne lead following the event. The operation was classified as a remediation effort to neutralize hazardous materials, with initial environmental data indicating no airborne release of particulate lead.",
+    "consensus": [
+      "A controlled detonation of a lead azide stockpile occurred at the Iowa Army Ammunition Plant on Wednesday.",
+      "The EPA conducted air quality monitoring using four stations positioned downwind of the detonation site.",
+      "Official reports state that all four air monitoring stations returned non-detectable results for airborne lead."
+    ],
+    "divergence": [
+      "The Fox News reporting focuses heavily on the administrative narrative provided by the EPA head rather than independent environmental audit data.",
+      "Both provided articles originate from the same media group, resulting in an echo of the same institutional framing without external verification of the detonation parameters or the stockpile size."
+    ],
+    "sources": [
+      {
+        "id": "art_1795842422048_pt1aa",
+        "url": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa",
+        "source": "fox",
+        "title": "Zeldin touts 'best-case scenario' after massive controlled detonation in Iowa"
+      },
+      {
+        "id": "art_1795842422584_rvmsy",
+        "url": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa",
+        "source": "fox-us",
+        "title": "Zeldin touts 'best-case scenario' after massive controlled detonation in Iowa"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -157,6 +312,107 @@
         "url": "https://www.foxnews.com/us/american-airlines-planes-clip-wings-busy-holiday-travel-weekend-reagan-national-dc",
         "source": "fox-us",
         "title": "American Airlines planes clip wings during busy holiday travel weekend at Reagan National in DC"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "0ff550cef52b27d2",
+    "topic_label": "Seismic Event Near Los Angeles International Airport Disrupting Flight Operations",
+    "event_window_start": "2026-11-28T21:23:30.000Z",
+    "event_window_end": "2026-11-28T21:23:30.000Z",
+    "article_ids": [
+      "art_1795902595246_uirhl",
+      "art_1795902595779_6s5o3"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T23:29:10.536Z",
+    "updated_at": "2026-11-28T23:29:10.536Z",
+    "region_tag": "global",
+    "severity": "MODERATE",
+    "incident_type": "Seismic / Aviation",
+    "synthesis": "A 5.0 magnitude earthquake occurred in proximity to Los Angeles International Airport (LAX) on Saturday morning. The seismic activity forced an active flight operations suspension for at least one aircraft, Delta Air Lines flight 1972, which executed a go-around maneuver and aborted its landing sequence due to the ground displacement. Operations at the facility were physically disrupted, causing personnel to halt maintenance tasks and passengers to evacuate terminal areas as post-Thanksgiving travel volume peaked.",
+    "consensus": [
+      "A 5.0 magnitude earthquake occurred near Los Angeles International Airport.",
+      "Delta Air Lines flight 1972 aborted its landing attempt and performed a go-around during the seismic event.",
+      "The event caused physical disruption to airport ground operations and passenger flow."
+    ],
+    "divergence": [
+      "Fox and Fox-US provided identical reporting, omitting specific structural damage assessments at the airfield.",
+      "Both reports focused on anecdotal social media accounts and traveler emotional states rather than detailed telemetry of ground motion or structural integrity reports from the FAA or airport authority."
+    ],
+    "sources": [
+      {
+        "id": "art_1795902595246_uirhl",
+        "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+        "source": "fox",
+        "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush"
+      },
+      {
+        "id": "art_1795902595779_6s5o3",
+        "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
+        "source": "fox-us",
+        "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "23a88dee0ba87f2e",
+    "topic_label": "Israeli Airstrike Targeting Khalil al-Hayya's Family in Gaza",
+    "event_window_start": "2026-11-27T19:53:25.000Z",
+    "event_window_end": "2026-11-27T20:18:45.000Z",
+    "article_ids": [
+      "art_1795822285940_r5jda",
+      "art_1795822286500_x31vf"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T18:10:14.070Z",
+    "updated_at": "2026-11-28T18:10:14.070Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Airstrike / Targeted Killings",
+    "synthesis": "Israeli forces conducted an airstrike in Gaza on Friday, targeting the immediate family of Hamas leader Khalil al-Hayya. While Izzeldeen al-Hayya and other family members survived the strike, the operation resulted in multiple injuries among relatives, including the daughter-in-law of the Hamas leader. This action occurred amidst ongoing Israeli combat operations in the strip, despite the existence of a stated ceasefire agreement. The strike represents a continuation of a multi-year campaign by Israeli forces to target the lineage of Hamas leadership.",
+    "consensus": [
+      "An Israeli airstrike occurred in Gaza on Friday.",
+      "The target was the family of Hamas leader Khalil al-Hayya.",
+      "Izzeldeen al-Hayya survived the strike.",
+      "Several family members, including a daughter-in-law, sustained injuries.",
+      "Four of Khalil al-Hayya's sons have been killed by Israeli forces in previous operations between 2008 and 2025."
+    ],
+    "divergence": [
+      "Al Jazeera includes contextual framing regarding the failure of the year-old ceasefire, whereas the reporting focuses on the survival of the target rather than the tactical success of the weapon impact.",
+      "The provided text fragments are both from Al Jazeera; therefore, there is no cross-syndicate divergence to report, but both articles rely exclusively on claims from Hamas official Basem Naim and Hamas sources for verification of the strike outcome."
+    ],
+    "sources": [
+      {
+        "id": "art_1795822285940_r5jda",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza"
+      },
+      {
+        "id": "art_1795822286500_x31vf",
+        "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -461,56 +717,6 @@
         "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un?traffic_source=rss",
         "source": "aljazeera",
         "title": "Famine expect to rise due to global conflict, El Nino, warns UN"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "6b7d3282f7982727",
-    "topic_label": "Controlled detonation of lead azide stockpile at Iowa Army Ammunition Plant",
-    "event_window_start": "2026-11-28T02:50:44.000Z",
-    "event_window_end": "2026-11-28T02:50:44.000Z",
-    "article_ids": [
-      "art_1795842422048_pt1aa",
-      "art_1795842422584_rvmsy"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T09:57:06.399Z",
-    "updated_at": "2026-11-28T09:57:06.399Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Infrastructure / Environmental Remediation",
-    "synthesis": "On Wednesday, authorities conducted a controlled detonation of a lead azide stockpile located at the Iowa Army Ammunition Plant. EPA Administrator Lee Zeldin reported that four air monitoring stations situated downwind of the detonation site recorded no detectable levels of airborne lead following the event. The operation was classified as a remediation effort to neutralize hazardous materials, with initial environmental data indicating no airborne release of particulate lead.",
-    "consensus": [
-      "A controlled detonation of a lead azide stockpile occurred at the Iowa Army Ammunition Plant on Wednesday.",
-      "The EPA conducted air quality monitoring using four stations positioned downwind of the detonation site.",
-      "Official reports state that all four air monitoring stations returned non-detectable results for airborne lead."
-    ],
-    "divergence": [
-      "The Fox News reporting focuses heavily on the administrative narrative provided by the EPA head rather than independent environmental audit data.",
-      "Both provided articles originate from the same media group, resulting in an echo of the same institutional framing without external verification of the detonation parameters or the stockpile size."
-    ],
-    "sources": [
-      {
-        "id": "art_1795842422048_pt1aa",
-        "url": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa",
-        "source": "fox",
-        "title": "Zeldin touts 'best-case scenario' after massive controlled detonation in Iowa"
-      },
-      {
-        "id": "art_1795842422584_rvmsy",
-        "url": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa",
-        "source": "fox-us",
-        "title": "Zeldin touts 'best-case scenario' after massive controlled detonation in Iowa"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -14105,262 +14311,5 @@
       }
     ],
     "model_used": "deterministic-fallback"
-  },
-  {
-    "cluster_id": "afa0891611166763",
-    "topic_label": "Physical Assault of Student on Mahoning Valley Community School Bus",
-    "event_window_start": "2026-11-13T18:35:28.000Z",
-    "event_window_end": "2026-11-13T18:35:28.000Z",
-    "article_ids": [
-      "art_1794596260863_6dmsw",
-      "art_1794596261819_2keda"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T16:35:15.458Z",
-    "updated_at": "2026-11-14T16:35:15.458Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Violence / Assault",
-    "synthesis": "On Friday, Nov. 6, a male student engaged in a physical assault against a female 10th-grade student aboard a bus transporting pupils to the Mahoning Valley Community School in Youngstown, Ohio. The kinetic actions included repeated punching, kicking, and the application of a chokehold by the perpetrator. The assault was recorded by an on-board witness and disseminated via social media. The school administration has initiated an investigation into the physical confrontation.",
-    "consensus": [
-      "The event occurred on Friday, Nov. 6.",
-      "A male student physically assaulted a female 10th-grade student on a school bus.",
-      "The assault involved punching, kicking, and a chokehold.",
-      "The event was recorded by another student on the bus and posted to social media.",
-      "Mahoning Valley Community School authorities are conducting an investigation."
-    ],
-    "divergence": [
-      "Fox and Fox-US utilized identical text, providing no divergent framing or conflicting information between the two outlets."
-    ],
-    "sources": [
-      {
-        "id": "art_1794596260863_6dmsw",
-        "url": "https://www.foxnews.com/us/school-investigating-viral-video-10th-grade-girl-punched-chokehold-ohio-school-bus",
-        "source": "fox",
-        "title": "School investigating after viral video shows 10th-grade girl punched, put in chokehold on Ohio school bus"
-      },
-      {
-        "id": "art_1794596261819_2keda",
-        "url": "https://www.foxnews.com/us/school-investigating-viral-video-10th-grade-girl-punched-chokehold-ohio-school-bus",
-        "source": "fox-us",
-        "title": "School investigating after viral video shows 10th-grade girl punched, put in chokehold on Ohio school bus"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "11e9bef15bd1bd66",
-    "topic_label": "US Executive Reorganization and Legislative Opposition Regarding Iran Conflict",
-    "event_window_start": "2026-11-13T18:16:27.000Z",
-    "event_window_end": "2026-11-14T14:00:51.000Z",
-    "article_ids": [
-      "art_1794665502527_x2jk1",
-      "art_1794665503071_19uf2",
-      "art_1794665504658_41dnx",
-      "art_1794596252877_u9xy7",
-      "art_1794596266701_xxwkd"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-politics",
-      "aljazeera"
-    ],
-    "article_count": 5,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T16:35:15.458Z",
-    "updated_at": "2026-11-14T16:35:15.458Z",
-    "region_tag": "global",
-    "severity": "HIGH",
-    "incident_type": "Diplomacy / Military Policy",
-    "synthesis": "President Donald Trump has removed Vice President JD Vance from his role as chief negotiator in diplomatic discussions with Iran, mandating a pivot toward domestic corruption investigations. This executive action follows the commencement of US-Israel military hostilities against Iran on February 28. Simultaneously, members of the US House of Representatives are coordinating a War Powers resolution to constrain these ongoing military operations, while Democratic Senator Chris Van Hollen has proposed utilizing federal government shutdown threats as leverage to compel the termination of the war. In Tehran, the government has responded to the heightened state of conflict by hosting a large-scale public funeral for historical war casualties accompanied by a demonstration of domestic missile inventory.",
-    "consensus": [
-      "President Trump has removed JD Vance from negotiations with Iran.",
-      "US military operations against Iran began on February 28.",
-      "US lawmakers are actively seeking to pass a War Powers resolution to curb the executive branch's military authority in the conflict.",
-      "Iran has held a public display of missile capabilities during a state-sponsored commemorative event in Tehran."
-    ],
-    "divergence": [
-      "Fox News frames the legislative opposition as a breakdown in administrative unity and internal Republican friction.",
-      "Al Jazeera focuses on the geopolitical implications of the personnel shift, framing Vance as a 'pragmatic' actor whose removal increases risk of total war.",
-      "Fox reporting explicitly links the personnel change to the midterms, a detail absent in international coverage.",
-      "Al Jazeera exclusively covers the Iranian domestic response (the missile display) to the ongoing US-led military pressure."
-    ],
-    "sources": [
-      {
-        "id": "art_1794665502527_x2jk1",
-        "url": "https://www.foxnews.com/politics/anti-trump-republican-courts-other-defectors-house-weighs-another-vote-against-iran-war",
-        "source": "fox",
-        "title": "Anti-Trump Republican courts other defectors as House weighs another vote against Iran war"
-      },
-      {
-        "id": "art_1794665503071_19uf2",
-        "url": "https://www.foxnews.com/politics/anti-trump-republican-courts-other-defectors-house-weighs-another-vote-against-iran-war",
-        "source": "fox-politics",
-        "title": "Anti-Trump Republican courts other defectors as House weighs another vote against Iran war"
-      },
-      {
-        "id": "art_1794665504658_41dnx",
-        "url": "https://www.aljazeera.com/news/2026/11/14/how-does-iran-view-shift-in-us-approach-after-vance-ordered-away?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "How does Iran view shift in US approach after JD Vance ordered away?"
-      },
-      {
-        "id": "art_1794596252877_u9xy7",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/13/iran-honours-fallen-soldiers-in-iran-iraq-war-with-missile-display?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iran honours fallen soldiers in Iran-Iraq war with missile display"
-      },
-      {
-        "id": "art_1794596266701_xxwkd",
-        "url": "https://www.foxnews.com/media/chris-van-hollen-floats-using-government-shutdown-threat-force-trump-end-iran-war",
-        "source": "fox",
-        "title": "Chris Van Hollen floats using government shutdown threat to force Trump to end Iran war"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "c20a352a5f93f233",
-    "topic_label": "Houthi Armed Interdiction on Taiz Medical Transit and Ongoing Israeli Gaza Blockade Restrictions",
-    "event_window_start": "2026-11-13T18:28:03.000Z",
-    "event_window_end": "2026-11-14T06:17:27.000Z",
-    "article_ids": [
-      "art_1794640053907_yf1ln",
-      "art_1794640062211_vs1do",
-      "art_1794615884477_5wprn",
-      "art_1794596262879_6x4le"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "guardian"
-    ],
-    "article_count": 4,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T16:35:15.458Z",
-    "updated_at": "2026-11-14T16:35:15.458Z",
-    "region_tag": "middle-east",
-    "severity": "HIGH",
-    "incident_type": "Armed Conflict / Humanitarian Blockade",
-    "synthesis": "Houthi armed forces targeted a civilian vehicle navigating mountain bypass routes in Jabal Sabir, Taiz, preventing the emergency transport of a critically ill infant, Gaza Ali Abdulmughni al-Shaqab, who subsequently died. In Gaza, physical border controls and import restrictions enforced by Israel continue to block vital humanitarian supplies, including winter shelter gear during severe storms and specialized medical hardware such as facial burn masks for pediatric patients. Concurrently, Israeli political candidate Gadi Eisenkot publicly denounced Prime Minister Benjamin Netanyahu for delegitimizing Arab-Israeli lawmakers following election results where Ra'am and the Joint List secured 19 Knesset seats.",
-    "consensus": [
-      "Houthi forces interdicted a civilian vehicle carrying a sick infant along mountain roads near Jabal Sabir in Taiz, Yemen.",
-      "An infant identified as Gaza Ali Abdulmughni al-Shaqab died after emergency medical access was impeded.",
-      "Israeli border restrictions limited the entry of winterization aid and medical supplies into Gaza, including treatment masks for pediatric burn victims.",
-      "The Arab-majority Ra'am and Joint List factions won 19 combined seats in the Israeli parliament."
-    ],
-    "divergence": [
-      "Al Jazeera centers its reporting on physical human casualties and medical deprivation resulting from the Houthi siege of Taiz and Israeli border restrictions in Gaza.",
-      "The Guardian frames the region's events through domestic Israeli political rivalry, focusing on Gadi Eisenkot's condemnation of Netanyahu's rhetoric toward Arab-Israeli parliamentarians."
-    ],
-    "sources": [
-      {
-        "id": "art_1794640053907_yf1ln",
-        "url": "https://www.aljazeera.com/news/2026/11/14/siege-fuels-disease-fears-in-yemens-besieged-taiz?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Siege fuels disease fears in Yemen’s Taiz"
-      },
-      {
-        "id": "art_1794640062211_vs1do",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_un-israeli-policies-worsened-gaza-storms-impact-131126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "UN says Israeli policies worsened deadly impact of Gaza winter storm"
-      },
-      {
-        "id": "art_1794615884477_5wprn",
-        "url": "https://www.theguardian.com/world/2026/nov/13/eisenkot-accuses-netanyahu-of-racist-campaign-against-israels-arab-minority",
-        "source": "guardian",
-        "title": "Eisenkot accuses Netanyahu of ‘racist’ campaign against Israel’s Arab minority"
-      },
-      {
-        "id": "art_1794596262879_6x4le",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/13/israel-bars-supplies-needed-to-treat-six-year-old-gaza-burn-victim?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israel bars supplies needed to treat six-year-old Gaza burn victim"
-      }
-    ],
-    "model_used": "gemini-3.5-flash"
-  },
-  {
-    "cluster_id": "c8420d3d694031c3",
-    "topic_label": "Unidentified Drone Incursion at RAF Lakenheath",
-    "event_window_start": "2026-11-13T18:43:45.000Z",
-    "event_window_end": "2026-11-13T22:31:05.000Z",
-    "article_ids": [
-      "art_1794615872568_emtv5",
-      "art_1794596250540_hwww3",
-      "art_1794596251071_dhqzi",
-      "art_1794596259108_93nvo"
-    ],
-    "source_ids": [
-      "guardian",
-      "defensenews"
-    ],
-    "article_count": 4,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T16:35:15.458Z",
-    "updated_at": "2026-11-14T16:35:15.458Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Aviation / Security Breach",
-    "synthesis": "On Friday night, unidentified unmanned aerial systems (UAS) conducted an unauthorized flight operation over RAF Lakenheath, a US Air Force installation in the United Kingdom. Local siren alerts were activated in response to the breach. US Air Force officials confirmed the presence of the drones but stated that no personnel, aviation assets, or physical infrastructure sustained damage during the event.",
-    "consensus": [
-      "Unidentified drones were present over RAF Lakenheath on Friday night.",
-      "Airbase sirens were activated during the incursion.",
-      "The US Air Force confirmed no damage to personnel, aircraft, or infrastructure.",
-      "US and UK authorities are coordinating on the security response."
-    ],
-    "divergence": [
-      "The Guardian frames the event as a localized security response while omitting technical details regarding drone capabilities or attribution.",
-      "DefenseNews articles covering RAF Lakenheath are absent, as the outlet focuses on unrelated industry marketing for counter-drone technologies (EAGLS) and unrelated strategic force design policy documents.",
-      "The Guardian relies on official US military statements, sanitizing the breach as 'suspected unauthorised drone activity' rather than detailing potential surveillance or reconnaissance threats."
-    ],
-    "sources": [
-      {
-        "id": "art_1794615872568_emtv5",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/13/us-air-force-responds-to-suspected-drone-activity-at-raf-lakenheath",
-        "source": "guardian",
-        "title": "US Air Force responds to suspected drone activity at RAF Lakenheath"
-      },
-      {
-        "id": "art_1794596250540_hwww3",
-        "url": "https://www.defensenews.com/video/2026/11/13/drones-incoming-new-innovations-on-offer-in-uas-tech-defense-news-weekly-full-episode-11-10-26/",
-        "source": "defensenews",
-        "title": "Drones incoming! New innovations on offer in UAS tech | Defense News Weekly Full Episode 11.10.26"
-      },
-      {
-        "id": "art_1794596251071_dhqzi",
-        "url": "https://www.defensenews.com/video/2026/11/13/inside-msis-next-generation-of-counter-drone-defense/",
-        "source": "defensenews",
-        "title": "Inside MSI’s Next Generation of Counter-Drone Defense"
-      },
-      {
-        "id": "art_1794596259108_93nvo",
-        "url": "https://www.defensenews.com/air/2026/11/13/us-air-force-adopts-new-force-design-focusing-on-sensors-and-autonomy/",
-        "source": "defensenews",
-        "title": "US Air Force adopts new Force Design focusing on sensors and autonomy"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
   }
 ]
