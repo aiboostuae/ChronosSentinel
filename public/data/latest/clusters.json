@@ -1,42 +1,48 @@
 [
   {
-    "cluster_id": "b79fde9b04920c56",
-    "topic_label": "Israeli Airstrikes on Gaza City Clinic and Residential Targets",
-    "event_window_start": "2026-11-27T19:53:25.000Z",
-    "event_window_end": "2026-11-28T03:45:58.000Z",
+    "cluster_id": "d845ee449bf369e0",
+    "topic_label": "Israeli Kinetic Strike on MSF Clinical Facility in Gaza City",
+    "event_window_start": "2026-11-28T01:55:03.000Z",
+    "event_window_end": "2026-11-28T10:34:58.000Z",
     "article_ids": [
+      "art_1795874830494_cpwrx",
       "art_1795842414521_s0ojs",
-      "art_1795842415096_90h8u",
-      "art_1795822285940_r5jda",
-      "art_1795822286500_x31vf"
+      "art_1795842415096_90h8u"
     ],
     "source_ids": [
+      "bbc",
       "aljazeera"
     ],
-    "article_count": 4,
-    "source_count": 1,
+    "article_count": 3,
+    "source_count": 2,
     "qualification_status": "qualified",
     "qualification_score": 0.9,
     "primary_geography": null,
     "topic_type": null,
-    "created_at": "2026-11-28T09:57:06.399Z",
-    "updated_at": "2026-11-28T09:57:06.399Z",
-    "region_tag": "middle-east",
-    "severity": "HIGH",
-    "incident_type": "Military / Kinetic Strike",
-    "synthesis": "Israeli forces conducted kinetic aerial strikes in Gaza City resulting in the deaths of two humanitarian personnel at a Doctors Without Borders (MSF) clinic and a separate strike targeting the family of Hamas leader Khalil al-Hayya. MSF reports the clinic was explicitly marked and coordinates were pre-registered with the Israeli military; the Israel Defense Forces (IDF) alleges the deceased were combatants without presenting public evidence. Concurrently, an airstrike targeted the residence of Izzeldeen al-Hayya, resulting in injuries to relatives. These events occurred within a broader context of ongoing hostilities despite stated ceasefire agreements.",
+    "created_at": "2026-11-28T18:10:14.070Z",
+    "updated_at": "2026-11-28T18:10:14.070Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Kinetic Strike",
+    "synthesis": "An Israeli military kinetic strike resulted in the destruction of a Médecins Sans Frontières (MSF) clinical facility in Gaza City, causing the deaths of two MSF personnel identified by the organization as watchmen. The IDF confirmed the strike execution, justifying the kinetic action by characterizing the deceased individuals as Hamas operatives acting in a security capacity; the military asserted the facility itself was not the intended target of destruction. MSF maintains the facility was clearly marked and its precise coordinates had been formally communicated to the Israeli military command.",
     "consensus": [
-      "Two MSF watchmen were killed in an Israeli strike on a clinic in Gaza City.",
-      "MSF confirmed the clinic location and branding were communicated to Israeli military authorities.",
-      "An airstrike targeted the residence of Izzeldeen al-Hayya, the son of Hamas leader Khalil al-Hayya, resulting in injuries to family members.",
-      "The Israeli military issued a statement claiming the deceased MSF workers were Hamas combatants."
+      "Two MSF personnel were killed in an Israeli military strike in Gaza City.",
+      "The MSF clinic location was known to the Israeli military prior to the strike.",
+      "The total number of MSF staff killed in Gaza has reached 17.",
+      "The Israeli military confirms they carried out the strike."
     ],
     "divergence": [
-      "Al Jazeera emphasizes the humanitarian status and clearly marked nature of the clinic to highlight a violation of protected status.",
-      "Israeli military narrative labels the casualties as combatants to justify the strike and mitigate claims regarding the targeting of humanitarian infrastructure.",
-      "Reporting on the al-Hayya strike focuses on the survivability of the target compared to the high casualty rate of his predecessors to illustrate the attrition of his family line."
+      "The IDF characterizes the deceased as Hamas operatives, while MSF identifies them as clinical watchmen.",
+      "The IDF claims the strike did not damage medical infrastructure, whereas MSF labels the event a direct hit on one of their clinics.",
+      "BBC frames the event through the lens of international condemnation and statements from the WHO, while Al Jazeera emphasizes the failure of deconfliction mechanisms and explicit organizational culpability."
     ],
     "sources": [
+      {
+        "id": "art_1795874830494_cpwrx",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
+      },
       {
         "id": "art_1795842414521_s0ojs",
         "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
@@ -48,7 +54,46 @@
         "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
         "source": "aljazeera",
         "title": "Israel kills two MSF staff in targeted strike on Gaza clinic"
-      },
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "23a88dee0ba87f2e",
+    "topic_label": "Israeli Airstrike Targeting Khalil al-Hayya's Family in Gaza",
+    "event_window_start": "2026-11-27T19:53:25.000Z",
+    "event_window_end": "2026-11-27T20:18:45.000Z",
+    "article_ids": [
+      "art_1795822285940_r5jda",
+      "art_1795822286500_x31vf"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T18:10:14.070Z",
+    "updated_at": "2026-11-28T18:10:14.070Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Airstrike / Targeted Killings",
+    "synthesis": "Israeli forces conducted an airstrike in Gaza on Friday, targeting the immediate family of Hamas leader Khalil al-Hayya. While Izzeldeen al-Hayya and other family members survived the strike, the operation resulted in multiple injuries among relatives, including the daughter-in-law of the Hamas leader. This action occurred amidst ongoing Israeli combat operations in the strip, despite the existence of a stated ceasefire agreement. The strike represents a continuation of a multi-year campaign by Israeli forces to target the lineage of Hamas leadership.",
+    "consensus": [
+      "An Israeli airstrike occurred in Gaza on Friday.",
+      "The target was the family of Hamas leader Khalil al-Hayya.",
+      "Izzeldeen al-Hayya survived the strike.",
+      "Several family members, including a daughter-in-law, sustained injuries.",
+      "Four of Khalil al-Hayya's sons have been killed by Israeli forces in previous operations between 2008 and 2025."
+    ],
+    "divergence": [
+      "Al Jazeera includes contextual framing regarding the failure of the year-old ceasefire, whereas the reporting focuses on the survival of the target rather than the tactical success of the weapon impact.",
+      "The provided text fragments are both from Al Jazeera; therefore, there is no cross-syndicate divergence to report, but both articles rely exclusively on claims from Hamas official Basem Naim and Hamas sources for verification of the strike outcome."
+    ],
+    "sources": [
       {
         "id": "art_1795822285940_r5jda",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
@@ -112,6 +157,185 @@
         "url": "https://www.foxnews.com/us/american-airlines-planes-clip-wings-busy-holiday-travel-weekend-reagan-national-dc",
         "source": "fox-us",
         "title": "American Airlines planes clip wings during busy holiday travel weekend at Reagan National in DC"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "5e5afb7b31d4d317",
+    "topic_label": "Commissioning of Nuclear-Powered Submarine Perm",
+    "event_window_start": "2026-11-27T20:39:57.000Z",
+    "event_window_end": "2026-11-28T13:32:51.000Z",
+    "article_ids": [
+      "art_1795874829902_lgu4a",
+      "art_1795874833189_zuqc2",
+      "art_1795822285383_2c9s0"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox"
+    ],
+    "article_count": 3,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T18:10:14.070Z",
+    "updated_at": "2026-11-28T18:10:14.070Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Military Infrastructure",
+    "synthesis": "The Russian Federation has formally commissioned the nuclear-powered submarine 'Perm' at the Sevmash shipyard in Severodvinsk. Russian state officials report the vessel is equipped with Zircon hypersonic missiles, a platform intended to serve as a component of their nuclear deterrent. Vladimir Putin announced state plans to expand the fleet with at least five additional nuclear-powered vessels by the year 2030, citing the tactical necessity of covert underwater retaliatory strike capabilities.",
+    "consensus": [
+      "The Perm nuclear-powered submarine was formally commissioned at the Sevmash shipyard in Severodvinsk.",
+      "Russian President Vladimir Putin presided over the flag-raising ceremony.",
+      "The Russian government publicly stated an objective to add five additional nuclear-powered submarines to the naval fleet by 2030."
+    ],
+    "divergence": [
+      "Al Jazeera reports the inclusion of Zircon hypersonic missiles as a capability of the submarine, citing Russian government claims; this technical specification is not independently verified by external third-party naval intelligence.",
+      "Fox News excludes coverage of the submarine commissioning entirely, focusing exclusively on political rhetoric between the leaders of Ukraine, Russia, and the United States."
+    ],
+    "sources": [
+      {
+        "id": "art_1795874829902_lgu4a",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Putin unveils new nuclear submarine"
+      },
+      {
+        "id": "art_1795874833189_zuqc2",
+        "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "source": "fox",
+        "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'"
+      },
+      {
+        "id": "art_1795822285383_2c9s0",
+        "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "f62552ed9739b85f",
+    "topic_label": "Taiwan Local Elections and Nuclear Policy Referendum",
+    "event_window_start": "2026-11-27T23:09:04.000Z",
+    "event_window_end": "2026-11-28T12:36:19.000Z",
+    "article_ids": [
+      "art_1795874840002_d1cjv",
+      "art_1795842424803_bndpn",
+      "art_1795822284788_5offn"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 3,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T18:10:14.070Z",
+    "updated_at": "2026-11-28T18:10:14.070Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Political / Electoral",
+    "synthesis": "On Saturday, voters in Taiwan participated in local elections to fill approximately 11,000 government positions across 22 cities and counties, including the mayoral seat of Taipei. Concurrently, a referendum was held regarding the potential reactivation of nuclear power infrastructure to address energy demands for the domestic semiconductor industry. Incumbent KMT candidate Chiang Wan-an secured reelection in Taipei, while the DPP maintained significant representation in other key municipalities. The process occurred within the context of ongoing territorial claims by the People's Republic of China.",
+    "consensus": [
+      "Local elections took place across Taiwan on Saturday for approximately 11,000 municipal and county-level positions.",
+      "A referendum on nuclear power policy was conducted alongside the elections.",
+      "KMT incumbent Chiang Wan-an won the mayoral race for Taipei.",
+      "The DPP secured wins in major cities including Taichung, Tainan, and Kaohsiung."
+    ],
+    "divergence": [
+      "Al Jazeera frames the election results through the lens of potential future cross-strait tensions and the strategic importance of the energy sector for the semiconductor industry.",
+      "Al Jazeera highlights the KMT's role in initiating the nuclear referendum, emphasizing the policy shift away from the current administration's 'nuclear-free homeland' stance."
+    ],
+    "sources": [
+      {
+        "id": "art_1795874840002_d1cjv",
+        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Taiwan opposition party wins re-election in Taipei mayoral race"
+      },
+      {
+        "id": "art_1795842424803_bndpn",
+        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Taiwan votes in local elections to choose mayors, other leaders"
+      },
+      {
+        "id": "art_1795822284788_5offn",
+        "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "b79fde9b04920c56",
+    "topic_label": "Israeli Airstrikes on Gaza City Clinic and Residential Targets",
+    "event_window_start": "2026-11-27T19:53:25.000Z",
+    "event_window_end": "2026-11-28T03:45:58.000Z",
+    "article_ids": [
+      "art_1795842414521_s0ojs",
+      "art_1795842415096_90h8u",
+      "art_1795822285940_r5jda",
+      "art_1795822286500_x31vf"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 4,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-28T09:57:06.399Z",
+    "updated_at": "2026-11-28T09:57:06.399Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Military / Kinetic Strike",
+    "synthesis": "Israeli forces conducted kinetic aerial strikes in Gaza City resulting in the deaths of two humanitarian personnel at a Doctors Without Borders (MSF) clinic and a separate strike targeting the family of Hamas leader Khalil al-Hayya. MSF reports the clinic was explicitly marked and coordinates were pre-registered with the Israeli military; the Israel Defense Forces (IDF) alleges the deceased were combatants without presenting public evidence. Concurrently, an airstrike targeted the residence of Izzeldeen al-Hayya, resulting in injuries to relatives. These events occurred within a broader context of ongoing hostilities despite stated ceasefire agreements.",
+    "consensus": [
+      "Two MSF watchmen were killed in an Israeli strike on a clinic in Gaza City.",
+      "MSF confirmed the clinic location and branding were communicated to Israeli military authorities.",
+      "An airstrike targeted the residence of Izzeldeen al-Hayya, the son of Hamas leader Khalil al-Hayya, resulting in injuries to family members.",
+      "The Israeli military issued a statement claiming the deceased MSF workers were Hamas combatants."
+    ],
+    "divergence": [
+      "Al Jazeera emphasizes the humanitarian status and clearly marked nature of the clinic to highlight a violation of protected status.",
+      "Israeli military narrative labels the casualties as combatants to justify the strike and mitigate claims regarding the targeting of humanitarian infrastructure.",
+      "Reporting on the al-Hayya strike focuses on the survivability of the target compared to the high casualty rate of his predecessors to illustrate the attrition of his family line."
+    ],
+    "sources": [
+      {
+        "id": "art_1795842414521_s0ojs",
+        "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff"
+      },
+      {
+        "id": "art_1795842415096_90h8u",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel kills two MSF staff in targeted strike on Gaza clinic"
+      },
+      {
+        "id": "art_1795822285940_r5jda",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza"
+      },
+      {
+        "id": "art_1795822286500_x31vf",
+        "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -14135,413 +14359,6 @@
         "url": "https://www.defensenews.com/air/2026/11/13/us-air-force-adopts-new-force-design-focusing-on-sensors-and-autonomy/",
         "source": "defensenews",
         "title": "US Air Force adopts new Force Design focusing on sensors and autonomy"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "a76b08f4a2b9bdcf",
-    "topic_label": "US Federal Aviation Administration Nationwide Ground Stop and Telecommunications Failure",
-    "event_window_start": "2026-11-13T10:11:39.000Z",
-    "event_window_end": "2026-11-14T06:19:04.000Z",
-    "article_ids": [
-      "art_1794640053344_cum7i",
-      "art_1794640058545_73ddv",
-      "art_1794640059621_0g3qe",
-      "art_1794640063346_h3v1j",
-      "art_1794640064479_uaq4m",
-      "art_1794615873787_w3el7",
-      "art_1794615876300_e3wys",
-      "art_1794615878187_z518b",
-      "art_1794615882616_82d0o",
-      "art_1794570291296_hfnvo",
-      "art_1794570294216_4eic4"
-    ],
-    "source_ids": [
-      "guardian",
-      "aljazeera",
-      "bbc",
-      "fox"
-    ],
-    "article_count": 11,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T09:59:10.558Z",
-    "updated_at": "2026-11-14T09:59:10.558Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Aviation Infrastructure Failure",
-    "synthesis": "A critical telecommunications failure within the United States air traffic control system forced the Federal Aviation Administration (FAA) to execute a nationwide ground stop for all departing flights. The interruption, lasting over four hours, impacted all 22 regional air traffic control centers, resulting in approximately 8,500 flight delays and nearly 8,000 cancellations on the primary day of the event, with cascading effects extending into subsequent days at international transit hubs including Sydney and Melbourne. Federal authorities confirmed the cessation of operations was prompted by internal system instability rather than external kinetic or cyber-attack vectors, though the outage represents the largest disruption to US civilian aviation since 2001.",
-    "consensus": [
-      "A nationwide ground stop was issued by the FAA on Friday at 3:54pm EST.",
-      "The outage affected all 22 regional air traffic control centers in the United States.",
-      "The ground stop lasted for approximately four to five hours.",
-      "Operations were halted to address a telecommunications infrastructure failure.",
-      "No evidence of external cyber-attack or malicious interference reported by DHS.",
-      "International travel, specifically flights originating from Australia, experienced delays and groundings due to the US arrival restriction."
-    ],
-    "divergence": [
-      "The Guardian frames the event in relation to a separate Microsoft global software outage, conflating two distinct operational failures in their coverage.",
-      "The BBC emphasizes the age and obsolescence of the air traffic control system as the primary cause, citing specific political commentary from government officials that is not corroborated by technical documentation in other sources.",
-      "Al Jazeera focuses on the scale of passenger impact, noting discrepancy in total cancellation/delay figures compared to the data reported by the BBC.",
-      "The Guardian omits specific flight counts, focusing instead on the economic impact for Australian small businesses."
-    ],
-    "sources": [
-      {
-        "id": "art_1794640053344_cum7i",
-        "url": "https://www.theguardian.com/australia-news/2026/nov/14/microsoft-deeply-sorry-for-global-disruption-that-could-have-billion-dollar-impact-on-australia",
-        "source": "guardian",
-        "title": "Microsoft ‘deeply sorry’ for global outage that could have billion-dollar impact on Australia"
-      },
-      {
-        "id": "art_1794640058545_73ddv",
-        "url": "https://www.aljazeera.com/news/2026/11/14/faa-ground-stop-disrupts-nba-nhl-and-college-football-weekend-travel?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US lifts ground stop, but passengers face second day of flight disruption"
-      },
-      {
-        "id": "art_1794640059621_0g3qe",
-        "url": "https://www.theguardian.com/australia-news/2026/nov/14/us-bound-flights-out-of-australia-grounded-as-telecommunications-outage-affects-american-travel",
-        "source": "guardian",
-        "title": "US-bound flights out of Australia delayed after telecommunications outage grounded American planes"
-      },
-      {
-        "id": "art_1794640063346_h3v1j",
-        "url": "https://www.bbc.co.uk/news/articles/cqx2wyvyr3zzo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "What we know about the longest ground stop since 9/11"
-      },
-      {
-        "id": "art_1794640064479_uaq4m",
-        "url": "https://www.aljazeera.com/news/2026/11/14/faa-ground-stop-lifted-why-were-us-flights-grounded-and-whats-next?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "FAA ground stop lifted: Why were US flights grounded, and what’s next?"
-      },
-      {
-        "id": "art_1794615873787_w3el7",
-        "url": "https://www.theguardian.com/world/2026/nov/13/faa-nationwide-ground-stop-flights",
-        "source": "guardian",
-        "title": "Nationwide FAA ground stop: nearly 11,000 flights delayed or canceled at airports across the US"
-      },
-      {
-        "id": "art_1794615876300_e3wys",
-        "url": "https://www.theguardian.com/world/2026/nov/13/faa-ground-stop-flights-explained",
-        "source": "guardian",
-        "title": "What to know about the rare nationwide ground stop issued by the FAA"
-      },
-      {
-        "id": "art_1794615878187_z518b",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/13/faa-grounds-all-fights-across-the-us-over-telecommunication?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "FAA grounds all fights across the US over ‘telecommunication outage’"
-      },
-      {
-        "id": "art_1794615882616_82d0o",
-        "url": "https://www.foxnews.com/outkick-sports/faa-ground-stop-leaves-college-football-teams-stranded-eve-crucial-saturday-showdowns",
-        "source": "fox",
-        "title": "FAA ground stop leaves College Football teams stranded on eve of crucial Saturday showdowns"
-      },
-      {
-        "id": "art_1794570291296_hfnvo",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg238zrnm5o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "What we know about the global Microsoft outage"
-      },
-      {
-        "id": "art_1794570294216_4eic4",
-        "url": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-hits-nhs-hospitals-gps-schools-and-police-across-uk",
-        "source": "guardian",
-        "title": "Microsoft outage hits hospitals, GPs, schools and police across UK"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "79a72adb5fc2cb26",
-    "topic_label": "Geopolitical and Regional Kinetic Tensions",
-    "event_window_start": "2026-11-13T10:26:22.000Z",
-    "event_window_end": "2026-11-14T06:17:27.000Z",
-    "article_ids": [
-      "art_1794640053907_yf1ln",
-      "art_1794640062211_vs1do",
-      "art_1794615884477_5wprn",
-      "art_1794596252877_u9xy7",
-      "art_1794596255855_jyo4i",
-      "art_1794596256385_0cyz0",
-      "art_1794596257806_4aprt",
-      "art_1794596258513_zcr95",
-      "art_1794596262879_6x4le",
-      "art_1794596266701_xxwkd",
-      "art_1794570290365_hwejk",
-      "art_1794570293687_87w7z"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "guardian",
-      "bbc",
-      "fox"
-    ],
-    "article_count": 12,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T09:59:10.558Z",
-    "updated_at": "2026-11-14T09:59:10.558Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Multi-regional Conflict / Military Mobilization",
-    "synthesis": "Multiple disparate kinetic and political events are occurring simultaneously: Houthi forces are maintaining a siege on Taiz, Yemen, resulting in the obstruction of medical transport and infant mortality; severe weather in Gaza has exacerbated humanitarian conditions, with UN reports citing Israeli aid restrictions as a contributing factor to civilian casualties; Iran is conducting state-sponsored public missile displays during military ceremonies in Tehran; and the United States legislature is maneuvering to modify the Fiscal Year 2027 National Defense Authorization Act regarding military integration with Israel and large-scale defense spending packages.",
-    "consensus": [
-      "Houthi forces are actively restricting movement in Taiz, Yemen, leading to civilian fatalities.",
-      "UN officials report that Israeli aid policies have intensified the impact of natural disasters on the Gaza population.",
-      "Iran has held public military ceremonies featuring a display of missile systems.",
-      "The US House and Senate are currently engaged in legislative debates concerning the $1.15 trillion Fiscal Year 2027 National Defense Authorization Act."
-    ],
-    "divergence": [
-      "Al Jazeera frames the Taiz event as a humanitarian siege, while focusing on Israeli policy as the primary causal factor for Gaza's storm-related casualties.",
-      "The Guardian focuses on the internal Israeli political rhetoric between Gadi Eisenkot and Benjamin Netanyahu, omitting kinetic military activity in favor of domestic political discourse.",
-      "Al Jazeera’s report on Iran frames the missile display as a commemorative event for the Iran-Iraq war, while omitting details on the specific missile models or launch capabilities displayed.",
-      "The report on US defense spending introduces speculative or proprietary data regarding a 'Trump-class' battleship and 'Golden Dome' shield, which are not currently corroborated by standardized international defense registry metrics."
-    ],
-    "sources": [
-      {
-        "id": "art_1794640053907_yf1ln",
-        "url": "https://www.aljazeera.com/news/2026/11/14/siege-fuels-disease-fears-in-yemens-besieged-taiz?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Siege fuels disease fears in Yemen’s Taiz"
-      },
-      {
-        "id": "art_1794640062211_vs1do",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_un-israeli-policies-worsened-gaza-storms-impact-131126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "UN says Israeli policies worsened deadly impact of Gaza winter storm"
-      },
-      {
-        "id": "art_1794615884477_5wprn",
-        "url": "https://www.theguardian.com/world/2026/nov/13/eisenkot-accuses-netanyahu-of-racist-campaign-against-israels-arab-minority",
-        "source": "guardian",
-        "title": "Eisenkot accuses Netanyahu of ‘racist’ campaign against Israel’s Arab minority"
-      },
-      {
-        "id": "art_1794596252877_u9xy7",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/13/iran-honours-fallen-soldiers-in-iran-iraq-war-with-missile-display?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iran honours fallen soldiers in Iran-Iraq war with missile display"
-      },
-      {
-        "id": "art_1794596255855_jyo4i",
-        "url": "https://www.aljazeera.com/news/2026/11/13/will-democrats-try-to-strip-us-israel-initiative-from-pentagon-funding?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Will Democrats try to strip US-Israel initiative from Pentagon funding?"
-      },
-      {
-        "id": "art_1794596256385_0cyz0",
-        "url": "https://www.aljazeera.com/news/2026/11/13/can-netanyahu-launch-a-strike-on-iran-before-he-leaves?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Can Netanyahu launch a strike on Iran before he leaves?"
-      },
-      {
-        "id": "art_1794596257806_4aprt",
-        "url": "https://www.theguardian.com/world/2026/nov/13/iran-us-radar-bahrain-sirik-hormuz",
-        "source": "guardian",
-        "title": "Iran says it targeted US military radar in Bahrain in retaliatory strike"
-      },
-      {
-        "id": "art_1794596258513_zcr95",
-        "url": "https://www.bbc.co.uk/news/articles/cm75261e3pdko?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "UN watchdog 'increasingly concerned' over uninspected Iran nuclear site"
-      },
-      {
-        "id": "art_1794596262879_6x4le",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/13/israel-bars-supplies-needed-to-treat-six-year-old-gaza-burn-victim?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israel bars supplies needed to treat six-year-old Gaza burn victim"
-      },
-      {
-        "id": "art_1794596266701_xxwkd",
-        "url": "https://www.foxnews.com/media/chris-van-hollen-floats-using-government-shutdown-threat-force-trump-end-iran-war",
-        "source": "fox",
-        "title": "Chris Van Hollen floats using government shutdown threat to force Trump to end Iran war"
-      },
-      {
-        "id": "art_1794570290365_hwejk",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/13/13-11-reported-resul-serdar-iran-basij?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iran threatens unlimited response over Strait of Hormuz after US attack"
-      },
-      {
-        "id": "art_1794570293687_87w7z",
-        "url": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Why is Trump saying ‘no deal necessary’ with Iran as he sidelines JD Vance?"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "98323a320afb8fc2",
-    "topic_label": "Russian drone strike on Kyiv hospital and Ukrainian drone saturation attack on Russian territory",
-    "event_window_start": "2026-11-13T10:11:38.000Z",
-    "event_window_end": "2026-11-14T06:39:09.000Z",
-    "article_ids": [
-      "art_1794640051379_laiu0",
-      "art_1794570281818_2vrg2",
-      "art_1794570284560_b648q",
-      "art_1794570294762_uyatl"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "guardian"
-    ],
-    "article_count": 4,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T09:59:10.558Z",
-    "updated_at": "2026-11-14T09:59:10.558Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Ballistic / Infrastructure",
-    "synthesis": "Russian forces conducted a kinetic strike on the National Institute of Traumatology and Orthopedics in central Kyiv using a drone, resulting in structural damage and injuries. Simultaneously, Ukrainian forces launched a saturation drone operation involving approximately 1,200 units targeting Russian industrial infrastructure and oil facilities across 15 regions, resulting in four civilian deaths in Volgograd. These physical engagements occurred alongside trilateral diplomatic discussions in Abu Dhabi and EU leadership meetings in Dublin regarding winter support and potential negotiations.",
-    "consensus": [
-      "A drone struck the National Institute of Traumatology and Orthopedics in Kyiv at 3am, causing structural damage and three injuries.",
-      "Ukrainian forces deployed a swarm of approximately 1,200 drones against Russian territory.",
-      "Russian Ministry of Defence claims interception of 1,198 drones across 15 regions.",
-      "Four civilians were killed in the Volgograd region of Russia due to drone strikes on industrial areas.",
-      "Diplomatic talks involving Ukraine, Russia, and the US are occurring in Abu Dhabi.",
-      "Ongoing strikes are reported at the port of Odesa."
-    ],
-    "divergence": [
-      "The Guardian explicitly links the failure of Ukrainian air defense in Kyiv to speed restrictions on SpaceX’s Starshield system, a claim omitted by Al Jazeera.",
-      "Al Jazeera focuses on the 'trajectory of a conflict' and potential 'unsavoury compromise' for Ukraine, framing the strikes within the context of Ukraine's dwindling tactical options.",
-      "The Guardian frames the diplomatic activity through the lens of EU-level winter support packages, whereas Al Jazeera focuses on the trilateral Abu Dhabi talks involving the US."
-    ],
-    "sources": [
-      {
-        "id": "art_1794640051379_laiu0",
-        "url": "https://www.aljazeera.com/opinions/2026/11/14/ukraine-is-running-out-of-options-and-russia-knows-it?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Ukraine is running out of options, and Russia knows it"
-      },
-      {
-        "id": "art_1794570281818_2vrg2",
-        "url": "https://www.theguardian.com/world/2026/nov/13/russia-strikes-hospital-central-kyiv-spacex-starshield-system-fails",
-        "source": "guardian",
-        "title": "Russia strikes hospital in central Kyiv after SpaceX system falters again"
-      },
-      {
-        "id": "art_1794570284560_b648q",
-        "url": "https://www.theguardian.com/world/live/2026/nov/13/eu-leaders-negotiations-ukraine-russia-dublin-ai-summit-kushner-witkoff-latest-news-updates",
-        "source": "guardian",
-        "title": "Leaders meet in Dublin amid search for lead EU negotiator for peace talks with Russia - Europe live"
-      },
-      {
-        "id": "art_1794570294762_uyatl",
-        "url": "https://www.aljazeera.com/news/2026/11/13/russia-and-ukraine-report-overnight-attacks-amid-us-diplomatic-push?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Russia and Ukraine report overnight attacks amid US diplomatic push"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "1623930db09411c7",
-    "topic_label": "Democratic Party Internal Leadership Challenge and Alaska Gubernatorial Election Result",
-    "event_window_start": "2026-11-13T11:06:30.000Z",
-    "event_window_end": "2026-11-14T06:09:34.000Z",
-    "article_ids": [
-      "art_1794640055145_dfdad",
-      "art_1794640055696_wt2vm",
-      "art_1794615876963_qxyw2",
-      "art_1794596264097_jyooa",
-      "art_1794596264985_72k2e",
-      "art_1794570285251_cy4bd",
-      "art_1794570285792_2y6n0",
-      "art_1794570286332_kbptx"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-politics",
-      "guardian"
-    ],
-    "article_count": 8,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-14T09:59:10.558Z",
-    "updated_at": "2026-11-14T09:59:10.558Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Political",
-    "synthesis": "The reported events concern internal shifts in United States political power. In Alaska, Democrat Jonathan Kreiss-Tomkins has secured the gubernatorial position, marking the first Democratic governorship in the state since 1998 following an election cycle characterized by intra-party Republican competition. Concurrently, Senator Chris Van Hollen has initiated a formal leadership challenge against Senator Chuck Schumer for the position of Senate Democratic leader, marking a rare contested race within the Senate Democratic caucus. Additionally, NYC Mayor Zohran Mamdani and the Trump administration have negotiated a 90-day implementation delay for new USDA Supplemental Nutrition Assistance Program stocking requirements for retail vendors.",
-    "consensus": [
-      "Jonathan Kreiss-Tomkins won the Alaska gubernatorial election.",
-      "Senator Chris Van Hollen launched a leadership challenge against Senator Chuck Schumer.",
-      "The USDA granted a 90-day delay for new retail SNAP stocking guidelines."
-    ],
-    "divergence": [
-      "Fox News and Fox Politics frame the Alaska result as part of a 'blue wave' and emphasize internal Republican infighting.",
-      "The Guardian focuses on executive-level regulatory negotiations between NYC and the US Agriculture Department, an event entirely omitted by Fox News sources.",
-      "Fox News frames the Senate leadership challenge as a 'rare internal power struggle' and 'demands for change', framing the event through a lens of potential institutional instability."
-    ],
-    "sources": [
-      {
-        "id": "art_1794640055145_dfdad",
-        "url": "https://www.foxnews.com/politics/democrat-flips-alaska-governors-mansion-trump-backed-gop-infighting",
-        "source": "fox",
-        "title": "Democrat flips Alaska governor's mansion after Trump-backed GOP infighting"
-      },
-      {
-        "id": "art_1794640055696_wt2vm",
-        "url": "https://www.foxnews.com/politics/democrat-flips-alaska-governors-mansion-trump-backed-gop-infighting",
-        "source": "fox-politics",
-        "title": "Democrat flips Alaska governor's mansion after Trump-backed GOP infighting"
-      },
-      {
-        "id": "art_1794615876963_qxyw2",
-        "url": "https://www.theguardian.com/us-news/2026/nov/13/mamdani-trump-deal-snap-delay",
-        "source": "guardian",
-        "title": "Mamdani and Trump agree to delay on food stamp rules that put benefit at risk for millions"
-      },
-      {
-        "id": "art_1794596264097_jyooa",
-        "url": "https://www.foxnews.com/politics/schumers-former-ally-mounts-leadership-challenge-democrats-face-rare-internal-power-struggle",
-        "source": "fox",
-        "title": "Schumer's former ally mounts leadership challenge as Democrats face rare internal power struggle"
-      },
-      {
-        "id": "art_1794596264985_72k2e",
-        "url": "https://www.foxnews.com/politics/schumers-former-ally-mounts-leadership-challenge-democrats-face-rare-internal-power-struggle",
-        "source": "fox-politics",
-        "title": "Schumer's former ally mounts leadership challenge as Democrats face rare internal power struggle"
-      },
-      {
-        "id": "art_1794570285251_cy4bd",
-        "url": "https://www.theguardian.com/us-news/live/2026/nov/13/us-politics-latest-news-updates-democrats-republicans-donald-trump-van-hollen-chuck-schumer",
-        "source": "guardian",
-        "title": "Van Hollen takes aim at Schumer as Democrats face first big test after midterms – US politics live"
-      },
-      {
-        "id": "art_1794570285792_2y6n0",
-        "url": "https://www.foxnews.com/politics/sen-bernie-sanders-supports-chris-van-hollen-bid-challenge-schumer-senate-democratic-leader-post",
-        "source": "fox",
-        "title": "Sen Bernie Sanders supports Chris Van Hollen's bid to challenge Schumer for Senate Democratic leader post"
-      },
-      {
-        "id": "art_1794570286332_kbptx",
-        "url": "https://www.foxnews.com/politics/sen-bernie-sanders-supports-chris-van-hollen-bid-challenge-schumer-senate-democratic-leader-post",
-        "source": "fox-politics",
-        "title": "Sen Bernie Sanders supports Chris Van Hollen's bid to challenge Schumer for Senate Democratic leader post"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
