@@ -1,5 +1,634 @@
 [
   {
+    "cluster_id": "5a5a235032a9192e",
+    "topic_label": "Escalation of Drone Warfare and Mediterranean Naval Strikes",
+    "event_window_start": "2026-11-29T08:30:03.000Z",
+    "event_window_end": "2026-11-30T01:08:58.000Z",
+    "article_ids": [
+      "art_1796003303357_3lt2x",
+      "art_1795981523651_a4p86",
+      "art_1795952545660_jgod0",
+      "art_1795952556778_f8oqg"
+    ],
+    "source_ids": [
+      "fox",
+      "aljazeera"
+    ],
+    "article_count": 4,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Ballistic / Naval Warfare",
+    "synthesis": "Hostilities between Russia and Ukraine have escalated through a dual-front kinetic campaign. In the Mediterranean, Ukrainian forces executed a naval drone strike against the Russian corvette Merkury in the port of Benghazi, Libya, forcing a Russian military convoy to retreat and resulting in a local port blockade. Simultaneously, theater-scale aerial warfare continues with both sides conducting mass-drone barrages. Russia reported the interception of over 2,200 Ukrainian drones over two nights, while Russian aerial strikes on Ukrainian infrastructure caused civilian casualties, including fatalities in Odesa and Zaporizhzhia. President Zelenskyy has signaled a willingness for a tactical ceasefire along existing contact lines, contingent on non-recognition of territorial annexations.",
+    "consensus": [
+      "Ukrainian naval drone strike hit a Russian corvette in Benghazi, Libya.",
+      "Russian military convoy forced to retreat from Benghazi port following the strike.",
+      "Russia reports interception of 1,017 Ukrainian drones in one night and 1,246 the previous night.",
+      "Russian aerial strikes caused civilian casualties in Odesa, Zaporizhzhia, and Belgorod.",
+      "Ukrainian President Zelenskyy confirmed willingness for a ceasefire along current front lines."
+    ],
+    "divergence": [
+      "Fox focuses on the geopolitical risk of Italian territory being used as a staging ground for Ukrainian attacks, citing Russian Embassy warnings.",
+      "Al Jazeera emphasizes the humanitarian impact of the aerial strikes and frames Zelenskyy's statements as a formal rejection of specific U.S.-brokered peace terms.",
+      "The sources differ on the total civilian death toll from the most recent overnight exchanges, with Fox reporting four deaths and Al Jazeera reporting three."
+    ],
+    "sources": [
+      {
+        "id": "art_1796003303357_3lt2x",
+        "url": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
+        "source": "fox",
+        "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port"
+      },
+      {
+        "id": "art_1795981523651_a4p86",
+        "url": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue",
+        "source": "fox",
+        "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue"
+      },
+      {
+        "id": "art_1795952545660_jgod0",
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village"
+      },
+      {
+        "id": "art_1795952556778_f8oqg",
+        "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "d311858b0b9bfc0b",
+    "topic_label": "Deployment of International Stabilization Force Pilot to Gaza",
+    "event_window_start": "2026-11-29T09:15:55.000Z",
+    "event_window_end": "2026-11-30T00:02:34.000Z",
+    "article_ids": [
+      "art_1796003307278_zu9r3",
+      "art_1795981524892_kl3sw",
+      "art_1795981525440_obr5i",
+      "art_1795952546738_5rjzs",
+      "art_1795952554350_ki329",
+      "art_1795952555186_kt2iy"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 6,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Military / Governance",
+    "synthesis": "The Israeli Foreign Ministry has authorized the entry of a multinational force, identified as the International Stabilization Force (ISF), into the Gaza Strip to initiate the disarmament of Hamas entities. This action, framed as a component of the October 2025 peace plan, establishes a physical foreign military presence tasked with territory-wide demilitarization and police training. The deployment follows ongoing political instability within the Israeli government, characterized by failed coalition negotiations and localized territorial violence in the West Bank.",
+    "consensus": [
+      "The Israeli Foreign Ministry cabinet approved the entry of an International Stabilization Force pilot into Gaza.",
+      "The primary stated mission of the force is the disarmament of Hamas.",
+      "The deployment is linked to an October 2025 peace agreement framework.",
+      "Conditions for the commencement of reconstruction in Gaza include the total demilitarization of the Strip."
+    ],
+    "divergence": [
+      "Al Jazeera contextualizes the event within broader critiques of Israeli governance, specifically labeling current regional actions as 'genocide' and 'ethnic cleansing', which are not acknowledged by the Israeli Foreign Ministry statement.",
+      "Al Jazeera frames the political climate as a struggle for Netanyahu’s survival, focusing on coalition failures between Netanyahu and Eisenkot, whereas the Foreign Ministry source ignores internal political disputes to focus exclusively on the Gaza security mandate.",
+      "The reporting provides disparate coverage ranging from specific high-level policy mandates on Gaza to localized incidents of violence against journalists in the West Bank, suggesting a lack of cohesive narrative control across the source's output."
+    ],
+    "sources": [
+      {
+        "id": "art_1796003307278_zu9r3",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’"
+      },
+      {
+        "id": "art_1795981524892_kl3sw",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Where things stand after Eisenkot-Netanyahu coalition talks"
+      },
+      {
+        "id": "art_1795981525440_obr5i",
+        "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "War of words: Israel’s ‘Jewish terrorism’ debate"
+      },
+      {
+        "id": "art_1795952546738_5rjzs",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Netanyahu proposes rotational govt as he fights for survival"
+      },
+      {
+        "id": "art_1795952554350_ki329",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Spanish journalist assaulted by Israeli settlers"
+      },
+      {
+        "id": "art_1795952555186_kt2iy",
+        "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Israeli leadership rivals hold talks to break election deadlock"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "bbf12b6dc03e9aaf",
+    "topic_label": "Saudi-led Coalition Airstrikes and Pakistani Military Deployment",
+    "event_window_start": "2026-11-29T10:19:27.000Z",
+    "event_window_end": "2026-11-29T19:14:13.000Z",
+    "article_ids": [
+      "art_1795981527115_5uzrc",
+      "art_1795952546202_cx0fn",
+      "art_1795952552174_jrxpg"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 3,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Ballistic / Military Infrastructure",
+    "synthesis": "The Saudi-led coalition conducted kinetic airstrikes targeting Houthi missile and drone production facilities in Yemen in retaliation for ballistic missiles fired at Riyadh. Simultaneously, the Pakistani military has initiated a troop deployment to Saudi territory under bilateral defense cooperation agreements to reinforce defensive posture against Houthi-led attacks, while coalition leadership maintains a formal stance pressuring the Houthis to return to UN-backed negotiations.",
+    "consensus": [
+      "Saudi-led coalition executed airstrikes on Houthi missile and drone production infrastructure in Yemen.",
+      "Ballistic missiles were fired from Yemen toward Riyadh and intercepted by Saudi authorities.",
+      "Pakistan has deployed military personnel to Saudi Arabia under existing defense cooperation arrangements.",
+      "A formal ceremony for the departing Pakistani troops occurred on Saturday."
+    ],
+    "divergence": [
+      "Al Jazeera frames the military deployment as a direct response to Houthi attacks while providing minimal detail on troop numbers or specific mission parameters.",
+      "Saudi-led coalition leadership characterizes the intervention as a necessary defense of sovereignty while publicly distancing the coalition from ownership of the conflict, framing it as a choice for the Houthi forces to end the war.",
+      "The reporting lacks transparency regarding the scale of the Pakistani troop movement, omitting the total count of personnel deployed."
+    ],
+    "sources": [
+      {
+        "id": "art_1795981527115_5uzrc",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Saudi-led coalition urges Houthis to return to negotiations"
+      },
+      {
+        "id": "art_1795952546202_cx0fn",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Saudi-led coalition strikes Houthi targets in Yemen"
+      },
+      {
+        "id": "art_1795952552174_jrxpg",
+        "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "0f2b54f3cd1f5586",
+    "topic_label": "Spanish Parliamentary General Election Results",
+    "event_window_start": "2026-11-29T08:01:46.000Z",
+    "event_window_end": "2026-11-30T00:14:34.000Z",
+    "article_ids": [
+      "art_1796003306182_xtcuw",
+      "art_1796003308947_wqyy1",
+      "art_1796003310732_3kr7r",
+      "art_1796003313412_rm2y2",
+      "art_1796003313939_wqr10",
+      "art_1795981526530_zhrpe",
+      "art_1795952547324_u83t8",
+      "art_1795952556249_4u9pp",
+      "art_1795952557845_9gq6q",
+      "art_1795952558372_9p3hr"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "bbc"
+    ],
+    "article_count": 10,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Political/Diplomatic",
+    "synthesis": "In a national snap election, the Spanish People's Party (PP) and the Vox party secured a combined parliamentary majority, exceeding the 176-seat threshold required to govern. Incumbent Prime Minister Pedro Sanchez of the Socialist Party, which secured 115 seats, formally conceded the election and initiated contact with Alberto Nunez Feijoo of the PP. The electoral outcome results in the transfer of executive power and a shift in legislative control within the Spanish government.",
+    "consensus": [
+      "The Spanish People's Party (PP) and Vox party achieved a combined majority of parliamentary seats.",
+      "Incumbent Prime Minister Pedro Sanchez officially conceded defeat.",
+      "The People's Party secured 135 seats and the Vox party secured 52 seats.",
+      "The Socialist Party secured 115 seats.",
+      "Alberto Nunez Feijoo is the leader of the People's Party."
+    ],
+    "divergence": [
+      "Fox News frames the election results in the context of an 'immigration crisis,' a framing absent from the Al Jazeera reporting.",
+      "Al Jazeera emphasizes the political shift as the end of an eight-year socialist tenure, whereas Fox News focuses on the international reaction from former U.S. President Donald Trump.",
+      "Fox News includes a brief, unverified mention of 'fiery chaos' and 'protesters' at the very end of its text, which is not corroborated or detailed by the Al Jazeera reports."
+    ],
+    "sources": [
+      {
+        "id": "art_1796003306182_xtcuw",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Spain’s far-right Vox leader celebrates Sanchez defeat"
+      },
+      {
+        "id": "art_1796003308947_wqyy1",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Pedro Sanchez concedes defeat in Spanish election"
+      },
+      {
+        "id": "art_1796003310732_3kr7r",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Spain’s conservative People’s Party celebrates election victory"
+      },
+      {
+        "id": "art_1796003313412_rm2y2",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’"
+      },
+      {
+        "id": "art_1796003313939_wqr10",
+        "url": "https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose",
+        "source": "fox",
+        "title": "Trump celebrates as Spanish voters boot longtime Socialist PM Sanchez: 'He deserves to lose'"
+      },
+      {
+        "id": "art_1795981526530_zhrpe",
+        "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Exit poll puts Spain’s conservatives and far right within reach of majority"
+      },
+      {
+        "id": "art_1795952547324_u83t8",
+        "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+        "source": "fox",
+        "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule"
+      },
+      {
+        "id": "art_1795952556249_4u9pp",
+        "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Why Spain's election is so important"
+      },
+      {
+        "id": "art_1795952557845_9gq6q",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Spaniards vote in general election with PM Sanchez in tight race"
+      },
+      {
+        "id": "art_1795952558372_9p3hr",
+        "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Spain votes in snap election dominated by housing and immigration issues"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "2d841c9fbafae032",
+    "topic_label": "Nationalist protests in Bago following ICJ genocide ruling",
+    "event_window_start": "2026-11-29T10:35:29.000Z",
+    "event_window_end": "2026-11-30T00:47:55.000Z",
+    "article_ids": [
+      "art_1796003305066_a14nj",
+      "art_1795952551106_cmjvi"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Civil Unrest",
+    "synthesis": "Hundreds of nationalist protesters, including Buddhist monks and nuns, conducted a public demonstration in Bago, Myanmar, to oppose the International Court of Justice ruling regarding state violence against the Rohingya minority. Participants utilized placards and banners to characterize the judicial ruling as an affront to Theravada Buddhism, while state representatives and protest leaders continue to frame the military actions as counter-insurgency operations rather than ethnic cleansing.",
+    "consensus": [
+      "A public protest occurred in Bago, Myanmar involving hundreds of participants.",
+      "Protesters included Buddhist monks, nuns, and nationalist groups.",
+      "The demonstration was a response to the International Court of Justice ruling concerning the Rohingya population.",
+      "Participants explicitly protested the ruling of genocide against the state."
+    ],
+    "divergence": [
+      "Al Jazeera's reporting focuses on the narrative framing of the protest as an anti-Buddhist grievance, while omitting details on the specific police or state response to the assembly.",
+      "The provided texts do not identify potential state involvement or endorsement of the protest, leaving the organizational nexus between the military government and the protesting monks unclear."
+    ],
+    "sources": [
+      {
+        "id": "art_1796003305066_a14nj",
+        "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling"
+      },
+      {
+        "id": "art_1795952551106_cmjvi",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "5412b75c464ea5eb",
+    "topic_label": "Qatar Grand Prix Competitive Racing Event",
+    "event_window_start": "2026-11-29T08:24:37.000Z",
+    "event_window_end": "2026-11-29T23:08:20.000Z",
+    "article_ids": [
+      "art_1796003311810_tlxe5",
+      "art_1795981537291_1erc2",
+      "art_1795952557317_ci4os"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 3,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Sports / Entertainment",
+    "synthesis": "The Qatar Grand Prix at the Lusail International Circuit concluded with Mercedes driver Kimi Antonelli finishing first, followed by teammate George Russell in second place. Russell, who started from pole position, suffered a 10-second delay during a pit stop due to the removal of polystyrene track debris trapped in the front wing assembly of his vehicle. Podium positions were completed by Oscar Piastri. Max Verstappen finished fourth, securing his position as the season's overall runner-up, while Ferrari confirmed second place in the constructors' standings.",
+    "consensus": [
+      "Kimi Antonelli won the Qatar Grand Prix.",
+      "George Russell qualified in pole position and finished in second place.",
+      "A piece of polystyrene debris necessitated a pit stop delay for Russell.",
+      "Oscar Piastri finished in third place.",
+      "The event was held at the Lusail International Circuit under floodlights."
+    ],
+    "divergence": [
+      "Al Jazeera's coverage emphasizes the fan perspective regarding the 'reasonableness' of event costs, which is a subjective economic narrative rather than a kinetic physical occurrence.",
+      "The reporting consistently utilizes dramatic, sport-specific metaphors like 'dashed his hopes' and 'luckless', which sanitize the mechanical reality of track debris interfering with vehicle aerodynamics."
+    ],
+    "sources": [
+      {
+        "id": "art_1796003311810_tlxe5",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Formula 1 fans say it’s ‘worthwhile spending the money’"
+      },
+      {
+        "id": "art_1795981537291_1erc2",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes"
+      },
+      {
+        "id": "art_1795952557317_ci4os",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "e27cc5fbeae1d9d9",
+    "topic_label": "Campaign Finance Disclosures Regarding 2026 Texas Democratic Gubernatorial Campaign Funding",
+    "event_window_start": "2026-11-29T11:00:52.000Z",
+    "event_window_end": "2026-11-29T19:00:42.000Z",
+    "article_ids": [
+      "art_1795981520402_u2l9g",
+      "art_1795981521442_y9xlr",
+      "art_1795981541215_2t10v",
+      "art_1795952547867_1neg0",
+      "art_1795952548413_e4fv5"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-politics"
+    ],
+    "article_count": 5,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "Politics / Unilateral Dispatch",
+    "synthesis": "Analysis of campaign finance disclosures indicates that diverse financial entities, including Illinois Governor J.B. Pritzker, conservative donor Miriam Adelson, and the International Brotherhood of Electrical Workers, contributed funds to support Democratic candidates in the 2026 Texas elections. The reports link these financial contributions to the successful electoral outcomes for Democrats in the state, characterized in the reports as a 'blue wave'.",
+    "consensus": [
+      "Campaign finance disclosures reveal joint financial support from J.B. Pritzker, Miriam Adelson, and the International Brotherhood of Electrical Workers for Democratic candidates in Texas during the 2026 election cycle.",
+      "The financial backing was directed toward the successful campaigns of Democratic candidates in Texas."
+    ],
+    "divergence": [
+      "Unilateral exclusive dispatch via Fox News Digital. Mainstream syndicates (BBC/Reuters/AP) have not published corresponding coverage in this 24h window; evaluate for exclusive access or narrative embargo."
+    ],
+    "sources": [
+      {
+        "id": "art_1795981520402_u2l9g",
+        "url": "https://www.foxnews.com/politics/returning-house-republican-shares-minority-survival-playbook-questions-petro-friends-gas-drop",
+        "source": "fox",
+        "title": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop"
+      },
+      {
+        "id": "art_1795981521442_y9xlr",
+        "url": "https://www.foxnews.com/politics/returning-house-republican-shares-minority-survival-playbook-questions-petro-friends-gas-drop",
+        "source": "fox-politics",
+        "title": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop"
+      },
+      {
+        "id": "art_1795981541215_2t10v",
+        "url": "https://www.foxnews.com/politics/democrats-key-agenda-item-could-backfire-struggling-americans-expert-warns",
+        "source": "fox",
+        "title": "Democrats' key agenda item could backfire on struggling Americans, expert warns"
+      },
+      {
+        "id": "art_1795952547867_1neg0",
+        "url": "https://www.foxnews.com/politics/pritzker-unlikely-group-allies-fueled-biggest-political-flips-2026-disclosures",
+        "source": "fox",
+        "title": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures"
+      },
+      {
+        "id": "art_1795952548413_e4fv5",
+        "url": "https://www.foxnews.com/politics/pritzker-unlikely-group-allies-fueled-biggest-political-flips-2026-disclosures",
+        "source": "fox-politics",
+        "title": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "cc0612b9ec9bbadf",
+    "topic_label": "Aggregated Sports Media Summary",
+    "event_window_start": "2026-11-29T08:45:43.000Z",
+    "event_window_end": "2026-11-30T00:52:32.000Z",
+    "article_ids": [
+      "art_1796003304433_07g7p",
+      "art_1796003309479_6zmxv",
+      "art_1796003312862_trvnl",
+      "art_1796003315547_0elit",
+      "art_1795981527777_8b8b6",
+      "art_1795981528955_r9ja3",
+      "art_1795981530661_sx0x8",
+      "art_1795981531781_o7kj5",
+      "art_1795981532831_h0x5c",
+      "art_1795981533418_u4doo",
+      "art_1795981535089_oe0jj",
+      "art_1795981536154_4i4o3",
+      "art_1795981537833_vrprp",
+      "art_1795952555721_hlt0c"
+    ],
+    "source_ids": [
+      "fox",
+      "aljazeera"
+    ],
+    "article_count": 14,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-11-30T03:05:52.042Z",
+    "updated_at": "2026-11-30T03:05:52.042Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "Sports Journalism",
+    "synthesis": "This collection of reports covers various updates in professional and collegiate sports, including the Tennessee Titans firing their head coach, the New York Yankees signing Luis Arraez, New York Jets rookie David Bailey suffering an injury, WWE talent roster changes, and a non-combat physical injury occurring during a Washington State football celebration.",
+    "consensus": [
+      "The Tennessee Titans fired head coach Mike Vrabel following a 6-11 season.",
+      "Luis Arraez signed a three-year, $45 million contract with the New York Yankees.",
+      "New York Jets rookie David Bailey sustained an injury during a game against the Miami Dolphins.",
+      "Dominik Mysterio was omitted from the Survivor Series: WarGames match.",
+      "Washington State kicker Jack Stevens suffered a physical injury during a team celebration following a field goal."
+    ],
+    "divergence": [
+      "Fox News frames the Tennessee Titans' performance using subjective descriptors like 'inept' and 'misery', focusing on narrative-driven commentary rather than pure statistical reporting.",
+      "Fox News includes financial disclosure notices regarding affiliate links to sports betting partners across all reports, blending journalistic content with commercial incentive structures.",
+      "The report on the Washington State player incident uses sensationalist language ('wildest moments of the year') to characterize a routine sports celebration injury."
+    ],
+    "sources": [
+      {
+        "id": "art_1796003304433_07g7p",
+        "url": "https://www.foxnews.com/outkick-sports/tennessee-titans-fired-mike-vrabel-six-win-season-won-seven-45-games",
+        "source": "fox",
+        "title": "Tennessee Titans fired Mike Vrabel after a six-win season and have won seven of 45 games since"
+      },
+      {
+        "id": "art_1796003309479_6zmxv",
+        "url": "https://www.foxnews.com/outkick-sports/yankees-sign-luis-arraez-3-time-batting-champion-45m-deal-before-likely-mlb-lockout",
+        "source": "fox",
+        "title": "Yankees sign Luis Arraez, 3-time batting champion, to $45M deal before likely MLB lockout"
+      },
+      {
+        "id": "art_1796003312862_trvnl",
+        "url": "https://www.foxnews.com/outkick-sports/jets-rookie-david-bailey-makes-nfl-franchise-history-limps-off-field-win-dolphins",
+        "source": "fox",
+        "title": "Jets rookie David Bailey makes franchise history, but limps off field in win over Dolphins"
+      },
+      {
+        "id": "art_1796003315547_0elit",
+        "url": "https://www.foxnews.com/outkick-sports/wwe-dragon-lee-shares-thoughts-dominik-mysterio-left-out-survivor-series-match",
+        "source": "fox",
+        "title": "WWE's Dragon Lee shares his thoughts about Dominik Mysterio after he was left out of Survivor Series match"
+      },
+      {
+        "id": "art_1795981527777_8b8b6",
+        "url": "https://www.foxnews.com/outkick-sports/washington-state-kicker-appears-knocked-out-own-teammate-routine-celebration",
+        "source": "fox",
+        "title": "Washington State kicker appears to get knocked out by his own teammate during routine celebration"
+      },
+      {
+        "id": "art_1795981528955_r9ja3",
+        "url": "https://www.foxnews.com/outkick-betting/week-12-nfl-betting-promos-claim-2000-bonuses-from-our-favorite-betting-apps-before-49ers-seahawks",
+        "source": "fox",
+        "title": "Week 12 NFL Betting Promos: Claim $2,000+ in Bonuses From Our Favorite Betting Apps Before 49ers-Seahawks"
+      },
+      {
+        "id": "art_1795981530661_sx0x8",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City"
+      },
+      {
+        "id": "art_1795981531781_o7kj5",
+        "url": "https://www.foxnews.com/outkick-betting/underdog-promo-code-foxnews-play-10-get-50-browns-raiders-sunday-night-football",
+        "source": "fox",
+        "title": "Underdog Promo Code FOXNEWS: Play $10, Get $50 on Browns-Raiders Sunday Night Football"
+      },
+      {
+        "id": "art_1795981532831_h0x5c",
+        "url": "https://www.foxnews.com/outkick-betting/fanduel-promo-code-unlock-bet-5-get-200-promo-ahead-49ers-seahawks",
+        "source": "fox",
+        "title": "FanDuel Promo Code: Unlock the Bet $5, Get $200 Promo Ahead of 49ers-Seahawks"
+      },
+      {
+        "id": "art_1795981533418_u4doo",
+        "url": "https://www.foxnews.com/outkick-sports/chiefs-demote-harrison-butker-turn-justin-tucker-amid-costly-misses-nfl-worst-field-goal-percentage",
+        "source": "fox",
+        "title": "Chiefs demote Harrison Butker, turn to Justin Tucker amid costly misses and NFL worst field-goal percentage"
+      },
+      {
+        "id": "art_1795981535089_oe0jj",
+        "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-promo-before-49ers-seahawks",
+        "source": "fox",
+        "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Promo Before 49ers-Seahawks"
+      },
+      {
+        "id": "art_1795981536154_4i4o3",
+        "url": "https://www.foxnews.com/outkick-sports/wwe-legend-rey-mysterio-shares-date-final-match-survivor-series-wargames",
+        "source": "fox",
+        "title": "WWE legend Rey Mysterio shares date for his final match after Survivor Series: WarGames"
+      },
+      {
+        "id": "art_1795981537833_vrprp",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup"
+      },
+      {
+        "id": "art_1795952555721_hlt0c",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "89f351e6a5dd74b4",
     "topic_label": "Campaign Finance Disclosures Regarding 2026 Texas Democratic Gubernatorial Campaign Funding",
     "event_window_start": "2026-11-28T21:28:33.000Z",
@@ -13585,571 +14214,6 @@
         "source": "aljazeera",
         "title": "Israel: Making the Holy Land burn"
       },
-      {
-        "id": "art_1794710242810_c0uq5",
-        "url": "https://www.aljazeera.com/news/2026/11/15/israeli-air-strike-kills-senior-hamas-commander-in-gaza?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israeli air strike kills senior Hamas commander in Gaza"
-      },
-      {
-        "id": "art_1794710246036_0mfvg",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/15/netanyahu-sends-plea-to-eisenkot-for-unity-government?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Netanyahu sends plea to Eisenkot for unity government"
-      },
-      {
-        "id": "art_1794710256396_ur6zg",
-        "url": "https://www.aljazeera.com/news/2026/11/14/netanyahu-says-only-a-unity-government-can-guarantee-israels-security?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Netanyahu says only a unity government can guarantee Israel’s security"
-      },
-      {
-        "id": "art_1794697729726_a2pzz",
-        "url": "https://www.foxnews.com/media/fetterman-warns-no-longer-common-ground-far-left-democrats-israel",
-        "source": "fox",
-        "title": "Fetterman warns there is no longer 'common ground' with far-left Democrats over Israel"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "462966d09ead19ca",
-    "topic_label": "SpaceX Starship Flight 15 Upper Stage Midair Recovery",
-    "event_window_start": "2026-11-14T22:09:40.000Z",
-    "event_window_end": "2026-11-15T01:22:01.000Z",
-    "article_ids": [
-      "art_1794710247655_5a98u",
-      "art_1794710253000_i4zz1",
-      "art_1794697728642_tkrug",
-      "art_1794697730840_xdeav"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "guardian",
-      "bbc"
-    ],
-    "article_count": 4,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T07:41:43.601Z",
-    "updated_at": "2026-11-15T07:41:43.601Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Aerospace Engineering / Test Flight",
-    "synthesis": "SpaceX conducted a test flight of the Starship launch system, involving the orbit of the upper stage and a primary booster. The Super Heavy booster stage suffered a failure and subsequent detonation over the ocean shortly after liftoff. The upper stage completed a 22-hour orbital flight and successfully performed a controlled descent, where it was physically captured by mechanical tower arms ('chopsticks') at the Starbase launch facility in Texas. This marks the first successful mid-air mechanical recovery of the Starship upper stage.",
-    "consensus": [
-      "SpaceX launched the Starship rocket system from Starbase, Texas.",
-      "The Super Heavy booster failed to return to the launch pad and was destroyed via an explosion over the ocean.",
-      "The Starship upper stage orbited Earth.",
-      "The Starship upper stage was captured by the launch tower's mechanical arms upon return to Earth.",
-      "This was the first successful midair capture of the Starship upper stage."
-    ],
-    "divergence": [
-      "Al Jazeera emphasizes the 'smooth' nature of the catch and 'triumphant' return, while the Guardian and BBC focus more heavily on the booster failure.",
-      "The BBC labels the booster's end as 'bursting into flames' and 'aborted,' whereas Al Jazeera attributes the booster failure to things 'going awry' without providing specific technical context on the cause of the explosion.",
-      "The Guardian frames the mission as a campaign for 'human spaceflight' eligibility, a detail less emphasized in the reporting by other sources."
-    ],
-    "sources": [
-      {
-        "id": "art_1794710247655_5a98u",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/15/aje-onl-nf_spacexs-starship-nails-a-smooth-return-141126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "SpaceX’s Starship nails a smooth return with historic catch"
-      },
-      {
-        "id": "art_1794710253000_i4zz1",
-        "url": "https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "SpaceX’s Starship captured by launchpad arms in dramatic first"
-      },
-      {
-        "id": "art_1794697728642_tkrug",
-        "url": "https://www.theguardian.com/science/2026/nov/14/spacex-starship-double-catch",
-        "source": "guardian",
-        "title": "SpaceX’s Starship returns to launch pad from orbit in victory for company"
-      },
-      {
-        "id": "art_1794697730840_xdeav",
-        "url": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "985d8be081c7f2f5",
-    "topic_label": "Iraqi Government Security Purge and Oil Smuggling Crackdown in Babil Province",
-    "event_window_start": "2026-11-14T23:34:37.000Z",
-    "event_window_end": "2026-11-15T15:21:21.000Z",
-    "article_ids": [
-      "art_1794762154407_5a4oh",
-      "art_1794710244813_h1jcv",
-      "art_1794710255860_vtw0j"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T20:21:42.620Z",
-    "updated_at": "2026-11-15T20:21:42.620Z",
-    "region_tag": "middle-east",
-    "severity": "MODERATE",
-    "incident_type": "Infrastructure / Governance",
-    "synthesis": "The Iraqi government has executed a purge of nine senior security and administrative officials, including the Babil police chief and the head of the Oil Pipelines Company, following an investigation into illegal oil refining and smuggling operations in the Jurf al-Nasr region. The state-led crackdown targets logistical and financial infrastructure reportedly controlled by Kataib Hezbollah, an armed faction operating outside of state command. The operation involves the seizure of illegal refining assets and the formal judicial referral of accused personnel as part of an effort to disrupt an estimated $30 million monthly illicit revenue stream.",
-    "consensus": [
-      "Iraqi Prime Minister Ali al-Zaidi dismissed nine senior security and oil ministry officials.",
-      "The dismissals and judicial referrals follow an investigation into oil smuggling networks in Jurf al-Nasr, Babil province.",
-      "The targeted area is identified as a stronghold of the Kataib Hezbollah militia.",
-      "The operation involves the detection and dismantling of illegal oil refineries."
-    ],
-    "divergence": [
-      "Al Jazeera frames the event as a calculated strategy to disarm or weaken non-state militias, whereas official government channels focus strictly on anti-corruption and state resource protection.",
-      "Sources vary in the characterization of the militia's involvement, ranging from 'Iran-linked' to 'Iran-backed', highlighting different geopolitical editorial lenses."
-    ],
-    "sources": [
-      {
-        "id": "art_1794762154407_5a4oh",
-        "url": "https://www.aljazeera.com/news/2026/11/15/will-iraqs-oil-smuggllng-crackdown-disarm-militias-without-a-conflict?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Will Iraq’s oil smuggling crackdown disarm militias without a conflict?"
-      },
-      {
-        "id": "art_1794710244813_h1jcv",
-        "url": "https://www.aljazeera.com/news/2026/11/15/iraq-pm-sacks-nine-officials-over-oil-smuggling-in-pro-iran-stronghold?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iraq PM sacks nine officials over oil smuggling in pro-Iran stronghold"
-      },
-      {
-        "id": "art_1794710255860_vtw0j",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_iraq-pm-targets-militia-stronghold-in-oil-smuggling-141126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iraq PM targets powerful militia stronghold in $30m oil smuggling probe"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "a3239bdd7cf93f37",
-    "topic_label": "Tanker-Cruise Ship Collision and Capsizing in New Orleans",
-    "event_window_start": "2026-11-14T21:13:55.000Z",
-    "event_window_end": "2026-11-14T21:13:55.000Z",
-    "article_ids": [
-      "art_1794697734602_h5dto",
-      "art_1794697735138_yesw3"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T00:51:53.888Z",
-    "updated_at": "2026-11-15T00:51:53.888Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Maritime",
-    "synthesis": "On Friday in New Orleans, the Atlantic Asphalt tanker impacted the docked cruise ship American Heritage. The collision resulted in the capsizing of the cruise vessel. Approximately 100 passengers and crew members were physically recovered from the Mississippi River. Out of 191 total personnel on board, eight individuals required hospitalization, with two listed in serious condition. The U.S. Coast Guard has initiated a salvage operation for the capsized vessel, which is estimated to last several weeks.",
-    "consensus": [
-      "The Atlantic Asphalt tanker struck the cruise ship American Heritage while it was docked.",
-      "The collision occurred near the Port of New Orleans on Friday.",
-      "191 passengers and crew were on the American Heritage at the time of the impact.",
-      "Approximately 100 people were pulled from the Mississippi River following the collision.",
-      "Eight people were hospitalized with two in serious condition.",
-      "The cruise ship capsized as a result of the impact.",
-      "The U.S. Coast Guard is managing a weeks-long salvage operation."
-    ],
-    "divergence": [
-      "Both sources provided identical information, resulting in zero divergence between the analyzed feeds."
-    ],
-    "sources": [
-      {
-        "id": "art_1794697734602_h5dto",
-        "url": "https://www.foxnews.com/us/100-people-pulled-mississippi-river-new-orleans-ship-crash-salvage-effort",
-        "source": "fox",
-        "title": "At least 100 people pulled from Mississippi River after New Orleans ship crash as lengthy salvage effort looms"
-      },
-      {
-        "id": "art_1794697735138_yesw3",
-        "url": "https://www.foxnews.com/us/100-people-pulled-mississippi-river-new-orleans-ship-crash-salvage-effort",
-        "source": "fox-us",
-        "title": "At least 100 people pulled from Mississippi River after New Orleans ship crash as lengthy salvage effort looms"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "c96631485a71dff0",
-    "topic_label": "Escalating Regional Military Engagements and Judicial Punitive Actions",
-    "event_window_start": "2026-11-14T22:26:31.000Z",
-    "event_window_end": "2026-11-15T02:59:06.000Z",
-    "article_ids": [
-      "art_1794736785156_9yyps",
-      "art_1794736785823_tajue",
-      "art_1794736787466_tfmdb",
-      "art_1794736792884_kryji",
-      "art_1794736796219_927b9",
-      "art_1794710242810_c0uq5",
-      "art_1794710244813_h1jcv",
-      "art_1794710246036_0mfvg",
-      "art_1794710255860_vtw0j",
-      "art_1794710256396_ur6zg",
-      "art_1794697727970_xkjub",
-      "art_1794697729726_a2pzz"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc",
-      "fox"
-    ],
-    "article_count": 12,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T15:10:36.601Z",
-    "updated_at": "2026-11-15T15:10:36.601Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Multi-theater Conflict / Kinetic Engagement",
-    "synthesis": "Multiple disparate kinetic engagements have occurred across the Middle East. Saudi-led coalition forces intercepted five Houthi-launched drones and two ballistic missiles targeting Riyadh and the Eastern region. Simultaneously, the IRGC claims to have launched six drones against a US radar installation at Riffa Air Base in Bahrain, triggering domestic sirens and emergency alerts. In Gaza, an Israeli airstrike in Al-Mawasi killed a Hamas commander, resulting in structural destruction at a displaced persons camp. Separately, a Jordanian court issued death sentences for three individuals following a mass-casualty firearm attack on a church in Karak.",
-    "consensus": [
-      "Five Houthi drones and two ballistic missiles were intercepted by Saudi-led coalition forces.",
-      "An Israeli airstrike in Al-Mawasi, Gaza, resulted in the death of Hamas commander Samir Abu Younis.",
-      "The IRGC claims to have targeted a US radar system at Riffa Air Base in Bahrain with drones.",
-      "A Jordanian State Security Court sentenced three men to death for a mass-casualty church attack in Karak.",
-      "Bahraini authorities issued emergency safety alerts to residents regarding active security threats."
-    ],
-    "divergence": [
-      "Al Jazeera frames the destruction of olive trees in the West Bank and Gaza as a systematic act of environmental warfare, whereas other reports focus strictly on kinetic military engagements.",
-      "Al Jazeera labels the Houthis as 'Iran-backed rebels' and 'terrorist militia,' while framing the IRGC's actions as a retaliatory strike against 'hostile US actions.'",
-      "BBC reports the Gaza airstrike by emphasizing the target's role in the October 7 attacks, while Al Jazeera’s coverage highlights civilian casualties and camp damage.",
-      "There is a notable discrepancy in confirmation regarding the Bahrain Riffa Air Base strike: the IRGC claims a successful hit, while the US military has yet to confirm the status of the facility."
-    ],
-    "sources": [
-      {
-        "id": "art_1794736785156_9yyps",
-        "url": "https://www.aljazeera.com/news/2026/11/15/saudi-led-coalition-intercepts-two-missiles-two-drones-in-riyadh?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Saudi-led coalition intercepts suspected Houthi missiles and drones"
-      },
-      {
-        "id": "art_1794736785823_tajue",
-        "url": "https://www.bbc.co.uk/news/articles/cqrkg4r6mg7xo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Israel kills Hamas commander in strike on Gaza camp, officials say"
-      },
-      {
-        "id": "art_1794736787466_tfmdb",
-        "url": "https://www.aljazeera.com/news/2026/11/15/iran-says-it-targets-us-radar-in-bahrain-what-do-we-know?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iran says it targets US radar in Bahrain. What do we know?"
-      },
-      {
-        "id": "art_1794736792884_kryji",
-        "url": "https://www.aljazeera.com/news/2026/11/15/jordan-sentences-three-men-to-death-by-hanging-after-deadly-church-attack?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Jordan sentences three men to death by hanging after deadly church attack"
-      },
-      {
-        "id": "art_1794736796219_927b9",
-        "url": "https://www.aljazeera.com/opinions/2026/11/15/israel-making-the-holy-land-burn?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israel: Making the Holy Land burn"
-      },
-      {
-        "id": "art_1794710242810_c0uq5",
-        "url": "https://www.aljazeera.com/news/2026/11/15/israeli-air-strike-kills-senior-hamas-commander-in-gaza?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israeli air strike kills senior Hamas commander in Gaza"
-      },
-      {
-        "id": "art_1794710244813_h1jcv",
-        "url": "https://www.aljazeera.com/news/2026/11/15/iraq-pm-sacks-nine-officials-over-oil-smuggling-in-pro-iran-stronghold?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iraq PM sacks nine officials over oil smuggling in pro-Iran stronghold"
-      },
-      {
-        "id": "art_1794710246036_0mfvg",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/15/netanyahu-sends-plea-to-eisenkot-for-unity-government?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Netanyahu sends plea to Eisenkot for unity government"
-      },
-      {
-        "id": "art_1794710255860_vtw0j",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_iraq-pm-targets-militia-stronghold-in-oil-smuggling-141126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iraq PM targets powerful militia stronghold in $30m oil smuggling probe"
-      },
-      {
-        "id": "art_1794710256396_ur6zg",
-        "url": "https://www.aljazeera.com/news/2026/11/14/netanyahu-says-only-a-unity-government-can-guarantee-israels-security?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Netanyahu says only a unity government can guarantee Israel’s security"
-      },
-      {
-        "id": "art_1794697727970_xkjub",
-        "url": "https://www.aljazeera.com/news/2026/11/14/explosion-near-syrias-capital-kills-father-and-child?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Explosion near Syria’s capital kills father and child"
-      },
-      {
-        "id": "art_1794697729726_a2pzz",
-        "url": "https://www.foxnews.com/media/fetterman-warns-no-longer-common-ground-far-left-democrats-israel",
-        "source": "fox",
-        "title": "Fetterman warns there is no longer 'common ground' with far-left Democrats over Israel"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "6ca386df0584dfa9",
-    "topic_label": "Nationwide US FAA Ground Stop Triggered by Telecommunications Router Failure",
-    "event_window_start": "2026-11-14T17:00:30.000Z",
-    "event_window_end": "2026-11-15T09:17:49.000Z",
-    "article_ids": [
-      "art_1794736789255_lvw7l",
-      "art_1794697733009_cxgt5",
-      "art_1794683550560_lc311",
-      "art_1794683556019_uipba",
-      "art_1794683557135_qtguc",
-      "art_1794683560340_qtgg4"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc",
-      "guardian",
-      "fox"
-    ],
-    "article_count": 6,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T15:10:36.601Z",
-    "updated_at": "2026-11-15T15:10:36.601Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Infrastructure",
-    "synthesis": "A nationwide grounding of all US civilian aviation occurred for over four hours on Friday following a critical failure within the Federal Aviation Administration (FAA) telecommunications network. The outage was triggered by a router hardware upgrade at a remote facility where technicians were transitioning lines from copper to fiber optics. The resulting hardware or human error caused a broadcast storm, flooding the national air traffic control communication grid with 1,000 connection attempts every four to five seconds. This forced a complete cessation of outbound air traffic, resulting in the cancellation of approximately 12,000 flights and significant systemic backlog across domestic airports.",
-    "consensus": [
-      "A nationwide FAA ground stop occurred for over four hours on Friday.",
-      "The disruption originated from maintenance work transitioning communications from copper wire to fiber optics at a remote facility.",
-      "A faulty router configuration or human error created a network traffic flood, causing 1,000 connection attempts every four to five seconds.",
-      "Approximately 12,000 flights were cancelled.",
-      "US officials have ruled out cyberattack as the cause.",
-      "This was the longest nationwide US ground stop since September 11, 2001."
-    ],
-    "divergence": [
-      "Al Jazeera emphasizes the 'ageing technology' aspect, framing the cause as a systemic infrastructure decay.",
-      "The BBC highlights the potential for 'incompetence' or 'faulty equipment' as the specific focal point of the ongoing government investigation.",
-      "The Guardian explicitly identifies the event occurring under the 'Trump administration,' whereas other sources use more generic 'US officials' or 'government' terminology."
-    ],
-    "sources": [
-      {
-        "id": "art_1794736789255_lvw7l",
-        "url": "https://www.aljazeera.com/news/2026/11/15/what-forced-the-us-to-ground-all-planes-a-router-switch-we-now-know?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "What forced the US to ground all planes? A router switch, we now know"
-      },
-      {
-        "id": "art_1794697733009_cxgt5",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/us-flights-resume-after-ageing-technology-blamed-for-outage?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US flights resume after ageing technology blamed for outage"
-      },
-      {
-        "id": "art_1794683550560_lc311",
-        "url": "https://www.aljazeera.com/news/2026/11/14/us-blames-system-upgrade-for-longest-nationwide-faa-ground-stop-since-9?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US blames system upgrade for longest nationwide FAA ground stop since 9/11"
-      },
-      {
-        "id": "art_1794683556019_uipba",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Copper wire upgrade caused nationwide flight suspension, US transport secretary says"
-      },
-      {
-        "id": "art_1794683557135_qtguc",
-        "url": "https://www.theguardian.com/world/2026/nov/14/faa-ground-stop-flights-resume-airport-chaos",
-        "source": "guardian",
-        "title": "US officials say flight stoppage stemmed from ‘routine maintenance’ as travel chaos continues"
-      },
-      {
-        "id": "art_1794683560340_qtgg4",
-        "url": "https://www.foxnews.com/travel/4-critical-travel-issues-those-still-scrambling-after-faa-nationwide-ground-stop",
-        "source": "fox",
-        "title": "4 critical travel issues for those delayed and disrupted by FAA nationwide ground stop"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "c0ac83bbb1321b0b",
-    "topic_label": "Ground Collision of UPS Boeing 767 and Copa Airlines Boeing 737 at Miami International Airport",
-    "event_window_start": "2026-11-15T07:43:15.000Z",
-    "event_window_end": "2026-11-15T07:43:15.000Z",
-    "article_ids": [
-      "art_1794736794037_kxfn7",
-      "art_1794736794575_kdexj"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T15:10:36.601Z",
-    "updated_at": "2026-11-15T15:10:36.601Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Aviation",
-    "synthesis": "At approximately 21:00 local time at Miami International Airport, a physical collision occurred between a taxiing Copa Airlines Boeing 737 and a stationary or maneuvering UPS Boeing 767 cargo aircraft. The wingtip of the Copa Airlines jet impacted the nose section of the UPS cargo aircraft at a taxiway intersection. The incident resulted in structural damage to both aircraft and two reported injuries. The collision occurred following air traffic control instructions for the UPS flight to yield to the landing Copa Airlines flight.",
-    "consensus": [
-      "Collision occurred at Miami International Airport between a UPS Boeing 767 and a Copa Airlines Boeing 737.",
-      "The collision took place at the intersection of two taxiways at approximately 9 p.m. local time.",
-      "Physical impact involved the wingtip of the Copa Airlines 737 and the nose of the UPS 767.",
-      "Two people sustained minor injuries as a result of the collision.",
-      "Air traffic control had issued instructions for the UPS crew to yield to the Copa flight."
-    ],
-    "divergence": [
-      "All reporting sources (Fox and Fox-US) are identical, originating from the same syndication (WSVN/FAA data), resulting in zero divergence in the reporting of physical facts."
-    ],
-    "sources": [
-      {
-        "id": "art_1794736794037_kxfn7",
-        "url": "https://www.foxnews.com/us/ups-cargo-plane-copa-airlines-passenger-jet-collide-miami-airport-leaving-2-injured",
-        "source": "fox",
-        "title": "UPS cargo plane, Copa Airlines passenger jet collide at Miami airport, leaving 2 injured"
-      },
-      {
-        "id": "art_1794736794575_kdexj",
-        "url": "https://www.foxnews.com/us/ups-cargo-plane-copa-airlines-passenger-jet-collide-miami-airport-leaving-2-injured",
-        "source": "fox-us",
-        "title": "UPS cargo plane, Copa Airlines passenger jet collide at Miami airport, leaving 2 injured"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "894ecc6ecb65f232",
-    "topic_label": "ASEAN Regional Summit and Concurrent Civil Demonstrations in Manila",
-    "event_window_start": "2026-11-15T07:11:24.000Z",
-    "event_window_end": "2026-11-15T09:49:43.000Z",
-    "article_ids": [
-      "art_1794736786916_vvarh",
-      "art_1794736793430_dzs3v",
-      "art_1794736795674_uxbwi"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T15:10:36.601Z",
-    "updated_at": "2026-11-15T15:10:36.601Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Diplomacy / Civil Unrest",
-    "synthesis": "The Association of Southeast Asian Nations (ASEAN) 11-member bloc is convening in Manila, Philippines, from November 15 to 17, with participation from international leaders including US President Donald Trump. The summit occurs amidst regional economic instability linked to global oil supply constraints and geopolitical friction between the US and China. Simultaneously, civil demonstrations have mobilized in Manila, directed against regional economic conditions and the US-led 'Pax Silica' AI supply chain initiative. Formal progress toward a binding maritime code of conduct for the South China Sea remains stalled despite 20 years of negotiation, with no anticipated breakthroughs during this summit cycle.",
-    "consensus": [
-      "ASEAN summit is scheduled in Manila from November 15 to 17.",
-      "US President Donald Trump is scheduled to attend.",
-      "Civil protests regarding the cost of commodities and the US-led Pax Silica initiative are occurring in Manila.",
-      "Negotiations for a South China Sea code of conduct have failed to reach a consensus for the current summit.",
-      "Regional economic distress is currently attributed to oil shortages and US-China rivalry."
-    ],
-    "divergence": [
-      "Al Jazeera explicitly characterizes the regional economic condition as a result of a 'US-Israel war on Iran,' a framing not corroborated by standard market metrics of regional oil price volatility.",
-      "Sources provide varying levels of detail on the 'Pax Silica' initiative, framing it as a point of contention for protesters while lacking specific technical documentation of the policy's actual parameters."
-    ],
-    "sources": [
-      {
-        "id": "art_1794736786916_vvarh",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/15/protesters-condemn-us-policies-as-asean-summit-begins-in-manila?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Protesters condemn US policies as ASEAN summit begins in Manila"
-      },
-      {
-        "id": "art_1794736793430_dzs3v",
-        "url": "https://www.aljazeera.com/economy/2026/11/15/pact-on-south-china-sea-code-of-conduct-unlikely-as-asean-leaders-gather?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Pact on South China Sea code of conduct unlikely, as ASEAN leaders gather"
-      },
-      {
-        "id": "art_1794736795674_uxbwi",
-        "url": "https://www.aljazeera.com/news/2026/11/15/asean-summit-whos-attending-and-whats-at-stake?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "ASEAN summit: Who’s attending and what’s at stake?"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "33c9f540d1b6bcab",
-    "topic_label": "Targeted Drone Strike in Khan Younis and Political Realignment in Israel and the United States",
-    "event_window_start": "2026-11-14T22:26:31.000Z",
-    "event_window_end": "2026-11-15T01:00:42.000Z",
-    "article_ids": [
-      "art_1794710242810_c0uq5",
-      "art_1794710246036_0mfvg",
-      "art_1794710256396_ur6zg",
-      "art_1794697729726_a2pzz"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox"
-    ],
-    "article_count": 4,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-15T07:41:43.601Z",
-    "updated_at": "2026-11-15T07:41:43.601Z",
-    "region_tag": "middle-east",
-    "severity": "HIGH",
-    "incident_type": "Military / Political",
-    "synthesis": "An Israeli drone strike in the al-Mawasi area of Khan Younis, Gaza, resulted in the death of Rafah brigade commander Samir Abu Younis and wounded two civilians residing in a displacement tent. Simultaneously, Israeli Prime Minister Benjamin Netanyahu issued public calls for a unity government with rival Gadi Eisenkot, citing national security and Iranian nuclear threats; the proposal was rejected by Eisenkot as a political maneuver. In the United States, Senator John Fetterman stated a definitive loss of ideological common ground with the far-left wing of the Democratic Party regarding support for Israel.",
-    "consensus": [
-      "Israeli forces executed a drone strike in al-Mawasi, Khan Younis.",
-      "Samir Abu Younis, identified as a Hamas brigade commander, was killed in the strike.",
-      "Two civilians were wounded and transported to Nasser Medical Complex.",
-      "Benjamin Netanyahu requested a unity government with Gadi Eisenkot.",
-      "Gadi Eisenkot rejected the unity government proposal.",
-      "Senator John Fetterman formally declared a lack of common ground with progressive Democrats concerning Israeli policy."
-    ],
-    "divergence": [
-      "Al Jazeera emphasizes the impact on displaced persons' infrastructure and the status of the strike location as a tent-based shelter.",
-      "Al Jazeera frames Netanyahu's unity government appeal as a 'ploy' and a response to electoral defeat.",
-      "Fox News frames Senator Fetterman's statements within the context of internal Democratic party primary challenges and domestic political polarization.",
-      "None of the sources synthesize the connection between the battlefield strike and the concurrent domestic political calls for unity, treating them as separate narrative threads."
-    ],
-    "sources": [
       {
         "id": "art_1794710242810_c0uq5",
         "url": "https://www.aljazeera.com/news/2026/11/15/israeli-air-strike-kills-senior-hamas-commander-in-gaza?traffic_source=rss",
