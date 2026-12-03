@@ -1,5 +1,75 @@
 [
   {
+    "cluster_id": "470af82a80adac2c",
+    "topic_label": "Fallback Synthesis",
+    "event_window_start": "2026-12-03T01:30:22.000Z",
+    "event_window_end": "2026-12-02T23:26:31.000Z",
+    "article_ids": [
+      "art_1796313190641_x62g4",
+      "art_1796313191307_ry9jw",
+      "art_1796313191858_t5weg",
+      "art_1796313192498_zviwn",
+      "art_1796313193051_0fgx1"
+    ],
+    "source_ids": [
+      "fox-us",
+      "bbc",
+      "aljazeera",
+      "fox-politics"
+    ],
+    "article_count": 5,
+    "source_count": 4,
+    "qualification_status": "qualified",
+    "qualification_score": 0,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-03T19:16:23.141Z",
+    "updated_at": "2026-12-03T19:16:23.141Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "System",
+    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
+    "consensus": [
+      "Fallback activated."
+    ],
+    "divergence": [
+      "No comparative data."
+    ],
+    "sources": [
+      {
+        "id": "art_1796313190641_x62g4",
+        "url": "https://www.foxnews.com/us/army-review-says-every-effort-made-prevent-casualties-fatal-iranian-drone-strike-troops-cite-gaps",
+        "source": "fox-us",
+        "title": "Army review says 'every effort' was made to prevent casualties in fatal Iranian drone strike; troops cite gaps"
+      },
+      {
+        "id": "art_1796313191307_ry9jw",
+        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Watch: Moment drone strike hits near Kyiv Opera House"
+      },
+      {
+        "id": "art_1796313191858_t5weg",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+      },
+      {
+        "id": "art_1796313192498_zviwn",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Four injured in Riyadh after Houthi missile intercepted"
+      },
+      {
+        "id": "art_1796313193051_0fgx1",
+        "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
+        "source": "fox-politics",
+        "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns"
+      }
+    ],
+    "model_used": "deterministic-fallback"
+  },
+  {
     "cluster_id": "dad50b64856c9dc3",
     "topic_label": "Fallback Synthesis",
     "event_window_start": "2026-12-02T00:23:36.000Z",
@@ -13573,63 +13643,5 @@
       }
     ],
     "model_used": "gemini-3.5-flash"
-  },
-  {
-    "cluster_id": "991cd3f29a083563",
-    "topic_label": "UK National Resilience and Infrastructure Strain Assessment",
-    "event_window_start": "2026-11-15T18:50:33.000Z",
-    "event_window_end": "2026-11-16T07:00:36.000Z",
-    "article_ids": [
-      "art_1794818004256_cvhim",
-      "art_1794818005933_8j0vp",
-      "art_1794778985557_97ajb"
-    ],
-    "source_ids": [
-      "guardian"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-16T17:06:02.781Z",
-    "updated_at": "2026-11-16T17:06:02.781Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Infrastructure / Defense",
-    "synthesis": "The United Kingdom is experiencing a concurrent depletion of critical public health reserves and an extension of military operational cycles beyond nominal parameters. The National Health Service has issued an urgent public appeal for 150,000 blood donations to address a 50% deficit in O negative, B negative, O positive, and RO reserves. Simultaneously, the UK's nuclear deterrent capability, represented by the submarine HMS Vengeance, has completed a record 217-day continuous underwater patrol, signaling severe maintenance and crew strain within the Royal Navy. A parliamentary report from the Lords national resilience committee characterizes the state's current infrastructure as vulnerable to cyber-attacks, kinetic sabotage of undersea cables, and systemic supply chain failures, criticizing existing government preparedness measures as complacent.",
-    "consensus": [
-      "The NHS requires 5,000 blood donations daily through the winter to address significant inventory shortfalls.",
-      "The UK Lords national resilience committee issued a report criticizing current national preparedness levels.",
-      "HMS Vengeance completed a 217-day continuous submerged patrol, marking the longest deployment in the fleet's history.",
-      "The UK government has launched a 'Be Ready' civilian preparedness campaign advising household stockpiling of essentials."
-    ],
-    "divergence": [
-      "The Guardian frames the blood donation appeal as a winter demand issue, while the broader context of the resilience report implies a systemic vulnerability to long-term supply chain disruptions.",
-      "The Guardian explicitly links the record-breaking submarine deployment to concerns regarding the viability and maintenance of the aging Trident fleet, rather than framing it solely as an operational achievement.",
-      "The reporting frames the 'Be Ready' campaign as a response to 'polycrisis' threats, whereas the government messaging prioritizes general resilience planning."
-    ],
-    "sources": [
-      {
-        "id": "art_1794818004256_cvhim",
-        "url": "https://www.theguardian.com/society/2026/nov/16/uk-blood-services-urgent-appeal-donations-winter",
-        "source": "guardian",
-        "title": "UK blood services issue urgent appeal for donations as winter approaches"
-      },
-      {
-        "id": "art_1794818005933_8j0vp",
-        "url": "https://www.theguardian.com/society/2026/nov/16/uk-exposed-to-polycrisis-of-threats-amid-government-complacency",
-        "source": "guardian",
-        "title": "UK exposed to polycrisis of threats amid government ‘complacency’"
-      },
-      {
-        "id": "art_1794778985557_97ajb",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/15/trident-nuclear-submarine-hms-vengeance-record-tour",
-        "source": "guardian",
-        "title": "Trident nuclear submarine concludes record underwater deployment"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
   }
 ]
