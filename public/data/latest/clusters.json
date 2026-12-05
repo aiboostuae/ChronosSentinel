@@ -1,5 +1,285 @@
 [
   {
+    "cluster_id": "6e068f3e8cef7408",
+    "topic_label": "US F-16 Combat Aircraft Downed near Strait of Hormuz",
+    "event_window_start": "2026-12-04T23:58:22.000Z",
+    "event_window_end": "2026-12-05T01:18:40.000Z",
+    "article_ids": [
+      "art_1796461229970_k797n",
+      "art_1796461230534_axgvc",
+      "art_1796431853524_r9l0l"
+    ],
+    "source_ids": [
+      "fox",
+      "bbc",
+      "defensenews"
+    ],
+    "article_count": 3,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-05T09:54:49.884Z",
+    "updated_at": "2026-12-05T09:54:49.884Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Aviation / Military Engagement",
+    "synthesis": "A US Air Force F-16 fighter jet was downed in the vicinity of the Strait of Hormuz during a mission on Friday. The pilot ejected from the aircraft and was subsequently recovered by a Saronic Corsair drone boat. While Centcom has officially designated the event an emergency ejection under investigation, anonymous military officials cited by multiple outlets report the airframe was destroyed by a surface-to-air missile. The pilot's physical status is confirmed as stable.",
+    "consensus": [
+      "A US Air Force F-16 fighter jet went down near the Strait of Hormuz on Friday.",
+      "The pilot successfully ejected from the aircraft.",
+      "The pilot was recovered by a US drone boat identified as a Saronic Corsair.",
+      "The pilot is currently in good physical condition.",
+      "The cause of the crash is officially under investigation by US Central Command."
+    ],
+    "divergence": [
+      "Fox News and initial reporting omitted the possibility of hostile engagement, framing the event solely as a crash.",
+      "BBC and Defense News include reports from officials alleging the aircraft was shot down by a surface-to-air missile, a detail withheld from official public statements by Centcom.",
+      "Defense News explicitly identifies the rescue asset as a Saronic Corsair and notes its prior use in both rescue and offensive operations within the context of an ongoing war against Iran, contextualizing the event as an active conflict strike rather than a generic flight incident."
+    ],
+    "sources": [
+      {
+        "id": "art_1796461229970_k797n",
+        "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+        "source": "fox",
+        "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat"
+      },
+      {
+        "id": "art_1796461230534_axgvc",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+      },
+      {
+        "id": "art_1796431853524_r9l0l",
+        "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+        "source": "defensenews",
+        "title": "US F-16 goes down near Iran, pilot rescued by drone boat"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "66ca327778b0af55",
+    "topic_label": "Jikeng Tunnel Vehicular Fire and Mass Casualty Event",
+    "event_window_start": "2026-12-05T04:42:38.000Z",
+    "event_window_end": "2026-12-05T06:05:38.000Z",
+    "article_ids": [
+      "art_1796461236802_16dqc",
+      "art_1796461238892_faq3m"
+    ],
+    "source_ids": [
+      "bbc",
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-05T09:54:49.884Z",
+    "updated_at": "2026-12-05T09:54:49.884Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Transportation",
+    "synthesis": "A heavy-duty semitrailer truck experienced a tire fire approximately 600 meters from the exit of the Jikeng Tunnel in Fujian province, China, at approximately 23:50 local time on Friday. The driver disconnected the tractor unit from the burning trailer and vacated the scene. The resulting fire and thick smoke incapacitated nearby vehicles, leading to 22 fatalities at the site and 4 subsequent deaths in hospital. Local authorities have placed the driver in custody and have commenced an investigation into the incident.",
+    "consensus": [
+      "A heavy-duty truck caught fire inside the Jikeng Tunnel in Fujian province, China.",
+      "The fire caused 26 fatalities total, with 22 confirmed at the scene and 4 in hospital.",
+      "The truck driver detached the tractor from the burning trailer and vacated the area.",
+      "The driver has been taken into police custody.",
+      "The event occurred on the Shenyang-Haikou expressway near Ningde/Fuding."
+    ],
+    "divergence": [
+      "BBC reports the fire began when tyres caught fire, whereas Al Jazeera reports the fire started from one of the truck's components without specifying components, then mentions the tires in truncated text.",
+      "BBC characterizes the driver's action of driving off as leaving behind the burning trailer, whereas Al Jazeera emphasizes the arrest as the primary lead.",
+      "BBC identifies the location specifically near Fuding city, while Al Jazeera cites the city of Ningde."
+    ],
+    "sources": [
+      {
+        "id": "art_1796461236802_16dqc",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Highway tunnel fire in China kills 26, state media reports"
+      },
+      {
+        "id": "art_1796461238892_faq3m",
+        "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "b59f0cec2b09e69c",
+    "topic_label": "ICE Officer Kinetic Engagement in San Antonio, Texas",
+    "event_window_start": "2026-12-04T23:41:46.000Z",
+    "event_window_end": "2026-12-05T04:33:57.000Z",
+    "article_ids": [
+      "art_1796461240465_jvr7r",
+      "art_1796431861168_g12qr",
+      "art_1796431861717_cl6n7"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 3,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-05T09:54:49.884Z",
+    "updated_at": "2026-12-05T09:54:49.884Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Law Enforcement / Use of Lethal Force",
+    "synthesis": "On Friday, approximately 1:00 PM local time, two U.S. Immigration and Customs Enforcement (ICE) agents assigned to Enforcement and Removal Operations were engaged in a pursuit of an individual on the north side of San Antonio, Texas. During the pursuit, an ICE agent discharged a firearm, striking the individual. The subject sustained critical injuries and was transported for emergency medical care and surgery. Dual investigations are currently underway by the San Antonio Police Department and Homeland Security Investigations.",
+    "consensus": [
+      "Two ICE Enforcement and Removal Operations agents were pursuing a male individual in San Antonio, Texas.",
+      "The event occurred on Friday shortly after 1:00 PM local time.",
+      "An ICE agent discharged a firearm and struck the individual.",
+      "The subject is in critical condition and required emergency surgery.",
+      "The San Antonio Police Department and Homeland Security Investigations are conducting independent investigations."
+    ],
+    "divergence": [
+      "Al Jazeera characterizes the event within the context of a 'crackdown on undocumented immigrants', emphasizing political framing not present in the other reports.",
+      "Al Jazeera reports the individual was struck in the 'back', whereas Fox reports the individual was struck in the 'torso'.",
+      "Fox and Fox-US use the qualifier 'allegedly' regarding the shooting, despite confirming the event via statements from the San Antonio Police Chief."
+    ],
+    "sources": [
+      {
+        "id": "art_1796461240465_jvr7r",
+        "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Man in hospital after being shot by ICE officer in Texas"
+      },
+      {
+        "id": "art_1796431861168_g12qr",
+        "url": "https://www.foxnews.com/us/ice-shooting-leaves-man-critical-condition-triggers-dual-investigations-texas",
+        "source": "fox",
+        "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas"
+      },
+      {
+        "id": "art_1796431861717_cl6n7",
+        "url": "https://www.foxnews.com/us/ice-shooting-leaves-man-critical-condition-triggers-dual-investigations-texas",
+        "source": "fox-us",
+        "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "e4e36c340c812b8f",
+    "topic_label": "Unauthorized Low-Altitude Aerial Leaflet Drop over Havana",
+    "event_window_start": "2026-12-04T17:14:47.000Z",
+    "event_window_end": "2026-12-04T20:54:46.000Z",
+    "article_ids": [
+      "art_1796431854427_5s3lh",
+      "art_1796407134220_lc2w1"
+    ],
+    "source_ids": [
+      "bbc",
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-05T01:45:22.560Z",
+    "updated_at": "2026-12-05T01:45:22.560Z",
+    "region_tag": "global",
+    "severity": "MODERATE",
+    "incident_type": "Aviation / Territorial Violation",
+    "synthesis": "An unidentified fixed-wing, olive-green aircraft performed a low-altitude penetration of Cuban airspace over the capital city of Havana on Friday. The aircraft conducted a flyover of the Capitolio building and deployed physical propaganda packages containing pro-democracy declarations and calls for elections. The flight represents a direct violation of territorial sovereignty and a failure of local air defense interception protocols. No state actor has claimed ownership of the aircraft, and the US Department of State has formally disclaimed involvement.",
+    "consensus": [
+      "An unidentified aircraft entered Havana airspace on Friday.",
+      "The aircraft performed low-altitude flight maneuvers over the Capitolio building.",
+      "Physical leaflets and packages were dropped from the aircraft onto the city.",
+      "The leaflets contained calls for elections, freedom of speech, and a 'declaration of independence'.",
+      "President Miguel Diaz-Canel issued a formal condemnation characterizing the event as a violation of airspace.",
+      "The US Department of State has issued a statement denying involvement."
+    ],
+    "divergence": [
+      "BBC emphasizes the event as a 'counterrevolutionary provocation' and highlights state-level narrative regarding 'escalated aggression'.",
+      "Al Jazeera includes visual observations noting the aircraft's resemblance to military-grade hardware, whereas BBC refers to the vehicle simply as a 'small plane'.",
+      "Al Jazeera omits the specific detail of the 'declaration of independence' title found on the leaflets, which was explicitly noted by the BBC."
+    ],
+    "sources": [
+      {
+        "id": "art_1796431854427_5s3lh",
+        "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace"
+      },
+      {
+        "id": "art_1796407134220_lc2w1",
+        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jet drops leaflets over Havana that call for free elections in Cuba"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "293b57e4ea6f7970",
+    "topic_label": "Armed Encounter and Lethal Force Incident in Conroe, Texas",
+    "event_window_start": "2026-12-04T17:05:30.000Z",
+    "event_window_end": "2026-12-04T17:05:30.000Z",
+    "article_ids": [
+      "art_1796407135346_6f326",
+      "art_1796407135899_nid3b"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-04T18:54:11.753Z",
+    "updated_at": "2026-12-04T18:54:11.753Z",
+    "region_tag": "global",
+    "severity": "HIGH",
+    "incident_type": "Law Enforcement Kinetic Engagement",
+    "synthesis": "On December 4, 2026, a kinetic engagement occurred in the Artavia neighborhood of Conroe, Texas, involving law enforcement officers and an unidentified armed suspect. The suspect discharged a firearm, wounding four officers; body armor mitigated several impacts, though one deputy remains in critical condition. The encounter concluded when law enforcement personnel utilized lethal force, resulting in the death of the suspect at the scene.",
+    "consensus": [
+      "Four law enforcement officers sustained gunshot wounds in Conroe, Texas.",
+      "The suspect was killed by law enforcement fire.",
+      "One deputy is in critical condition.",
+      "The incident occurred in the Artavia community on December 4, 2026.",
+      "Body armor prevented further severe injuries to the responding officers."
+    ],
+    "divergence": [
+      "Both provided source snippets are identical text from the same outlet, resulting in no editorial divergence between the feeds provided."
+    ],
+    "sources": [
+      {
+        "id": "art_1796407135346_6f326",
+        "url": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
+        "source": "fox",
+        "title": "Four officers injured in Texas shooting in suburbs north of Houston"
+      },
+      {
+        "id": "art_1796407135899_nid3b",
+        "url": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
+        "source": "fox-us",
+        "title": "Four officers injured in Texas shooting in suburbs north of Houston"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "21736c3ae232259a",
     "topic_label": "Explosion at Sarov Federal Nuclear Center",
     "event_window_start": "2026-12-04T09:00:43.000Z",
@@ -98,111 +378,6 @@
         "url": "https://www.foxnews.com/us/ice-shooting-leaves-man-critical-condition-triggers-dual-investigations-texas",
         "source": "fox-us",
         "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "293b57e4ea6f7970",
-    "topic_label": "Armed Encounter and Lethal Force Incident in Conroe, Texas",
-    "event_window_start": "2026-12-04T17:05:30.000Z",
-    "event_window_end": "2026-12-04T17:05:30.000Z",
-    "article_ids": [
-      "art_1796407135346_6f326",
-      "art_1796407135899_nid3b"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-04T18:54:11.753Z",
-    "updated_at": "2026-12-04T18:54:11.753Z",
-    "region_tag": "global",
-    "severity": "HIGH",
-    "incident_type": "Law Enforcement Kinetic Engagement",
-    "synthesis": "On December 4, 2026, a kinetic engagement occurred in the Artavia neighborhood of Conroe, Texas, involving law enforcement officers and an unidentified armed suspect. The suspect discharged a firearm, wounding four officers; body armor mitigated several impacts, though one deputy remains in critical condition. The encounter concluded when law enforcement personnel utilized lethal force, resulting in the death of the suspect at the scene.",
-    "consensus": [
-      "Four law enforcement officers sustained gunshot wounds in Conroe, Texas.",
-      "The suspect was killed by law enforcement fire.",
-      "One deputy is in critical condition.",
-      "The incident occurred in the Artavia community on December 4, 2026.",
-      "Body armor prevented further severe injuries to the responding officers."
-    ],
-    "divergence": [
-      "Both provided source snippets are identical text from the same outlet, resulting in no editorial divergence between the feeds provided."
-    ],
-    "sources": [
-      {
-        "id": "art_1796407135346_6f326",
-        "url": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
-        "source": "fox",
-        "title": "Four officers injured in Texas shooting in suburbs north of Houston"
-      },
-      {
-        "id": "art_1796407135899_nid3b",
-        "url": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
-        "source": "fox-us",
-        "title": "Four officers injured in Texas shooting in suburbs north of Houston"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "e4e36c340c812b8f",
-    "topic_label": "Unauthorized Low-Altitude Aerial Leaflet Drop over Havana",
-    "event_window_start": "2026-12-04T17:14:47.000Z",
-    "event_window_end": "2026-12-04T20:54:46.000Z",
-    "article_ids": [
-      "art_1796431854427_5s3lh",
-      "art_1796407134220_lc2w1"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-05T01:45:22.560Z",
-    "updated_at": "2026-12-05T01:45:22.560Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Aviation / Territorial Violation",
-    "synthesis": "An unidentified fixed-wing, olive-green aircraft performed a low-altitude penetration of Cuban airspace over the capital city of Havana on Friday. The aircraft conducted a flyover of the Capitolio building and deployed physical propaganda packages containing pro-democracy declarations and calls for elections. The flight represents a direct violation of territorial sovereignty and a failure of local air defense interception protocols. No state actor has claimed ownership of the aircraft, and the US Department of State has formally disclaimed involvement.",
-    "consensus": [
-      "An unidentified aircraft entered Havana airspace on Friday.",
-      "The aircraft performed low-altitude flight maneuvers over the Capitolio building.",
-      "Physical leaflets and packages were dropped from the aircraft onto the city.",
-      "The leaflets contained calls for elections, freedom of speech, and a 'declaration of independence'.",
-      "President Miguel Diaz-Canel issued a formal condemnation characterizing the event as a violation of airspace.",
-      "The US Department of State has issued a statement denying involvement."
-    ],
-    "divergence": [
-      "BBC emphasizes the event as a 'counterrevolutionary provocation' and highlights state-level narrative regarding 'escalated aggression'.",
-      "Al Jazeera includes visual observations noting the aircraft's resemblance to military-grade hardware, whereas BBC refers to the vehicle simply as a 'small plane'.",
-      "Al Jazeera omits the specific detail of the 'declaration of independence' title found on the leaflets, which was explicitly noted by the BBC."
-    ],
-    "sources": [
-      {
-        "id": "art_1796431854427_5s3lh",
-        "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace"
-      },
-      {
-        "id": "art_1796407134220_lc2w1",
-        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Jet drops leaflets over Havana that call for free elections in Cuba"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13254,227 +13429,6 @@
         "url": "https://www.defensenews.com/video/2026/11/16/defense-companies-on-the-moon-defense-dollars/",
         "source": "defensenews",
         "title": "Defense companies on the moon | Defense Dollars"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "611117b2ddcc3d48",
-    "topic_label": "Disparate Domestic Administrative and Political Events",
-    "event_window_start": "2026-11-16T18:41:41.000Z",
-    "event_window_end": "2026-11-16T22:40:07.000Z",
-    "article_ids": [
-      "art_1794882778372_yst6j",
-      "art_1794882787830_51rk9",
-      "art_1794882789413_rjumn",
-      "art_1794882789938_9q7ba",
-      "art_1794882790466_c3e6z",
-      "art_1794882790992_shr4c",
-      "art_1794882791524_v8dfk",
-      "art_1794855728625_ljnev",
-      "art_1794855729166_sl1rj"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox",
-      "fox-us",
-      "fox-politics"
-    ],
-    "article_count": 9,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-17T09:00:16.105Z",
-    "updated_at": "2026-11-17T09:00:16.105Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Governance / Administrative",
-    "synthesis": "This synthesis encompasses unrelated administrative and political developments: The US Pentagon issued a formal denial regarding corruption allegations involving Deputy Defense Secretary Steve Feinberg; the Department of Education initiated civil rights investigations into university teacher programs regarding race and sex-based admissions criteria; an Alabama judge publicly challenged the constitutionality of 'Aniah's Law' regarding pretrial detention; and Representative James Comer announced his candidacy for Governor of Kentucky. No kinetic or security threats are present in these events.",
-    "consensus": [
-      "The US Department of Defense officially denied allegations of improper influence involving Deputy Defense Secretary Steve Feinberg and Goldman Sachs.",
-      "The US Department of Education opened civil rights investigations into specific university teacher preparation programs on November 13.",
-      "Alabama Judge David Carpenter issued public criticism of 'Aniah's Law' regarding pretrial bail procedures.",
-      "Representative James Comer announced a campaign for Governor of Kentucky."
-    ],
-    "divergence": [
-      "Al Jazeera focuses on the Pentagon's rebuttal of potential financial impropriety.",
-      "Fox News emphasizes the Department of Education's scrutiny of diversity-based university programs.",
-      "Fox News frames the Alabama judicial statements within a narrative of 'violent offender' releases and legal controversy.",
-      "Fox News reports on political campaign launch logistics for Representative James Comer."
-    ],
-    "sources": [
-      {
-        "id": "art_1794882778372_yst6j",
-        "url": "https://www.aljazeera.com/news/2026/11/16/us-pentagon-rejects-allegations-linking-deputy-to-a-goldman-sachs-banker?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US Pentagon rejects allegations linking deputy to a Goldman Sachs banker"
-      },
-      {
-        "id": "art_1794882787830_51rk9",
-        "url": "https://www.foxnews.com/media/trump-admin-opens-civil-rights-probes-15-colleges-over-dei-grants",
-        "source": "fox",
-        "title": "Trump admin opens civil rights probes into 15 colleges over DEI grants"
-      },
-      {
-        "id": "art_1794882789413_rjumn",
-        "url": "https://www.foxnews.com/us/democratic-judge-fire-releasing-violent-offenders-calls-bail-law-direct-assault-rights",
-        "source": "fox",
-        "title": "Democratic judge under fire for releasing violent offenders calls bail law a ‘direct assault’ on rights"
-      },
-      {
-        "id": "art_1794882789938_9q7ba",
-        "url": "https://www.foxnews.com/us/democratic-judge-fire-releasing-violent-offenders-calls-bail-law-direct-assault-rights",
-        "source": "fox-us",
-        "title": "Democratic judge under fire for releasing violent offenders calls bail law a ‘direct assault’ on rights"
-      },
-      {
-        "id": "art_1794882790466_c3e6z",
-        "url": "https://www.foxnews.com/politics/james-comer-launches-bid-kentucky-governor",
-        "source": "fox",
-        "title": "James Comer launches bid for Kentucky governor"
-      },
-      {
-        "id": "art_1794882790992_shr4c",
-        "url": "https://www.foxnews.com/politics/james-comer-launches-bid-kentucky-governor",
-        "source": "fox-politics",
-        "title": "James Comer launches bid for Kentucky governor"
-      },
-      {
-        "id": "art_1794882791524_v8dfk",
-        "url": "https://www.foxnews.com/us/illegal-alien-accused-attempted-murder-large-after-rikers-release-despite-ice-detainer-dhs",
-        "source": "fox",
-        "title": "Illegal alien accused of attempted murder at large after Rikers release despite ICE detainer: DHS"
-      },
-      {
-        "id": "art_1794855728625_ljnev",
-        "url": "https://www.foxnews.com/politics/senate-dem-challenging-sen-chuck-schumer-leadership-post-backs-hakeem-jeffries-house-speaker",
-        "source": "fox",
-        "title": "Senate Dem challenging Sen Chuck Schumer for leadership post backs Hakeem Jeffries for House speaker"
-      },
-      {
-        "id": "art_1794855729166_sl1rj",
-        "url": "https://www.foxnews.com/politics/senate-dem-challenging-sen-chuck-schumer-leadership-post-backs-hakeem-jeffries-house-speaker",
-        "source": "fox-politics",
-        "title": "Senate Dem challenging Sen Chuck Schumer for leadership post backs Hakeem Jeffries for House speaker"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "f9722bcbe57af67b",
-    "topic_label": "Expansion of US Military Presence in Ecuador Air Base",
-    "event_window_start": "2026-11-17T00:23:50.000Z",
-    "event_window_end": "2026-11-17T01:12:28.000Z",
-    "article_ids": [
-      "art_1794882783553_zgp72",
-      "art_1794882786227_l0drj",
-      "art_1794882787291_k026t"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox"
-    ],
-    "article_count": 3,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-17T09:00:16.105Z",
-    "updated_at": "2026-11-17T09:00:16.105Z",
-    "region_tag": "middle-east",
-    "severity": "MODERATE",
-    "incident_type": "Military / Unilateral Dispatch",
-    "synthesis": "The Ecuadorian government is facilitating an expanded United States military and intelligence presence at an air base near Guayaquil, Ecuador. While President Daniel Noboa characterizes this activity as specific, mission-based operations rather than a permanent base installation, investigative reporting by Agence France-Presse indicates a physical build-up of troops and assets. The initiative is framed within a broader U.S. strategy to provide security assistance to the Ecuadorian state against transnational drug cartels, effectively resulting in the increased deployment of foreign military personnel on sovereign Ecuadorian territory.",
-    "consensus": [
-      "Ecuadorian President Daniel Noboa denies the existence of a permanent US military base in Ecuador.",
-      "The US government is providing military and intelligence assistance to Ecuador.",
-      "Agence France-Presse (AFP) investigative reporting indicates an expanded US military presence at an air base near Guayaquil."
-    ],
-    "divergence": [
-      "Unilateral exclusive dispatch via Fox News / AFP investigation. Mainstream syndicates (BBC/Reuters/AP) have not published corresponding coverage in this 24h window; evaluate for exclusive access or narrative embargo.",
-      "Fox News frames the presence as a 'joint effort' to combat cartels and reassert US influence, whereas the Ecuadorian President minimizes the permanence of the facilities by labeling them as 'specific missions'."
-    ],
-    "sources": [
-      {
-        "id": "art_1794882783553_zgp72",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/17/eu-countries-announce-migrant-deportation-centre-in-rwanda?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "EU countries announce migrant deportation centre in Rwanda"
-      },
-      {
-        "id": "art_1794882786227_l0drj",
-        "url": "https://www.aljazeera.com/news/2026/11/17/uk-seeks-closer-ties-with-eu-after-brexit-fail?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "UK seeks closer ties with EU after Brexit fail"
-      },
-      {
-        "id": "art_1794882787291_k026t",
-        "url": "https://www.foxnews.com/world/ecuador-president-denies-us-operates-military-base-reports-troop-buildup",
-        "source": "fox",
-        "title": "Ecuador's president denies US operates military base despite reports of troop buildup"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "8b8c7c755a128ec7",
-    "topic_label": "Nvidia Leadership Resignation and Executive Intervention",
-    "event_window_start": "2026-11-16T18:30:57.000Z",
-    "event_window_end": "2026-11-16T18:56:42.000Z",
-    "article_ids": [
-      "art_1794855725081_x6cbu",
-      "art_1794855729828_xk483",
-      "art_1794855731588_mda1b"
-    ],
-    "source_ids": [
-      "bbc",
-      "guardian"
-    ],
-    "article_count": 3,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-17T09:00:16.105Z",
-    "updated_at": "2026-11-17T09:00:16.105Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Corporate Governance / Political Diplomacy",
-    "synthesis": "Jensen Huang resigned as CEO of Nvidia following public revelations of two separate interpersonal relationships, one involving an alleged Chinese intelligence operative and another with an internal employee. The resignation has prompted a lobbying campaign by tech industry executives, including Elon Musk and Tim Sweeney, to reinstate Huang. President Donald Trump has publicly expressed support for Huang's return, while concurrently defending Commerce Secretary Howard Lutnick regarding administrative delays in enforcing export restrictions on advanced AI chips to entities linked to Huang's associations.",
-    "consensus": [
-      "Jensen Huang resigned from his position as Nvidia CEO last week.",
-      "The resignation followed disclosures of two relationships, one involving a suspected Chinese intelligence operative.",
-      "A campaign exists, supported by industry figures like Elon Musk and Tim Sweeney, to reinstate Huang.",
-      "President Trump publicly stated he would not oppose Huang's reinstatement.",
-      "Commerce Secretary Howard Lutnick is under scrutiny for delays in implementing AI chip export restrictions to entities like Megaspeed."
-    ],
-    "divergence": [
-      "The BBC report focuses primarily on the campaign to reinstate the executive and the personal nature of the resignation.",
-      "The Guardian reports link the resignation directly to the ongoing geopolitical and administrative controversy regarding Commerce Secretary Lutnick's export control policies.",
-      "The Guardian explicitly identifies the entity 'Megaspeed' as a beneficiary of delayed export restrictions, a detail omitted in the BBC reporting."
-    ],
-    "sources": [
-      {
-        "id": "art_1794855725081_x6cbu",
-        "url": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Trump backs return of ex-Nvidia boss after 'Bring Jensen Back' campaign launched"
-      },
-      {
-        "id": "art_1794855729828_xk483",
-        "url": "https://www.theguardian.com/us-news/live/2026/nov/16/donald-trump-asia-visit-democrats-republicans-elizabeth-warren-faa-air-disruption-latest-news-updates",
-        "source": "guardian",
-        "title": "Trump defends commerce secretary Lutnick for allegedly slow-walking Nvidia chip export restrictions – live"
-      },
-      {
-        "id": "art_1794855731588_mda1b",
-        "url": "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
-        "source": "guardian",
-        "title": "Trump backs calls for reinstatement of Jensen Huang as Nvidia CEO"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
