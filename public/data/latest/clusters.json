@@ -52,6 +52,57 @@
     "model_used": "gemini-3.1-flash-lite"
   },
   {
+    "cluster_id": "3b4f54ead3e36262",
+    "topic_label": "ICE Officer Involved Shooting in San Antonio",
+    "event_window_start": "2026-12-04T23:41:46.000Z",
+    "event_window_end": "2026-12-04T23:41:46.000Z",
+    "article_ids": [
+      "art_1796431861168_g12qr",
+      "art_1796431861717_cl6n7"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-05T01:45:22.560Z",
+    "updated_at": "2026-12-05T01:45:22.560Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Law Enforcement Kinetic Engagement",
+    "synthesis": "On Friday, approximately 13:00 local time, two Immigration and Customs Enforcement (ICE) officers from the Enforcement and Removal Operations (ERO) division engaged in a foot pursuit of a male suspect in San Antonio, Texas. During the pursuit, an ICE officer discharged a service firearm, striking the individual in the torso. The victim remains in critical condition following medical intervention by the San Antonio Police Department. The incident is currently subject to parallel investigations by the San Antonio Police Department and Homeland Security Investigations.",
+    "consensus": [
+      "Two ICE ERO officers were involved in a pursuit of a male suspect.",
+      "The pursuit occurred in San Antonio, Texas, on Friday around 13:00 local time.",
+      "An ICE officer fired a weapon, striking the suspect in the torso.",
+      "The suspect sustained critical injuries and was treated by the San Antonio Police Department.",
+      "Dual investigations are being conducted by SAPD and Homeland Security Investigations."
+    ],
+    "divergence": [
+      "Both provided sources are functionally identical mirror reports from the same media group, leading to zero divergence in framing or factual omission."
+    ],
+    "sources": [
+      {
+        "id": "art_1796431861168_g12qr",
+        "url": "https://www.foxnews.com/us/ice-shooting-leaves-man-critical-condition-triggers-dual-investigations-texas",
+        "source": "fox",
+        "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas"
+      },
+      {
+        "id": "art_1796431861717_cl6n7",
+        "url": "https://www.foxnews.com/us/ice-shooting-leaves-man-critical-condition-triggers-dual-investigations-texas",
+        "source": "fox-us",
+        "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "293b57e4ea6f7970",
     "topic_label": "Armed Encounter and Lethal Force Incident in Conroe, Texas",
     "event_window_start": "2026-12-04T17:05:30.000Z",
@@ -98,6 +149,60 @@
         "url": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
         "source": "fox-us",
         "title": "Four officers injured in Texas shooting in suburbs north of Houston"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "e4e36c340c812b8f",
+    "topic_label": "Unauthorized Low-Altitude Aerial Leaflet Drop over Havana",
+    "event_window_start": "2026-12-04T17:14:47.000Z",
+    "event_window_end": "2026-12-04T20:54:46.000Z",
+    "article_ids": [
+      "art_1796431854427_5s3lh",
+      "art_1796407134220_lc2w1"
+    ],
+    "source_ids": [
+      "bbc",
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-05T01:45:22.560Z",
+    "updated_at": "2026-12-05T01:45:22.560Z",
+    "region_tag": "global",
+    "severity": "MODERATE",
+    "incident_type": "Aviation / Territorial Violation",
+    "synthesis": "An unidentified fixed-wing, olive-green aircraft performed a low-altitude penetration of Cuban airspace over the capital city of Havana on Friday. The aircraft conducted a flyover of the Capitolio building and deployed physical propaganda packages containing pro-democracy declarations and calls for elections. The flight represents a direct violation of territorial sovereignty and a failure of local air defense interception protocols. No state actor has claimed ownership of the aircraft, and the US Department of State has formally disclaimed involvement.",
+    "consensus": [
+      "An unidentified aircraft entered Havana airspace on Friday.",
+      "The aircraft performed low-altitude flight maneuvers over the Capitolio building.",
+      "Physical leaflets and packages were dropped from the aircraft onto the city.",
+      "The leaflets contained calls for elections, freedom of speech, and a 'declaration of independence'.",
+      "President Miguel Diaz-Canel issued a formal condemnation characterizing the event as a violation of airspace.",
+      "The US Department of State has issued a statement denying involvement."
+    ],
+    "divergence": [
+      "BBC emphasizes the event as a 'counterrevolutionary provocation' and highlights state-level narrative regarding 'escalated aggression'.",
+      "Al Jazeera includes visual observations noting the aircraft's resemblance to military-grade hardware, whereas BBC refers to the vehicle simply as a 'small plane'.",
+      "Al Jazeera omits the specific detail of the 'declaration of independence' title found on the leaflets, which was explicitly noted by the BBC."
+    ],
+    "sources": [
+      {
+        "id": "art_1796431854427_5s3lh",
+        "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace"
+      },
+      {
+        "id": "art_1796407134220_lc2w1",
+        "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jet drops leaflets over Havana that call for free elections in Cuba"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13370,247 +13475,6 @@
         "url": "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
         "source": "guardian",
         "title": "Trump backs calls for reinstatement of Jensen Huang as Nvidia CEO"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "65e52efe8639c85c",
-    "topic_label": "Termination of Toll Transport employee for smartglasses usage at LPG facility",
-    "event_window_start": "2026-11-16T18:26:38.000Z",
-    "event_window_end": "2026-11-17T02:11:43.000Z",
-    "article_ids": [
-      "art_1794882779114_nrzu2",
-      "art_1794882779741_8u01p",
-      "art_1794882780369_76t0t",
-      "art_1794882781436_k03x2",
-      "art_1794882781962_lxzgq",
-      "art_1794882782492_gfzes",
-      "art_1794882783024_zkgda",
-      "art_1794882784090_dco83",
-      "art_1794882786757_gc6i6",
-      "art_1794882788886_hqli7",
-      "art_1794855725671_m7mio",
-      "art_1794855726207_uixlh",
-      "art_1794855726907_zjtow",
-      "art_1794855727555_4y1o2",
-      "art_1794855728087_w8h8r",
-      "art_1794855730357_xjjq2",
-      "art_1794855730936_coec0",
-      "art_1794855732236_liara",
-      "art_1794855732770_qqaay"
-    ],
-    "source_ids": [
-      "guardian",
-      "fox",
-      "aljazeera"
-    ],
-    "article_count": 19,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-17T09:00:16.105Z",
-    "updated_at": "2026-11-17T09:00:16.105Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Infrastructure / Workplace Safety",
-    "synthesis": "An employee of Toll Transport, Ricardo Martins Silva, was terminated following the unauthorized use of smartglasses to capture imagery at an LPG terminal in Victoria, Australia. The termination was predicated on the risk of electrical ignition in a volatile environment, as the terminal contains flammable liquified petroleum gas. The incident represents the first documented case in Australia of workforce dismissal due to the operation of wearable smart technology in a hazardous industrial zone.",
-    "consensus": [
-      "Ricardo Martins Silva was employed by Toll Transport as an LPG tanker driver.",
-      "The employee was terminated in July 2025.",
-      "The termination occurred following the use of smartglasses to take photos at an LPG terminal.",
-      "The facility operated by Origin Energy was identified as high-risk for ignition due to the presence of liquefied petroleum gas.",
-      "This is the first reported instance in Australia of an employment termination specifically related to smartglasses usage."
-    ],
-    "divergence": [
-      "The Guardian frames the event as a precedent-setting workplace safety case emphasizing the technological risk.",
-      "The provided text lacks counter-statements from the employee regarding his intent or safety protocols followed during the photography."
-    ],
-    "sources": [
-      {
-        "id": "art_1794882779114_nrzu2",
-        "url": "https://www.theguardian.com/business/2026/nov/17/david-jones-creditors-meeting-debt-administrators",
-        "source": "guardian",
-        "title": "David Jones’ total debt is over $400m including millions owed to staff, administrators confirm"
-      },
-      {
-        "id": "art_1794882779741_8u01p",
-        "url": "https://www.theguardian.com/world/2026/nov/17/rio-tinto-250m-panguna-mine-clean-up-bougainville-png",
-        "source": "guardian",
-        "title": "Rio Tinto agrees to pay US$250m to begin repairing ‘devastation’ left by Panguna mine"
-      },
-      {
-        "id": "art_1794882780369_76t0t",
-        "url": "https://www.foxnews.com/outkick-sports/former-usmnt-coach-says-american-sports-reward-losers-leaves-manchester-united",
-        "source": "fox",
-        "title": "Former USMNT coach says 'American sports reward losers' as he leaves for Manchester United"
-      },
-      {
-        "id": "art_1794882781436_k03x2",
-        "url": "https://www.foxnews.com/outkick-sports/curt-cignetti-fires-back-indiana-easy-schedule-critics-really-dont-give",
-        "source": "fox",
-        "title": "Curt Cignetti fires back at Indiana 'easy' schedule critics: 'I really don't give a s---'"
-      },
-      {
-        "id": "art_1794882781962_lxzgq",
-        "url": "https://www.theguardian.com/technology/2026/nov/17/toll-truck-driver-fired-sacked-smartglasses-australia-ntwnfb",
-        "source": "guardian",
-        "title": "Truck driver fired for ‘unsafe’ use of smartglasses in first reported sacking over device in Australia"
-      },
-      {
-        "id": "art_1794882782492_gfzes",
-        "url": "https://www.aljazeera.com/news/2026/11/17/irish-court-jails-man-for-life-over-dublin-knife-attack-that-sparked-riots?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Irish court jails man for life over Dublin knife attack that sparked riots"
-      },
-      {
-        "id": "art_1794882783024_zkgda",
-        "url": "https://www.theguardian.com/us-news/2026/nov/16/fiona-hippo-eats-hat-cincinnati",
-        "source": "guardian",
-        "title": "Fiona the hippo under veterinary care after eating hat at Cincinnati zoo"
-      },
-      {
-        "id": "art_1794882784090_dco83",
-        "url": "https://www.foxnews.com/media/hillary-clinton-picks-foreign-politician-believes-leader-free-world",
-        "source": "fox",
-        "title": "Hillary Clinton picks a foreign politician she believes is now the ‘leader of the free world’"
-      },
-      {
-        "id": "art_1794882786757_gc6i6",
-        "url": "https://www.theguardian.com/australia-news/2026/nov/17/labor-backpacker-policy-backflip-work-regional-australia-holiday-visas",
-        "source": "guardian",
-        "title": "Labor policy backflip will allow more backpackers to work in regional Australia"
-      },
-      {
-        "id": "art_1794882788886_hqli7",
-        "url": "https://www.foxnews.com/outkick-sports/netflix-untold-series-tackles-new-york-giants-miracle-super-bowl-xlii-upset-patriots",
-        "source": "fox",
-        "title": "Netflix's 'Untold' series tackles the New York Giants' miracle Super Bowl XLII upset of the Patriots next"
-      },
-      {
-        "id": "art_1794855725671_m7mio",
-        "url": "https://www.foxnews.com/media/fox-news-present-7th-annual-all-american-christmas-tree-lighting-melania-trump-nov-20",
-        "source": "fox",
-        "title": "FOX News to present 7th annual 'All-American Christmas Tree Lighting' with Melania Trump on Nov 20"
-      },
-      {
-        "id": "art_1794855726207_uixlh",
-        "url": "https://www.foxnews.com/health/widely-used-antidepressant-outperformed-3-other-drugs-major-study-30000-people",
-        "source": "fox",
-        "title": "Widely used antidepressant outperformed by 3 other drugs in major study of 30,000 people"
-      },
-      {
-        "id": "art_1794855726907_zjtow",
-        "url": "https://www.theguardian.com/us-news/2026/nov/16/ice-agents-pepper-spray-pregnant-california-citizen",
-        "source": "guardian",
-        "title": "ICE agents pepper spray pregnant US citizen in California, video shows"
-      },
-      {
-        "id": "art_1794855727555_4y1o2",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/16/domestic-abuser-john-perkins-shotguns-kathryn-devon-police",
-        "source": "guardian",
-        "title": "Devon police allowed known abuser who shot his wife to have shotguns"
-      },
-      {
-        "id": "art_1794855728087_w8h8r",
-        "url": "https://www.foxnews.com/outkick-sports/beer-drinking-cigarette-smoking-87-year-old-viral-internet-golfer-par-3-lee-drains-another-ace",
-        "source": "fox",
-        "title": "Beer-drinking, cigarette-smoking 87-year-old viral Internet golfer 'Par 3 Lee' drains another ace"
-      },
-      {
-        "id": "art_1794855730357_xjjq2",
-        "url": "https://www.foxnews.com/outkick-sports/dan-dakich-rips-lane-kiffin-lsu-loss-texas-eliminates-tigers-cfb-playoff-picture",
-        "source": "fox",
-        "title": "Dan Dakich rips into Lane Kiffin after LSU's loss to Texas eliminates Tigers from CFB Playoff picture"
-      },
-      {
-        "id": "art_1794855730936_coec0",
-        "url": "https://www.aljazeera.com/opinions/2026/11/16/abdul-el-sayeds-victory-is-a-blow-to-the-politics-of-islamophobia?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Abdul El-Sayed’s victory is a blow to the politics of Islamophobia"
-      },
-      {
-        "id": "art_1794855732236_liara",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/nov/16/woman-accusing-david-walliams-grooming-backs-staggered-age-of-consent-call",
-        "source": "guardian",
-        "title": "Woman accusing David Walliams of grooming her backs staggered age of consent call"
-      },
-      {
-        "id": "art_1794855732770_qqaay",
-        "url": "https://www.foxnews.com/food-drink/customers-restaurant-receipt-sparks-controversy-after-6-charge-appears-to-go-box",
-        "source": "fox",
-        "title": "Customer's restaurant receipt sparks controversy after $6 charge appears for to-go box"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "b5390cf03ac883e6",
-    "topic_label": "Escalated Cross-Border Kinetic Strikes: Kerch Bridge, Energy Infrastructure, and Estonian Border Closure",
-    "event_window_start": "2026-11-16T14:22:36.000Z",
-    "event_window_end": "2026-11-16T18:15:50.000Z",
-    "article_ids": [
-      "art_1794855720501_vehyb",
-      "art_1794855722170_hj5at",
-      "art_1794855722848_dfxz2",
-      "art_1794855723402_1ga3n"
-    ],
-    "source_ids": [
-      "fox",
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 4,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-17T00:52:42.225Z",
-    "updated_at": "2026-11-17T00:52:42.225Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Ballistic / Infrastructure / Sabotage",
-    "synthesis": "The conflict has escalated to a high-intensity kinetic phase involving large-scale unmanned aerial system (UAS) saturation and long-range missile strikes. Ukraine launched a massive drone offensive—reportedly totaling over 2,000 units and Flamingo missiles—targeting the Kerch Bridge and Russian energy refineries. Simultaneously, Russia conducted a nationwide strike campaign against Ukrainian energy infrastructure, resulting in civilian fatalities and power losses for approximately 90,000 households. Furthermore, Estonia initiated a total closure of its Russian border following a physical arson attempt on a domestic drone manufacturing plant, attributing the sabotage to state-directed subversion.",
-    "consensus": [
-      "Ukraine launched a large-scale drone attack on the Kerch bridge and Russian industrial sites.",
-      "Russia intercepted/reported thousands of incoming drones and long-range missiles.",
-      "Russian strikes hit Ukrainian energy infrastructure, resulting in confirmed power outages and civilian deaths.",
-      "Estonia announced the closure of its Russian border effective December 1 following an arson attempt at a drone factory.",
-      "The suspects in the Estonian drone factory arson attempt are reported to be Latvian nationals."
-    ],
-    "divergence": [
-      "Fox highlights a trilateral summit context and a 'covert French military mission,' which are absent from other reports.",
-      "Al Jazeera centers the narrative on SpaceX/Starshield connectivity limitations impacting Ukrainian defensive capabilities, which is not mentioned in BBC or Fox reporting.",
-      "BBC provides specific telemetry (2,049 drones, 4 Flamingo missiles) while other sources focus on broader strategic impacts.",
-      "Fox labels the Russian drone offensive as the 'largest... of the war,' framing it specifically as a retaliatory action against Putin's bridge, whereas BBC attributes the massive scale to a 24-hour window of total escalation."
-    ],
-    "sources": [
-      {
-        "id": "art_1794855720501_vehyb",
-        "url": "https://www.foxnews.com/world/ukraine-hits-putins-prized-bridge-record-drone-blitz-kremlin-tells-lawmakers-prepare-victory",
-        "source": "fox",
-        "title": "Ukraine hits Putin's prized bridge in record drone blitz as Kremlin tells lawmakers to prepare for 'victory'"
-      },
-      {
-        "id": "art_1794855722170_hj5at",
-        "url": "https://www.aljazeera.com/news/2026/11/16/why-starshield-limits-are-hurting-ukraine-against-jet-powered-drones?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Why Starshield limits are hurting Ukraine against jet-powered drones"
-      },
-      {
-        "id": "art_1794855722848_dfxz2",
-        "url": "https://www.bbc.co.uk/news/articles/ckx27v6dpjz0o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Landmark Crimea bridge hit as Russia reports biggest Ukrainian drone attack of war"
-      },
-      {
-        "id": "art_1794855723402_1ga3n",
-        "url": "https://www.bbc.co.uk/news/articles/cqp83nk673reo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Estonia to close Russia border crossings after attempted drone factory arson attack"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
