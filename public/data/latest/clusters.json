@@ -1,5 +1,75 @@
 [
   {
+    "cluster_id": "181bedf15dac6fc5",
+    "topic_label": "Fallback Synthesis",
+    "event_window_start": "2026-12-07T14:24:12.000Z",
+    "event_window_end": "2026-12-07T13:06:22.000Z",
+    "article_ids": [
+      "art_1796655237270_rj96l",
+      "art_1796655237903_17c9g",
+      "art_1796655238572_vfg9h",
+      "art_1796655239235_5cyif",
+      "art_1796655239785_wl40l"
+    ],
+    "source_ids": [
+      "defensenews",
+      "aljazeera",
+      "bbc",
+      "fox"
+    ],
+    "article_count": 5,
+    "source_count": 4,
+    "qualification_status": "qualified",
+    "qualification_score": 0,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-07T16:19:02.456Z",
+    "updated_at": "2026-12-07T16:19:02.456Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "System",
+    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
+    "consensus": [
+      "Fallback activated."
+    ],
+    "divergence": [
+      "No comparative data."
+    ],
+    "sources": [
+      {
+        "id": "art_1796655237270_rj96l",
+        "url": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+        "source": "defensenews",
+        "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense"
+      },
+      {
+        "id": "art_1796655237903_17c9g",
+        "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli air strike in Gaza kills at least two Palestinians"
+      },
+      {
+        "id": "art_1796655238572_vfg9h",
+        "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
+      },
+      {
+        "id": "art_1796655239235_5cyif",
+        "url": "https://www.foxnews.com/outkick-sports/tony-stewart-takes-blowtorch-pansy-nascar-dale-jr-gives-fans-another-reason-hate-teresa-earnhardt",
+        "source": "fox",
+        "title": "Tony Stewart takes a blowtorch to 'pansy' NASCAR & Dale Jr. gives fans another reason to hate Teresa Earnhardt"
+      },
+      {
+        "id": "art_1796655239785_wl40l",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Iranians fear renewed attacks despite Israel’s leadership change"
+      }
+    ],
+    "model_used": "deterministic-fallback"
+  },
+  {
     "cluster_id": "8ae1ce1a07032709",
     "topic_label": "US F-16 Loss and Subsequent Saronic Corsair Recovery near Strait of Hormuz",
     "event_window_start": "2026-12-06T13:40:49.000Z",
@@ -13098,89 +13168,6 @@
         "url": "https://www.foxnews.com/us/pentagon-detains-senior-us-army-officer-accused-spying-russians-after-uk-arrest",
         "source": "fox-us",
         "title": "Pentagon detains senior US Army officer accused of spying for Russians after UK arrest"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "35cc6c9a6df8cff7",
-    "topic_label": "APEC Summit Convening and Concurrent Ukrainian Infrastructure Strikes",
-    "event_window_start": "2026-11-18T01:33:05.000Z",
-    "event_window_end": "2026-11-18T18:42:43.000Z",
-    "article_ids": [
-      "art_1795029719432_pkbsk",
-      "art_1795029719978_jwgqq",
-      "art_1795029721711_4y9l4",
-      "art_1794998724146_4ef5s",
-      "art_1794998741410_7hjb7",
-      "art_1794968323642_jyw0u"
-    ],
-    "source_ids": [
-      "fox",
-      "bbc",
-      "guardian",
-      "aljazeera"
-    ],
-    "article_count": 6,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-19T00:02:51.127Z",
-    "updated_at": "2026-11-19T00:02:51.127Z",
-    "region_tag": "global",
-    "severity": "HIGH",
-    "incident_type": "Diplomacy / Military Infrastructure",
-    "synthesis": "The APEC summit in Shenzhen, China, serves as the site for high-level meetings between U.S. President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin. Concurrently, the Ukrainian military conducted a large-scale drone offensive, deploying over 1,400 units to strike targets within Russian territory, including a major oil refinery in southern Russia and damage to the Crimean Bridge. The kinetic activity represents a significant escalation in force projection coinciding with active diplomatic engagement between the named global leaders.",
-    "consensus": [
-      "U.S. President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin are present in Shenzhen, China for the APEC summit.",
-      "A formal meeting between Donald Trump and Vladimir Putin is scheduled to occur on the sidelines of the summit.",
-      "Ukrainian military forces executed a large-scale aerial drone strike against Russian targets, including a major oil refinery and the Crimean Bridge.",
-      "Xi Jinping hosted Donald Trump at the Shenzhen airport upon his arrival."
-    ],
-    "divergence": [
-      "Fox News emphasizes the scale of the Ukrainian drone strike (1,400+ drones) and directly correlates the strike timing to the Putin-Trump meeting.",
-      "The Guardian and Al Jazeera focus on the diplomatic optics of the APEC summit, Xi Jinping’s reception of Trump, and the assessment of low expectations for economic breakthroughs.",
-      "BBC provides exclusive reporting on localized subterranean combat operations in a gas pipeline in Kharkiv, which is omitted by all other sources.",
-      "The Guardian frames Putin's rhetoric as 'humiliating decline' for Europe, a characterization not present in reports from other outlets."
-    ],
-    "sources": [
-      {
-        "id": "art_1795029719432_pkbsk",
-        "url": "https://www.foxnews.com/opinion/trump-cannot-deter-xi-putin-nuclear-goals-strategy-designed-one",
-        "source": "fox",
-        "title": "Trump cannot deter Xi and Putin’s nuclear goals with a strategy designed for just one"
-      },
-      {
-        "id": "art_1795029719978_jwgqq",
-        "url": "https://www.foxnews.com/world/ukraine-strikes-one-largest-oil-refineries-southern-russia-ahead-putin-trump-meeting-china",
-        "source": "fox",
-        "title": "Ukraine strikes 'one of the largest oil refineries' in southern Russia ahead of Putin-Trump meeting in China"
-      },
-      {
-        "id": "art_1795029721711_4y9l4",
-        "url": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line"
-      },
-      {
-        "id": "art_1794998724146_4ef5s",
-        "url": "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china",
-        "source": "guardian",
-        "title": "Apec summit live: Xi welcomes Trump on China visit as Putin claims Europe in ‘humiliating decline’ in speech"
-      },
-      {
-        "id": "art_1794998741410_7hjb7",
-        "url": "https://www.aljazeera.com/economy/2026/11/18/as-trump-arrives-in-china-low-expectations-for-breakthroughs-in-rivalry?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "As Trump arrives in China, low expectations for breakthroughs in rivalry"
-      },
-      {
-        "id": "art_1794968323642_jyw0u",
-        "url": "https://www.aljazeera.com/news/2026/11/18/what-is-trump-hoping-to-achieve-at-apec-meeting-in-china?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "What is Trump hoping to achieve at APEC meeting in China?"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
