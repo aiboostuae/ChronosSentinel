@@ -1,10 +1,51 @@
 {
-  "generated_at": "2026-12-08T05:32:49.872Z",
+  "generated_at": "2026-12-08T17:17:05.405Z",
   "status": "healthy",
   "clusters_count": 200,
   "impact_count": 163,
   "watchlist_count": 3,
   "latest_clusters": [
+    {
+      "cluster_id": "0234a29b272fd728",
+      "topic_label": "Pentagon Drafts Directive to Cease Ukraine Military Support and Withdraw European Troops Upon U.S. Government Shutdown",
+      "event_window_start": "2026-12-08T12:18:11.000Z",
+      "event_window_end": "2026-12-08T14:33:38.000Z",
+      "article_count": 5,
+      "source_count": 5,
+      "region_tag": "middle-east",
+      "shared_facts": [],
+      "source_differences": [],
+      "synthesis": "U.S. Defense Secretary Pete Hegseth and the Department of Defense have drafted internal orders and contingency directives to immediately halt all military assistance, intelligence sharing, and logistical support to Ukraine, while initiating the redeployment and withdrawal of American military personnel stationed across NATO member states in Europe, contingent on U.S. Congressional failure to pass federal funding prior to the Friday midnight deadline.",
+      "confidence": "",
+      "sources": [
+        {
+          "source": "aljazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+          "title": "Iran reaffirms nuclear red lines amid calls for diplomacy"
+        },
+        {
+          "source": "fox",
+          "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+          "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down"
+        },
+        {
+          "source": "fox-politics",
+          "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+          "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down"
+        },
+        {
+          "source": "defensenews",
+          "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+          "title": "Germany restores Army air defense unit 14 years after disbanding the branch"
+        },
+        {
+          "source": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
+        }
+      ],
+      "updated_at": "2026-12-08T17:16:43.831Z"
+    },
     {
       "cluster_id": "50ce2d563ee47e1a",
       "topic_label": "Fallback Synthesis",
@@ -318,35 +359,29 @@
         }
       ],
       "updated_at": "2026-12-06T23:47:46.950Z"
-    },
-    {
-      "cluster_id": "8fc621b47c302d10",
-      "topic_label": "Military Execution of Nidal Hasan by Firing Squad",
-      "event_window_start": "2026-12-06T02:51:02.000Z",
-      "event_window_end": "2026-12-06T04:39:32.000Z",
-      "article_count": 2,
-      "source_count": 2,
-      "region_tag": "global",
-      "shared_facts": [],
-      "source_differences": [],
-      "synthesis": "On December 5, at 1:17 p.m. CST, the United States military carried out the execution of Nidal Hasan, a former Army major convicted of the 2009 Fort Hood mass shooting. The execution was performed via a firing squad consisting of 14 soldiers. This event marks the first instance of a military execution by firing squad in the United States since the conclusion of the Second World War.",
-      "confidence": "",
-      "sources": [
-        {
-          "source": "defensenews",
-          "url": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/",
-          "title": "Nidal Hasan executed by firing squad at Fort Hood"
-        },
-        {
-          "source": "aljazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’"
-        }
-      ],
-      "updated_at": "2026-12-06T23:47:46.950Z"
     }
   ],
   "latest_impact": [
+    {
+      "id": "impact-0234a29b",
+      "title": "Pentagon Drafts Directive to Cease Ukraine Military Support and Withdraw European Troops Upon U.S. Government Shutdown",
+      "severity": "high",
+      "status": "active",
+      "region": "Middle East",
+      "domains": [
+        "conflict",
+        "shipping"
+      ],
+      "why_it_matters": "U.S. Defense Secretary Pete Hegseth and the Department of Defense have drafted internal orders and contingency directives to immediately halt all military assistance, intelligence sharing, and logistical support to Ukraine, while initiating the redeployment and withdrawal of American military personnel stationed across NATO member states in Europe, contingent on U.S. Congressional failure to pass federal funding prior to the Friday midnight deadline.",
+      "evidence_summary": "5 source(s), low confidence.",
+      "confidence_label": "low",
+      "corroboration_level": "high",
+      "source_count": 5,
+      "related_cluster_id": "0234a29b272fd728",
+      "related_watchlist_id": null,
+      "operator_hint": "Verify kinetic assets and deployment paths; cross-reference military feeds.",
+      "updated_at": "2026-12-08T17:16:43.831Z"
+    },
     {
       "id": "impact-8ae1ce1a",
       "title": "US F-16 Loss and Subsequent Saronic Corsair Recovery near Strait of Hormuz",
@@ -526,26 +561,6 @@
       "related_watchlist_id": null,
       "operator_hint": "Verify kinetic assets and deployment paths; cross-reference military feeds.",
       "updated_at": "2026-12-06T08:43:34.977Z"
-    },
-    {
-      "id": "impact-528db3c2",
-      "title": "Homicide of Jie Cai Liang following subway assault",
-      "severity": "high",
-      "status": "active",
-      "region": "Global",
-      "domains": [
-        "shipping",
-        "instability"
-      ],
-      "why_it_matters": "Jie Cai 'Jacky' Liang, a 42-year-old chef, died at Maimonides Medical Center on Friday, nine days after sustaining severe head trauma during a physical assault by three individuals inside a Brooklyn D train car on Thanksgiving Eve. The victim was rendered paralyzed and required life support before succumbing to his injuries. The event triggered a public assembly of approximately 10,000 demonstrators, led by local officials, who marched across the Brooklyn Bridge to City Hall to protest transit safety conditions and demand an investigation into the fatal beating.",
-      "evidence_summary": "3 source(s), low confidence.",
-      "confidence_label": "low",
-      "corroboration_level": "moderate",
-      "source_count": 3,
-      "related_cluster_id": "528db3c2e4c30d60",
-      "related_watchlist_id": null,
-      "operator_hint": "Check maritime transit logs (Suez/Strait of Hormuz) and shipping carrier bulletins.",
-      "updated_at": "2026-12-06T17:38:05.261Z"
     }
   ]
 }

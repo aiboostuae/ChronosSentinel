@@ -1,5 +1,80 @@
 [
   {
+    "cluster_id": "0234a29b272fd728",
+    "topic_label": "Pentagon Drafts Directive to Cease Ukraine Military Support and Withdraw European Troops Upon U.S. Government Shutdown",
+    "event_window_start": "2026-12-08T12:18:11.000Z",
+    "event_window_end": "2026-12-08T14:33:38.000Z",
+    "article_ids": [
+      "art_1796744054624_r5ug0",
+      "art_1796744055860_eriil",
+      "art_1796744057205_hdac5",
+      "art_1796744057769_akbcl",
+      "art_1796744058392_thkha"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-politics",
+      "defensenews",
+      "bbc"
+    ],
+    "article_count": 5,
+    "source_count": 5,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-08T17:16:43.831Z",
+    "updated_at": "2026-12-08T17:16:43.831Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Military / Defense",
+    "synthesis": "U.S. Defense Secretary Pete Hegseth and the Department of Defense have drafted internal orders and contingency directives to immediately halt all military assistance, intelligence sharing, and logistical support to Ukraine, while initiating the redeployment and withdrawal of American military personnel stationed across NATO member states in Europe, contingent on U.S. Congressional failure to pass federal funding prior to the Friday midnight deadline.",
+    "consensus": [
+      "Defense Secretary Pete Hegseth drafted contingency directives linked to the Friday midnight U.S. federal funding expiration deadline.",
+      "The directive orders the suspension of U.S. weapons deliveries, logistical assistance, and intelligence access for Ukrainian forces in the event of a government shutdown.",
+      "The plan outlines the physical redeployment and removal of U.S. armed forces currently deployed in European NATO countries."
+    ],
+    "divergence": [
+      "BBC explicitly frames the drafted directive as a deliberate leverage mechanism designed by the administration to force congressional lawmakers into passing a budget agreement before the deadline.",
+      "Fox News emphasizes the immediate operational vulnerability created for Ukrainian combat operations and U.S. regional footprint in Europe based on internal leaks from senior Pentagon officials.",
+      "Al Jazeera and Defense News omit the U.S. defense contingency directive entirely, focusing instead on Iranian diplomatic nuclear posture statements and Germany's reestablishment of its army air defense branch (Heeresflugabwehr) in Lüneburg."
+    ],
+    "sources": [
+      {
+        "id": "art_1796744054624_r5ug0",
+        "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Iran reaffirms nuclear red lines amid calls for diplomacy"
+      },
+      {
+        "id": "art_1796744055860_eriil",
+        "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+        "source": "fox",
+        "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down"
+      },
+      {
+        "id": "art_1796744057205_hdac5",
+        "url": "https://www.foxnews.com/politics/pentagon-preps-serious-plan-cut-ukraine-aid-pull-nearly-all-troops-europe-government-shuts-down",
+        "source": "fox-politics",
+        "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down"
+      },
+      {
+        "id": "art_1796744057769_akbcl",
+        "url": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+        "source": "defensenews",
+        "title": "Germany restores Army air defense unit 14 years after disbanding the branch"
+      },
+      {
+        "id": "art_1796744058392_thkha",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
+      }
+    ],
+    "model_used": "gemini-3.5-flash"
+  },
+  {
     "cluster_id": "50ce2d563ee47e1a",
     "topic_label": "Fallback Synthesis",
     "event_window_start": "2026-12-08T03:26:32.000Z",
@@ -13124,67 +13199,6 @@
         "url": "https://www.aljazeera.com/news/2026/11/18/why-democrat-mary-peltolas-us-senate-win-in-alaska-matters?traffic_source=rss",
         "source": "aljazeera",
         "title": "Why Democrat Mary Peltola’s US Senate win in Alaska matters"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "b0744b72aa2b38f7",
-    "topic_label": "US Drone Strike on La Negra Francisca Duarte II",
-    "event_window_start": "2026-11-18T01:04:43.000Z",
-    "event_window_end": "2026-11-18T18:14:57.000Z",
-    "article_ids": [
-      "art_1795029720527_s78u0",
-      "art_1795029721091_9vaeq",
-      "art_1794968315274_k9al0"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-politics",
-      "aljazeera"
-    ],
-    "article_count": 3,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-19T00:02:51.127Z",
-    "updated_at": "2026-11-19T00:02:51.127Z",
-    "region_tag": "global",
-    "severity": "HIGH",
-    "incident_type": "Maritime / Military Strike",
-    "synthesis": "On March 17, 2026, a US-operated drone launched from a naval vessel struck the Ecuadorian fishing boat 'La Negra Francisca Duarte II' near the Galápagos Islands. The kinetic impact resulted in the total destruction and sinking of the vessel by fire, forcing the crew to abandon ship. US Southern Command justifies the strike as an operation against a suspected narco-trafficking vessel, resulting in two confirmed fatalities among those on board. 16 surviving crew members have initiated a federal lawsuit in Pennsylvania seeking restitution and an end to the US maritime strike campaign in the region.",
-    "consensus": [
-      "A US-launched drone strike targeted and destroyed the fishing vessel La Negra Francisca Duarte II on March 17, 2026.",
-      "The incident occurred near the Galápagos Islands.",
-      "The strike resulted in the vessel being set ablaze and sinking.",
-      "Two individuals were killed during the operation.",
-      "The surviving 16 crew members have filed a lawsuit against the US government in a Pennsylvania federal court."
-    ],
-    "divergence": [
-      "Fox/Fox-Politics sources focus on the U.S. Southern Command narrative framing the vessel as a target for 'narco-trafficking' based on intelligence.",
-      "Aljazeera omits the specific US Southern Command intelligence claims regarding drug trafficking, focusing instead on the legal petition and the captain's account of economic loss.",
-      "All sources utilize sanitized language such as 'strike against a low-profile vessel' rather than specifying the destruction of a civilian-registered fishing craft."
-    ],
-    "sources": [
-      {
-        "id": "art_1795029720527_s78u0",
-        "url": "https://www.foxnews.com/politics/16-ecuadorian-fishermen-sue-us-government-allege-drone-attack-destroyed-boat-galapagos",
-        "source": "fox",
-        "title": "16 Ecuadorian fishermen sue US government, allege drone attack destroyed their boat near the Galápagos"
-      },
-      {
-        "id": "art_1795029721091_9vaeq",
-        "url": "https://www.foxnews.com/politics/16-ecuadorian-fishermen-sue-us-government-allege-drone-attack-destroyed-boat-galapagos",
-        "source": "fox-politics",
-        "title": "16 Ecuadorian fishermen sue US government, allege drone attack destroyed their boat near the Galápagos"
-      },
-      {
-        "id": "art_1794968315274_k9al0",
-        "url": "https://www.aljazeera.com/news/2026/11/18/ecuadorian-fishermen-sue-trump-administration-over-drone-strike?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Ecuadorian fishermen sue Trump administration over drone strike"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
