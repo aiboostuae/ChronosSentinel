@@ -1,5 +1,74 @@
 [
   {
+    "cluster_id": "4747175019d90b98",
+    "topic_label": "Fallback Synthesis",
+    "event_window_start": "2026-12-11T10:00:54.000Z",
+    "event_window_end": "2026-12-11T09:57:12.000Z",
+    "article_ids": [
+      "art_1796984418445_cfbcf",
+      "art_1796984419005_ln7ku",
+      "art_1796984419548_agstw",
+      "art_1796984420180_jdw0s",
+      "art_1796984420728_asiwt"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-politics"
+    ],
+    "article_count": 5,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-11T11:40:10.507Z",
+    "updated_at": "2026-12-11T11:40:10.507Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "System",
+    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
+    "consensus": [
+      "Fallback activated."
+    ],
+    "divergence": [
+      "No comparative data."
+    ],
+    "sources": [
+      {
+        "id": "art_1796984418445_cfbcf",
+        "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike"
+      },
+      {
+        "id": "art_1796984419005_ln7ku",
+        "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US, South Korea agree to resume nuclear submarine and fuel talks"
+      },
+      {
+        "id": "art_1796984419548_agstw",
+        "url": "https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup"
+      },
+      {
+        "id": "art_1796984420180_jdw0s",
+        "url": "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests",
+        "source": "fox",
+        "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests"
+      },
+      {
+        "id": "art_1796984420728_asiwt",
+        "url": "https://www.foxnews.com/politics/dc-leaders-urge-incoming-dem-governors-pull-national-guard-troops-white-house-touts-20000-arrests",
+        "source": "fox-politics",
+        "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests"
+      }
+    ],
+    "model_used": "deterministic-fallback"
+  },
+  {
     "cluster_id": "29f707dfcf93d56c",
     "topic_label": "Unmanned Aerial Vehicle Strike Attempt on Colombian Presidential Helicopter",
     "event_window_start": "2026-12-09T22:26:58.000Z",
@@ -12720,56 +12789,6 @@
         "url": "https://www.foxnews.com/politics/senate-republicans-break-through-washington-gridlock-massive-american-energy-data-center-overhaul",
         "source": "fox-politics",
         "title": "Senate Republicans break through Washington gridlock with massive American energy, data center overhaul"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "5d5dead92c9c7078",
-    "topic_label": "Federal Arrest of Younes Moustafa Younes for Material Support and Evidence Destruction",
-    "event_window_start": "2026-11-20T08:09:46.000Z",
-    "event_window_end": "2026-11-20T08:09:46.000Z",
-    "article_ids": [
-      "art_1795162613601_1cgpm",
-      "art_1795162614152_8enpg"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-20T12:40:04.625Z",
-    "updated_at": "2026-11-20T12:40:04.625Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Counter-Terrorism / Finance",
-    "synthesis": "Younes Moustafa Younes, a 34-year-old resident of Lavonia, Georgia, was arrested by federal agents on November 18 following allegations of facilitating $26,000 in cryptocurrency transfers to ISIS-linked entities. During a search of his residence, FBI investigators recovered physical evidence—specifically cellphones and documents—that had been intentionally damaged and submerged in liquid, resulting in charges of international money laundering and destruction of evidence.",
-    "consensus": [
-      "Younes Moustafa Younes was arrested on November 18, 2024.",
-      "The suspect is accused of sending $26,000 in cryptocurrency to individuals and groups linked to ISIS.",
-      "Federal charges include one count of international money laundering and one count of destruction of evidence.",
-      "FBI investigators discovered shredded documents and damaged cellphones submerged in liquid at the suspect's residence."
-    ],
-    "divergence": [
-      "The provided articles are identical in content and sourcing (Fox/Fox-US), resulting in no divergence in narrative framing or reported facts."
-    ],
-    "sources": [
-      {
-        "id": "art_1795162613601_1cgpm",
-        "url": "https://www.foxnews.com/us/fbi-arrests-georgia-man-accused-sending-cryptocurrency-isis-linked-individuals-groups",
-        "source": "fox",
-        "title": "FBI arrests Georgia man accused of sending cryptocurrency to ISIS-linked individuals and groups"
-      },
-      {
-        "id": "art_1795162614152_8enpg",
-        "url": "https://www.foxnews.com/us/fbi-arrests-georgia-man-accused-sending-cryptocurrency-isis-linked-individuals-groups",
-        "source": "fox-us",
-        "title": "FBI arrests Georgia man accused of sending cryptocurrency to ISIS-linked individuals and groups"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
