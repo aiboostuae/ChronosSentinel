@@ -1,5 +1,339 @@
 [
   {
+    "cluster_id": "a950e177d0041bc3",
+    "topic_label": "Categorical Analysis of Regional Geopolitical Reporting",
+    "event_window_start": "2026-12-13T06:06:10.000Z",
+    "event_window_end": "2026-12-13T06:28:21.000Z",
+    "article_ids": [
+      "art_1797150008836_9ed3x",
+      "art_1797150009392_b4am5",
+      "art_1797150009952_n35qn",
+      "art_1797150010507_nrhdx"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 4,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-14T00:14:18.947Z",
+    "updated_at": "2026-12-14T00:14:18.947Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Diplomacy / Commentary",
+    "synthesis": "The provided articles represent an aggregate of editorial commentary and localized political reporting regarding regional tensions. The physical actions described range from civil unrest in Lebanon involving Hezbollah supporters clashing with security forces over legal proceedings, to political maneuvering in the Israeli Knesset, and political analysis concerning Ansar Allah's governance in Yemen and US diplomatic rhetoric regarding West Bank violence. No singular kinetic event or synchronized crisis is identified across these distinct reports.",
+    "consensus": [
+      "Hezbollah supporters have engaged in protests in Lebanon for 12 consecutive days.",
+      "Protests in Lebanon were triggered by the referral of a truck explosives case to a special criminal court.",
+      "Gadi Eisenkot has formed an Israeli government cabinet without a Jewish parliamentary majority.",
+      "US Ambassador Mike Huckabee issued a statement characterizing the scale of violence between Palestinians and Israelis in the West Bank.",
+      "Mahdi al-Mashat has headed the Houthi-led Supreme Political Council in Yemen since 2018."
+    ],
+    "divergence": [
+      "Al Jazeera's coverage of Israeli politics frames the formation of the new government as an 'exclusion' of Palestinian citizens, focusing on the absence of political inclusion despite parliamentary reliance on Palestinian-aligned party support.",
+      "Al Jazeera's report on Mike Huckabee contrasts the ambassador's claims of relative violence against specific injury statistics (79 Palestinians injured vs 4 Israelis) to challenge the accuracy of the diplomatic statement.",
+      "The provided articles represent disparate political subjects rather than a single coherent incident, indicating these reports are editorial summaries rather than synchronized news coverage of a specific kinetic development."
+    ],
+    "sources": [
+      {
+        "id": "art_1797150008836_9ed3x",
+        "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "What the Houthis really want"
+      },
+      {
+        "id": "art_1797150009392_b4am5",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Hezbollah supporters protest in Lebanon for 12th straight day"
+      },
+      {
+        "id": "art_1797150009952_n35qn",
+        "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel’s new government seals the exclusion of Palestinian citizens"
+      },
+      {
+        "id": "art_1797150010507_nrhdx",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "e5ca1f9e8177d3f7",
+    "topic_label": "Unrelated Disparate News Cycles",
+    "event_window_start": "2026-12-13T03:12:04.000Z",
+    "event_window_end": "2026-12-13T06:34:03.000Z",
+    "article_ids": [
+      "art_1797150008247_5f30n",
+      "art_1797150016160_ouibt",
+      "art_1797150017032_2jaue",
+      "art_1797150017937_75mwp",
+      "art_1797150019107_pcz8n",
+      "art_1797150020793_8a68r",
+      "art_1797150021665_0bphs"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-politics"
+    ],
+    "article_count": 7,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-14T00:14:18.947Z",
+    "updated_at": "2026-12-14T00:14:18.947Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Political / Domestic News",
+    "synthesis": "This analysis consolidates multiple unrelated reporting streams. Al Jazeera reports on the interior decoration choices of a US Senator involving an inert bomb casing. Fox News and related outlets report on the electoral outcomes of Louisiana Congressional runoff elections and electoral aftermath, specifically the victory of candidates Gabe Firment and Blake Miguez, alongside broader discourse on the 2026 midterm election results and party standings.",
+    "consensus": [
+      "Republican Gabe Firment defeated Democrat Pat Moore in Louisiana's 5th Congressional District runoff.",
+      "Republican Blake Miguez defeated Democrat Chauna Banks in Louisiana's 6th Congressional District runoff.",
+      "Associated Press verified the election results.",
+      "Senator James Lankford (R-OK) maintains a decorated inert bomb casing in his office."
+    ],
+    "divergence": [
+      "Al Jazeera focuses on Senator Lankford's choice of office decor, which is absent from Fox News reporting.",
+      "Fox News frames the election results within the context of 'midterm bloodbaths' and 'Trump country victories,' which Al Jazeera does not address.",
+      "The sources provided cover entirely separate domains of news (legislative office decor vs. regional election results) with no overlap in event narrative."
+    ],
+    "sources": [
+      {
+        "id": "art_1797150008247_5f30n",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US Senator displays bomb casing decorated for Christmas"
+      },
+      {
+        "id": "art_1797150016160_ouibt",
+        "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+        "source": "fox",
+        "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture"
+      },
+      {
+        "id": "art_1797150017032_2jaue",
+        "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+        "source": "fox-politics",
+        "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture"
+      },
+      {
+        "id": "art_1797150017937_75mwp",
+        "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+        "source": "fox",
+        "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown"
+      },
+      {
+        "id": "art_1797150019107_pcz8n",
+        "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+        "source": "fox-politics",
+        "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown"
+      },
+      {
+        "id": "art_1797150020793_8a68r",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Vance warns against the rise of socialism in US"
+      },
+      {
+        "id": "art_1797150021665_0bphs",
+        "url": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first",
+        "source": "fox",
+        "title": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "010a17c9914383f3",
+    "topic_label": "Multinational Political and Immigration Policy Developments",
+    "event_window_start": "2026-12-13T04:13:21.000Z",
+    "event_window_end": "2026-12-13T05:32:43.000Z",
+    "article_ids": [
+      "art_1797150012187_zh02y",
+      "art_1797150012746_4z39l",
+      "art_1797150014996_38psw"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 3,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-14T00:14:18.947Z",
+    "updated_at": "2026-12-14T00:14:18.947Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Political / Diplomatic",
+    "synthesis": "Current events involve distinct, unrelated socio-political developments across three jurisdictions: Italian citizens are organizing demonstrations against the Meloni administration regarding economic policy; French political actor David Lisnard has scheduled a public campaign rally in Lyon to contest the presidency; and the United States Supreme Court is reviewing the legal framework of an immigration policy involving the deportation of non-citizens to third-party nations.",
+    "consensus": [
+      "Italian protesters are publicly demanding the resignation of the Meloni government.",
+      "David Lisnard is conducting a political campaign rally in Lyon with an expected attendance of 12,000.",
+      "The US Supreme Court is hearing oral arguments regarding the legality of third-country deportation programs."
+    ],
+    "divergence": [
+      "Al Jazeera frames the Italian protests as a reaction to systemic economic failure and wage stagnation.",
+      "Al Jazeera frames David Lisnard’s rally as a strategic maneuver within the established French electoral poll rankings.",
+      "BBC frames the US deportation program through the lens of personal migrant narratives and specific legal oversight, contrasting with the general political reporting of the other articles."
+    ],
+    "sources": [
+      {
+        "id": "art_1797150012187_zh02y",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Protests in Italy call for Meloni’s resignation over high cost of living"
+      },
+      {
+        "id": "art_1797150012746_4z39l",
+        "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "French right-wing mayor to hold first major presidential campaign rally"
+      },
+      {
+        "id": "art_1797150014996_38psw",
+        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "cb22336d5ebd698b",
+    "topic_label": "Analysis of Disparate Sports and Entertainment Media Reports",
+    "event_window_start": "2026-12-13T03:25:34.000Z",
+    "event_window_end": "2026-12-13T01:45:11.000Z",
+    "article_ids": [
+      "art_1797150006270_hy3we",
+      "art_1797150011631_u8cvu",
+      "art_1797150013854_ac15x",
+      "art_1797150019658_rylet"
+    ],
+    "source_ids": [
+      "fox"
+    ],
+    "article_count": 4,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-14T00:14:18.947Z",
+    "updated_at": "2026-12-14T00:14:18.947Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "Media Content Aggregation",
+    "synthesis": "The provided text fragments are unrelated news snippets from a single media source concerning various professional and collegiate athletic events. These include athlete personnel changes such as Drew Mestemaker declaring for the NFL Draft, athletic performance highlights including Alicia Tournebize's dunk at a college basketball game, and the results of a professional mixed martial arts event (UFC 335) involving Charles Oliveira and Diego Lopes. None of these reports describe a singular kinetic event or security incident.",
+    "consensus": [
+      "Drew Mestemaker has declared for the NFL Draft.",
+      "Alicia Tournebize completed a two-handed dunk during a college basketball game.",
+      "UFC 335 occurred at the T-Mobile Arena in Las Vegas.",
+      "Danny Ramirez and Fernando Mendoza are public figures referenced in separate entertainment and sports contexts."
+    ],
+    "divergence": [
+      "The source focuses exclusively on sports and entertainment content.",
+      "There is no shared narrative or event connection between the four provided text fragments; they are distinct, unrelated news items.",
+      "The source includes affiliate marketing links for sports betting, which functions as a secondary purpose to the reported information."
+    ],
+    "sources": [
+      {
+        "id": "art_1797150006270_hy3we",
+        "url": "https://www.foxnews.com/outkick-sports/avengers-doomsday-hero-finds-reason-dislike-raiders-qb-fernando-mendoza",
+        "source": "fox",
+        "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza"
+      },
+      {
+        "id": "art_1797150011631_u8cvu",
+        "url": "https://www.foxnews.com/outkick-sports/diego-lopes-defeats-charles-oliveira-brutal-first-round-knockout-ufc-335-main-event",
+        "source": "fox",
+        "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event"
+      },
+      {
+        "id": "art_1797150013854_ac15x",
+        "url": "https://www.foxnews.com/outkick-sports/south-carolina-tallest-player-alicia-tournebize-dunks-rare-womens-college-basketball-feat",
+        "source": "fox",
+        "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat"
+      },
+      {
+        "id": "art_1797150019658_rylet",
+        "url": "https://www.foxnews.com/outkick-sports/major-domino-falls-highly-touted-qb-class-oklahoma-state-drew-mestemaker-officially-enters-nfl-draft",
+        "source": "fox",
+        "title": "Major domino falls in highly touted QB class as Oklahoma State's Drew Mestemaker officially enters NFL Draft"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "b9f7934f0ef5b769",
+    "topic_label": "Security Breach: Unauthorized Minor Access to Restricted Airside and International Flight at OR Tambo International Airport",
+    "event_window_start": "2026-12-13T04:37:08.000Z",
+    "event_window_end": "2026-12-13T06:59:45.000Z",
+    "article_ids": [
+      "art_1797150007002_ohi1s",
+      "art_1797150011069_qrs2b",
+      "art_1797150013301_y3mio"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 3,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-14T00:14:18.947Z",
+    "updated_at": "2026-12-14T00:14:18.947Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Aviation Security Breach",
+    "synthesis": "A 16-year-old individual successfully bypassed all mandatory passenger screening, immigration checkpoints, and boarding verification protocols at OR Tambo International Airport in Johannesburg on December 5. The subject accessed restricted airside zones and boarded an international flight bound for Hong Kong without a valid passport or ticket. The incident indicates a total failure of physical security, access control, and identity verification systems at a major international transit hub.",
+    "consensus": [
+      "A 16-year-old male breached security at OR Tambo International Airport on December 5.",
+      "The subject boarded an international flight to Hong Kong without undergoing document or identity checks.",
+      "The subject bypassed standard check-in and boarding procedures entirely.",
+      "Airports Company South Africa (ACSA) confirmed an investigation is underway but has not provided details on how the subject accessed restricted areas."
+    ],
+    "divergence": [
+      "Al Jazeera focuses on the procedural failure and the resulting investigation, omitting specific details on how the subject physically evaded ground crew during the boarding process.",
+      "The reporting frames the event as an 'incident' rather than a catastrophic failure of national border security and aviation infrastructure."
+    ],
+    "sources": [
+      {
+        "id": "art_1797150007002_ohi1s",
+        "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Escaped tiger captured in India after eight-day search"
+      },
+      {
+        "id": "art_1797150011069_qrs2b",
+        "url": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "South Africa’s poorest pupils still learning under asbestos roofs"
+      },
+      {
+        "id": "art_1797150013301_y3mio",
+        "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "South Africa probing teen’s flight to Hong Kong without documents check"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "8a47416131feb963",
     "topic_label": "Airstrike on Al-Mawasi Displacement Tent",
     "event_window_start": "2026-12-12T12:44:39.000Z",
@@ -12476,298 +12810,5 @@
       }
     ],
     "model_used": "deterministic-fallback"
-  },
-  {
-    "cluster_id": "b0262f223f483e0e",
-    "topic_label": "Fallback Synthesis",
-    "event_window_start": "2026-11-20T23:06:41.000Z",
-    "event_window_end": "2026-11-21T01:44:09.000Z",
-    "article_ids": [
-      "art_1795235014774_cgmni",
-      "art_1795217419812_3dov3"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-21T09:18:46.496Z",
-    "updated_at": "2026-11-21T09:18:46.496Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "System",
-    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
-    "consensus": [
-      "Fallback activated."
-    ],
-    "divergence": [
-      "No comparative data."
-    ],
-    "sources": [
-      {
-        "id": "art_1795235014774_cgmni",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/cop31-deal-stalls-as-nations-struggle-to-agree-on-climate-plan?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "COP31 deal stalls as nations struggle to agree on climate plan"
-      },
-      {
-        "id": "art_1795217419812_3dov3",
-        "url": "https://www.aljazeera.com/news/2026/11/20/fossil-fuel-talks-deadlock-pushes-cop31-climate-summit-into-overtime?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Fossil fuel talks deadlock pushes COP31 climate summit into overtime"
-      }
-    ],
-    "model_used": "deterministic-fallback"
-  },
-  {
-    "cluster_id": "ddca42fc93333729",
-    "topic_label": "Cross-Border Kinetic Escalation: Kerch Bridge Sabotage and NATO Airspace Breach",
-    "event_window_start": "2026-11-20T13:23:53.000Z",
-    "event_window_end": "2026-11-20T18:37:35.000Z",
-    "article_ids": [
-      "art_1795217413591_98s10",
-      "art_1795195347586_spqnr",
-      "art_1795195348210_k4b6p",
-      "art_1795195349550_xuerb",
-      "art_1795195350637_t2q3r",
-      "art_1795195352760_vxr1n",
-      "art_1795195354053_igstd"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "guardian",
-      "bbc",
-      "fox"
-    ],
-    "article_count": 7,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-21T02:11:22.674Z",
-    "updated_at": "2026-11-21T02:11:22.674Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Ballistic / Infrastructure",
-    "synthesis": "Ukrainian forces executed a multi-day precision strike against the Kerch Bridge, rendering both road and rail sections inoperable. In direct retaliation, the Russian Federation launched a coordinated, nationwide ballistic and cruise missile bombardment against Ukrainian urban infrastructure. During this assault, three Russian aerial assets, identified as two cruise missiles and one drone, breached NATO-member Poland’s airspace; a Kh-101 cruise missile impacted rural territory near Nowy Lipowiec, 50km from the Ukrainian border. The escalation occurred immediately following a high-level summit between Russia, the US, and China.",
-    "consensus": [
-      "Ukrainian strikes resulted in the functional destruction of the Kerch Bridge road and rail segments.",
-      "Russia launched a large-scale nationwide missile and drone assault across Ukraine, resulting in at least 8-9 fatalities and dozens of injuries.",
-      "Three Russian aerial objects, including Kh-101 cruise missiles, violated Polish sovereign airspace.",
-      "The kinetic events coincided with major Western military exercises in the region.",
-      "Russian strikes targeted civilian infrastructure, including bridges in Kyiv and railway stations."
-    ],
-    "divergence": [
-      "The Guardian and BBC report the Polish breach as involving three objects (two missiles, one drone), while the Polish Prime Minister characterizes the event as an 'intentional provocation'.",
-      "Fox News frames the escalation in the context of the recent summit between Putin, Trump, and Xi, emphasizing the dissonance between diplomatic negotiations and ground-level kinetic action.",
-      "Al Jazeera focuses on the strategic impact of the Kerch Bridge destruction on Russian supply lines, omitting the specific details of the NATO airspace breach found in the other reports.",
-      "BBC reports nine deaths in Ukraine, whereas Fox News and The Guardian specify eight, indicating variations in casualty reporting metrics."
-    ],
-    "sources": [
-      {
-        "id": "art_1795217413591_98s10",
-        "url": "https://www.aljazeera.com/news/2026/11/20/ukraine-strikes-kerch-bridge-as-putin-ally-declares-no-one-needs?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Ukraine strikes Kerch Bridge as Putin ally declares ‘no one needs Europe’"
-      },
-      {
-        "id": "art_1795195347586_spqnr",
-        "url": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
-        "source": "guardian",
-        "title": "Russian missiles and drone hit Poland during attacks on Ukraine"
-      },
-      {
-        "id": "art_1795195348210_k4b6p",
-        "url": "https://www.bbc.co.uk/news/videos/c65y19wy3xl8o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "What we know about the latest Russian missile strikes on Ukraine"
-      },
-      {
-        "id": "art_1795195349550_xuerb",
-        "url": "https://www.foxnews.com/world/putin-launches-ukraine-barrage-hours-after-trump-meeting-amid-alleged-russian-missile-breach-nato-airspace",
-        "source": "fox",
-        "title": "Putin launches Ukraine barrage hours after Trump meeting amid alleged Russian missile breach of NATO airspace"
-      },
-      {
-        "id": "art_1795195350637_t2q3r",
-        "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk"
-      },
-      {
-        "id": "art_1795195352760_vxr1n",
-        "url": "https://www.aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Poland condemns Russian ‘provocation’ after airspace violations"
-      },
-      {
-        "id": "art_1795195354053_igstd",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/20/poland-hit-by-at-least-one-russian-missile-says-polish-govt?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Poland hit by at least one Russian missile, says Polish govt"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "9d837b469dc2aabe",
-    "topic_label": "Jonathan Rinderknecht Federal Arson Conviction: 2025 Pacific Palisades Wildfire",
-    "event_window_start": "2026-11-20T23:10:38.000Z",
-    "event_window_end": "2026-11-20T23:10:38.000Z",
-    "article_ids": [
-      "art_1795217417645_k2qu8",
-      "art_1795217418194_mdsvo"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-21T02:11:22.674Z",
-    "updated_at": "2026-11-21T02:11:22.674Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Judicial / Arson",
-    "synthesis": "Jonathan Rinderknecht, a 30-year-old individual, has been convicted on all federal arson charges related to the 2025 Pacific Palisades wildfire. The wildfire event resulted in 12 fatalities and the destruction of approximately 7,000 residential structures. This verdict follows a second federal trial in Los Angeles, after an initial trial ended in a hung jury in June 2025. Prosecution established the defendant's culpability in the incendiary destruction of property.",
-    "consensus": [
-      "Jonathan Rinderknecht was convicted on federal arson charges.",
-      "The 2025 Pacific Palisades wildfire resulted in 12 deaths.",
-      "The wildfire destroyed nearly 7,000 homes.",
-      "The initial trial resulted in a hung jury; the second trial resulted in a guilty verdict."
-    ],
-    "divergence": [
-      "Both provided sources are identical in text, content, and framing; therefore, no cross-source divergence exists.",
-      "The articles utilize a narrative link to the Luigi Mangione case to increase media engagement, which is extraneous to the physical facts of the wildfire arson case."
-    ],
-    "sources": [
-      {
-        "id": "art_1795217417645_k2qu8",
-        "url": "https://www.foxnews.com/us/verdict-reached-los-angeles-retrial-2025-pacific-palisades-wildfire-killed-12-people",
-        "source": "fox",
-        "title": "Verdict reached in Los Angeles retrial over 2025 Pacific Palisades wildfire that killed 12 people"
-      },
-      {
-        "id": "art_1795217418194_mdsvo",
-        "url": "https://www.foxnews.com/us/verdict-reached-los-angeles-retrial-2025-pacific-palisades-wildfire-killed-12-people",
-        "source": "fox-us",
-        "title": "Verdict reached in Los Angeles retrial over 2025 Pacific Palisades wildfire that killed 12 people"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "13d152c663ca2b09",
-    "topic_label": "Prolonged Lethal Injection Procedure of Reinaldo Dennes",
-    "event_window_start": "2026-11-20T05:56:28.000Z",
-    "event_window_end": "2026-11-20T05:56:28.000Z",
-    "article_ids": [
-      "art_1795162624914_vet0p",
-      "art_1795162626224_skvdc"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-21T02:11:22.674Z",
-    "updated_at": "2026-11-21T02:11:22.674Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "State Execution / Medical Procedure Failure",
-    "synthesis": "On Thursday at the state penitentiary in Huntsville, Texas, the state conducted the lethal injection of Reinaldo Dennes. Prison staff failed to establish immediate IV access, resulting in a procedure that spanned 63 minutes. During the extended attempt to secure veins for the administration of chemicals, the subject verbally indicated physical pain before being pronounced dead at 7:08 p.m.",
-    "consensus": [
-      "Reinaldo Dennes was executed by the state of Texas via lethal injection.",
-      "The procedure took 63 minutes to complete.",
-      "Prison staff encountered difficulty establishing IV access.",
-      "Dennes was pronounced dead at 7:08 p.m.",
-      "The subject complained of pain during the process."
-    ],
-    "divergence": [
-      "Fox and Fox-US utilized identical reporting language, omitting specific details regarding the specific medical equipment or chemical protocols used to facilitate the execution.",
-      "Neither source provided an independent medical analysis of the procedure duration compared to standard lethal injection protocols.",
-      "The sources prioritized the state's claim that 'all execution procedures were followed' without detailing the specific criteria for compliance during the failed access attempt."
-    ],
-    "sources": [
-      {
-        "id": "art_1795162624914_vet0p",
-        "url": "https://www.foxnews.com/us/texas-inmate-execution-takes-over-hour-prison-staff-struggle-find-suitable-veins",
-        "source": "fox",
-        "title": "Texas inmate's execution takes over an hour as prison staff struggle to find suitable veins"
-      },
-      {
-        "id": "art_1795162626224_skvdc",
-        "url": "https://www.foxnews.com/us/texas-inmate-execution-takes-over-hour-prison-staff-struggle-find-suitable-veins",
-        "source": "fox-us",
-        "title": "Texas inmate's execution takes over an hour as prison staff struggle to find suitable veins"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "d1f210a979e44983",
-    "topic_label": "CENTCOM Kinetic Interdiction of MV Ocean Molica and Tanker Attacks in Strait of Hormuz",
-    "event_window_start": "2026-11-20T06:03:03.000Z",
-    "event_window_end": "2026-11-20T23:15:20.000Z",
-    "article_ids": [
-      "art_1795217417107_2xjdn",
-      "art_1795162622836_1kiao"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-21T02:11:22.674Z",
-    "updated_at": "2026-11-21T02:11:22.674Z",
-    "region_tag": "global",
-    "severity": "HIGH",
-    "incident_type": "Maritime / Military Interdiction",
-    "synthesis": "US Central Command (CENTCOM) conducted a kinetic military operation to disable the Panama-flagged bulk carrier Ocean Molica for attempting to traverse a US-imposed naval blockade of Iran. This event follows the unattributed kinetic strikes on three additional commercial tankers within the Strait of Hormuz, resulting in a systemic spike in maritime insurance premiums and cargo capacity constraints as documented in internal US Maritime Administration (MARAD) communications. The situation represents an active escalation of naval hostilities involving the physical neutralization of civilian-flagged vessels by US military assets.",
-    "consensus": [
-      "US Central Command disabled the Panama-flagged bulk carrier Ocean Molica.",
-      "Three additional tankers sustained kinetic strikes in or near the Strait of Hormuz.",
-      "The US Maritime Administration issued an internal alert regarding rising insurance premiums and decreased cargo capacity due to the blockade.",
-      "The MARAD alert was dated October 12."
-    ],
-    "divergence": [
-      "Al Jazeera reported the specific kinetic disabling of the Ocean Molica by CENTCOM and the resulting economic impact on maritime commerce.",
-      "The BBC report provided omitted all information regarding the active naval blockade and kinetic maritime engagements, focusing instead on the unrelated release of UAP footage.",
-      "The US Maritime Administration's internal memo characterizes the situation as an escalation of merchant vessel vulnerability to kinetic action, which contrasts with standard administrative public-facing maritime safety guidance."
-    ],
-    "sources": [
-      {
-        "id": "art_1795217417107_2xjdn",
-        "url": "https://www.bbc.co.uk/news/videos/cqdr1x8mypnko?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "US declassifies more UFO footage filmed in the Middle East"
-      },
-      {
-        "id": "art_1795162622836_1kiao",
-        "url": "https://www.aljazeera.com/economy/2026/11/20/us-maritime-agency-warned-iran-blockade-was-adding-to-rising-gulf-premiums?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US maritime agency warned Iran blockade was adding to rising Gulf premiums"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
   }
 ]
