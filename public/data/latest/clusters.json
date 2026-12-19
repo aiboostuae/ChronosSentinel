@@ -1,5 +1,123 @@
 [
   {
+    "cluster_id": "4bdf0914a8a5fedd",
+    "topic_label": "Bay County Sheriff Deputy Shooting and Standoff",
+    "event_window_start": "2026-12-19T02:49:19.000Z",
+    "event_window_end": "2026-12-19T02:49:19.000Z",
+    "article_ids": [
+      "art_1797660602217_3ep9y",
+      "art_1797660602748_ahl40"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T11:36:08.992Z",
+    "updated_at": "2026-12-19T11:36:08.992Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Law Enforcement Kinetic Engagement",
+    "synthesis": "On Friday at approximately 12:40 p.m., two Bay County Sheriff’s Office deputies initiated a welfare check at a residence in the Bay City area. Upon approach, the deputies were engaged with gunfire by an occupant. The deputies returned fire and withdrew from the residence. Following the engagement, Michigan State Police and an Emergency Support Team deployed to the site, resulting in a barricade situation that concluded with the death of the suspect. The two deputies sustained critical gunshot injuries.",
+    "consensus": [
+      "Two Bay County Sheriff deputies were shot during a welfare check.",
+      "The engagement occurred in the Bay City area at approximately 12:40 p.m. on Friday.",
+      "Deputies engaged in a firefight with the resident and subsequently retreated.",
+      "Michigan State Police and an Emergency Support Team arrived on the scene.",
+      "The suspect is dead following a standoff.",
+      "The two deputies remain in critical condition."
+    ],
+    "divergence": [
+      "Both provided sources (fox and fox-us) utilize identical text, indicating a singular narrative feed; no editorial divergence present."
+    ],
+    "sources": [
+      {
+        "id": "art_1797660602217_3ep9y",
+        "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
+        "source": "fox",
+        "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response"
+      },
+      {
+        "id": "art_1797660602748_ahl40",
+        "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
+        "source": "fox-us",
+        "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "51808370d0749891",
+    "topic_label": "UNSC Resolution 2749: Phased Withdrawal of UNIFIL from Southern Lebanon",
+    "event_window_start": "2026-12-18T16:35:11.000Z",
+    "event_window_end": "2026-12-18T20:06:49.000Z",
+    "article_ids": [
+      "art_1797629510203_n8671",
+      "art_1797629510729_mbuq1",
+      "art_1797629511792_q881x",
+      "art_1797615483906_ni0pe"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 4,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T16:14:36.198Z",
+    "updated_at": "2026-12-19T16:14:36.198Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Diplomacy / Military Infrastructure",
+    "synthesis": "The United Nations Security Council has passed a French-drafted resolution mandating the phased withdrawal of the United Nations Interim Force in Lebanon (UNIFIL) over the coming year. This action effectively reverses the previous December 31 termination mandate, allowing the 7,500-person force to retain limited operational capabilities, specifically de-mining and monitoring duties, while the region remains under Israeli military occupation. The shift reflects a strategic effort to mitigate the regional security vacuum following the ongoing kinetic conflict between Israeli forces and Hezbollah combatants.",
+    "consensus": [
+      "The UN Security Council adopted a French-drafted resolution regarding UNIFIL.",
+      "The resolution authorizes a phased withdrawal of the 7,500-strong UNIFIL force over a one-year period.",
+      "The force is permitted to conduct limited duties including de-mining during the withdrawal.",
+      "Southern Lebanon is currently under Israeli military occupation."
+    ],
+    "divergence": [
+      "Al Jazeera frames the withdrawal in the context of a 'security vacuum' and highlights the Lebanese Prime Minister's specific diplomatic feedback regarding the resolution's limitations.",
+      "BBC emphasizes the technical timeline of the withdrawal and the history of the mission since 1978, while omitting direct quotes or political analysis from the Lebanese leadership.",
+      "The Al Jazeera reports on Eisenkot and the return of bodies are unrelated, localized incidents that lack corroboration or relevance to the primary geopolitical event of the UNSC resolution."
+    ],
+    "sources": [
+      {
+        "id": "art_1797629510203_n8671",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas"
+      },
+      {
+        "id": "art_1797629510729_mbuq1",
+        "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal"
+      },
+      {
+        "id": "art_1797629511792_q881x",
+        "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "UN peacekeepers to phase out Lebanon withdrawal over next year"
+      },
+      {
+        "id": "art_1797615483906_ni0pe",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel returns Palestinian teenagers’ bodies after months of withholding"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "3492b366f715ad0c",
     "topic_label": "UNSC Authorization of Phased UNIFIL Withdrawal from Southern Lebanon",
     "event_window_start": "2026-12-18T12:01:00.000Z",
@@ -105,58 +223,6 @@
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
         "source": "aljazeera",
         "title": "Guterres admits UN failed to protect people in Gaza, Ukraine"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "4bdf0914a8a5fedd",
-    "topic_label": "Bay County Sheriff Deputy Shooting and Standoff",
-    "event_window_start": "2026-12-19T02:49:19.000Z",
-    "event_window_end": "2026-12-19T02:49:19.000Z",
-    "article_ids": [
-      "art_1797660602217_3ep9y",
-      "art_1797660602748_ahl40"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-19T11:36:08.992Z",
-    "updated_at": "2026-12-19T11:36:08.992Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Law Enforcement Kinetic Engagement",
-    "synthesis": "On Friday at approximately 12:40 p.m., two Bay County Sheriff’s Office deputies initiated a welfare check at a residence in the Bay City area. Upon approach, the deputies were engaged with gunfire by an occupant. The deputies returned fire and withdrew from the residence. Following the engagement, Michigan State Police and an Emergency Support Team deployed to the site, resulting in a barricade situation that concluded with the death of the suspect. The two deputies sustained critical gunshot injuries.",
-    "consensus": [
-      "Two Bay County Sheriff deputies were shot during a welfare check.",
-      "The engagement occurred in the Bay City area at approximately 12:40 p.m. on Friday.",
-      "Deputies engaged in a firefight with the resident and subsequently retreated.",
-      "Michigan State Police and an Emergency Support Team arrived on the scene.",
-      "The suspect is dead following a standoff.",
-      "The two deputies remain in critical condition."
-    ],
-    "divergence": [
-      "Both provided sources (fox and fox-us) utilize identical text, indicating a singular narrative feed; no editorial divergence present."
-    ],
-    "sources": [
-      {
-        "id": "art_1797660602217_3ep9y",
-        "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
-        "source": "fox",
-        "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response"
-      },
-      {
-        "id": "art_1797660602748_ahl40",
-        "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
-        "source": "fox-us",
-        "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13484,71 +13550,6 @@
         "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
         "source": "aljazeera",
         "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "b79fde9b04920c56",
-    "topic_label": "Israeli Airstrikes on Gaza City Clinic and Residential Targets",
-    "event_window_start": "2026-11-27T19:53:25.000Z",
-    "event_window_end": "2026-11-28T03:45:58.000Z",
-    "article_ids": [
-      "art_1795842414521_s0ojs",
-      "art_1795842415096_90h8u",
-      "art_1795822285940_r5jda",
-      "art_1795822286500_x31vf"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 4,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T09:57:06.399Z",
-    "updated_at": "2026-11-28T09:57:06.399Z",
-    "region_tag": "middle-east",
-    "severity": "HIGH",
-    "incident_type": "Military / Kinetic Strike",
-    "synthesis": "Israeli forces conducted kinetic aerial strikes in Gaza City resulting in the deaths of two humanitarian personnel at a Doctors Without Borders (MSF) clinic and a separate strike targeting the family of Hamas leader Khalil al-Hayya. MSF reports the clinic was explicitly marked and coordinates were pre-registered with the Israeli military; the Israel Defense Forces (IDF) alleges the deceased were combatants without presenting public evidence. Concurrently, an airstrike targeted the residence of Izzeldeen al-Hayya, resulting in injuries to relatives. These events occurred within a broader context of ongoing hostilities despite stated ceasefire agreements.",
-    "consensus": [
-      "Two MSF watchmen were killed in an Israeli strike on a clinic in Gaza City.",
-      "MSF confirmed the clinic location and branding were communicated to Israeli military authorities.",
-      "An airstrike targeted the residence of Izzeldeen al-Hayya, the son of Hamas leader Khalil al-Hayya, resulting in injuries to family members.",
-      "The Israeli military issued a statement claiming the deceased MSF workers were Hamas combatants."
-    ],
-    "divergence": [
-      "Al Jazeera emphasizes the humanitarian status and clearly marked nature of the clinic to highlight a violation of protected status.",
-      "Israeli military narrative labels the casualties as combatants to justify the strike and mitigate claims regarding the targeting of humanitarian infrastructure.",
-      "Reporting on the al-Hayya strike focuses on the survivability of the target compared to the high casualty rate of his predecessors to illustrate the attrition of his family line."
-    ],
-    "sources": [
-      {
-        "id": "art_1795842414521_s0ojs",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff"
-      },
-      {
-        "id": "art_1795842415096_90h8u",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israel kills two MSF staff in targeted strike on Gaza clinic"
-      },
-      {
-        "id": "art_1795822285940_r5jda",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza"
-      },
-      {
-        "id": "art_1795822286500_x31vf",
-        "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
