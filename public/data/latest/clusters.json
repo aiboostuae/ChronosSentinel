@@ -1,5 +1,392 @@
 [
   {
+    "cluster_id": "69975973f9e42999",
+    "topic_label": "Kinetic Strike on Kerch Strait Bridge",
+    "event_window_start": "2026-12-18T10:34:43.000Z",
+    "event_window_end": "2026-12-18T10:55:10.000Z",
+    "article_ids": [
+      "art_1797595898222_ubyed",
+      "art_1797595898830_irz5s"
+    ],
+    "source_ids": [
+      "bbc",
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-18T16:41:33.973Z",
+    "updated_at": "2026-12-18T16:41:33.973Z",
+    "region_tag": "global",
+    "severity": "HIGH",
+    "incident_type": "Infrastructure",
+    "synthesis": "Ukrainian forces executed an overnight kinetic strike on the Kerch Strait Bridge, a critical logistical artery connecting the Russian mainland to the Crimean peninsula. The attack targeted the structural integrity of the crossing, resulting in a temporary cessation of rail transit and disruption of road movement. The bridge, a high-value military supply route, sustained damage of indeterminate extent, with Russian regional authorities initiating emergency recovery protocols to restore operations.",
+    "consensus": [
+      "A physical strike occurred against the Kerch Strait Bridge.",
+      "The attack resulted in a temporary suspension of rail and road traffic across the structure.",
+      "Sergei Aksyonov, the Russian-installed head of Crimea, confirmed the incident.",
+      "There is no immediate official claim of responsibility from the Ukrainian government.",
+      "No casualties have been confirmed at this time."
+    ],
+    "divergence": [
+      "The BBC explicitly reports that rail services have resumed, while Al Jazeera states the extent of damage remains unclear and mentions emergency services are currently active on-site.",
+      "The BBC explicitly mentions that Ukraine previously destroyed the road section of the bridge last month, providing historical context on the structural vulnerability of the target."
+    ],
+    "sources": [
+      {
+        "id": "art_1797595898222_ubyed",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+      },
+      {
+        "id": "art_1797595898830_irz5s",
+        "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Ukraine strikes key bridge that connects Russia with Crimea"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "16e2280620c0a8f3",
+    "topic_label": "Israeli Kinetic Strike on UNDOF Facility in Syria",
+    "event_window_start": "2026-12-18T12:06:21.000Z",
+    "event_window_end": "2026-12-18T20:06:49.000Z",
+    "article_ids": [
+      "art_1797629510203_n8671",
+      "art_1797629510729_mbuq1",
+      "art_1797615475793_7nwo0",
+      "art_1797595900551_y6cum",
+      "art_1797595901092_umjzw"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 5,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T05:48:42.059Z",
+    "updated_at": "2026-12-19T05:48:42.059Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Military Strike",
+    "synthesis": "An Israeli military unit conducted an air strike against a United Nations Disengagement Observer Force (UNDOF) installation in southwest Syria, resulting in the confirmed deaths of four Nepali peacekeepers and injuries to at least 11 others. Israeli authorities categorized the event as an inadvertent deviation of a projectile from its designated target, while regional stakeholders and UN personnel are currently engaged in a formal inquiry regarding the operational failure that led to direct kinetic contact with an international peacekeeping mission.",
+    "consensus": [
+      "An Israeli air strike impacted a UN facility in southwest Syria.",
+      "Four Nepali peacekeepers assigned to UNDOF were killed.",
+      "At least 11 additional Nepali peacekeepers sustained injuries.",
+      "The Israeli government has formally acknowledged the strike and initiated an investigation into the weapon's trajectory."
+    ],
+    "divergence": [
+      "The Israeli government characterizes the strike as an 'inadvertent' error caused by a projectile that 'deviated' from a target, functioning as an institutional narrative to mitigate potential liability.",
+      "The reports omit specific technical details regarding the weapon type, platform, or the coordinates of the target the projectile was originally intended to hit."
+    ],
+    "sources": [
+      {
+        "id": "art_1797629510203_n8671",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas"
+      },
+      {
+        "id": "art_1797629510729_mbuq1",
+        "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal"
+      },
+      {
+        "id": "art_1797615475793_7nwo0",
+        "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far"
+      },
+      {
+        "id": "art_1797595900551_y6cum",
+        "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon"
+      },
+      {
+        "id": "art_1797595901092_umjzw",
+        "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "bc9bd0eeacb79db1",
+    "topic_label": "Sentencing of Luigi Mangione for the Targeted Assassination of Brian Thompson",
+    "event_window_start": "2026-12-18T11:00:03.000Z",
+    "event_window_end": "2026-12-19T00:22:17.000Z",
+    "article_ids": [
+      "art_1797642260017_ibg5g",
+      "art_1797642260555_jt7du",
+      "art_1797642264965_v1p1e",
+      "art_1797629507003_rai23",
+      "art_1797595910846_78j50",
+      "art_1797595911378_ok18x"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc",
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 6,
+    "source_count": 4,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T05:48:42.059Z",
+    "updated_at": "2026-12-19T05:48:42.059Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Criminal / Judiciary",
+    "synthesis": "Luigi Mangione, aged 28, was sentenced to over 35 years in federal prison following his guilty plea for stalking and the fatal shooting of UnitedHealthcare CEO Brian Thompson. The physical event occurred on December 4, 2024, when Mangione approached Thompson from behind outside a Manhattan hotel and discharged a firearm into his back. The sentencing hearing included victim impact statements and an apology from the perpetrator. Mangione faces subsequent state-level murder charges, with the federal sentence serving as the initial judicial resolution to the assassination.",
+    "consensus": [
+      "Luigi Mangione pleaded guilty to federal stalking charges resulting in the death of Brian Thompson.",
+      "The physical act involved Mangione shooting Brian Thompson in the back on December 4, 2024.",
+      "A federal judge sentenced Mangione to more than 35 years in prison plus five years of supervised release.",
+      "The incident occurred outside a hotel in Manhattan."
+    ],
+    "divergence": [
+      "Al Jazeera frames the act within the context of 'public anger' regarding US healthcare costs.",
+      "BBC emphasizes the emotional testimony of the victim's family and the apology delivered by Mangione.",
+      "Fox News emphasizes the debate surrounding the AP's editorial framing of the event and analyzes the legal strategy implications for Mangione's pending state murder trial."
+    ],
+    "sources": [
+      {
+        "id": "art_1797642260017_ibg5g",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO"
+      },
+      {
+        "id": "art_1797642260555_jt7du",
+        "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing"
+      },
+      {
+        "id": "art_1797642264965_v1p1e",
+        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+      },
+      {
+        "id": "art_1797629507003_rai23",
+        "url": "https://www.foxnews.com/media/ap-deletes-post-about-mangione-said-killing-thompson-galvanized-anger-toward-health-care-industry",
+        "source": "fox",
+        "title": "AP deletes post about Mangione that said killing Thompson galvanized anger toward healthcare industry"
+      },
+      {
+        "id": "art_1797595910846_78j50",
+        "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
+        "source": "fox",
+        "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing"
+      },
+      {
+        "id": "art_1797595911378_ok18x",
+        "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
+        "source": "fox-us",
+        "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "3ded2041819d6914",
+    "topic_label": "Global Defense Procurement and Military Capacity Expansion",
+    "event_window_start": "2026-12-18T16:31:25.000Z",
+    "event_window_end": "2026-12-18T20:47:45.000Z",
+    "article_ids": [
+      "art_1797629498733_rh4mc",
+      "art_1797629508056_uhkaf",
+      "art_1797615474679_da0d0",
+      "art_1797615484980_rgccu"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "defensenews"
+    ],
+    "article_count": 4,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T05:48:42.059Z",
+    "updated_at": "2026-12-19T05:48:42.059Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Infrastructure / Military Procurement",
+    "synthesis": "Multiple sovereign states and defense contractors are aggressively expanding military capabilities through concurrent procurement contracts and policy shifts. Japan has committed to a 66.3 trillion yen five-year military buildup to reach 3 percent of GDP spending by 2031. Germany has initiated contracts with RTX for Patriot missile system upgrades and with Elbit Systems for rocket artillery production. The U.S. is scaling production of Tomahawk cruise missiles via GM defense subcontracts, while Italy has commissioned the construction of specialized intelligence-gathering naval vessels designed for undersea infrastructure monitoring and the deployment of unmanned surface, aerial, and underwater vehicles.",
+    "consensus": [
+      "Japan approved a 66.3 trillion yen five-year defense spending plan.",
+      "Germany finalized a $1.9 billion contract with RTX for Patriot system upgrades.",
+      "Diehl Defence and Elbit Systems entered a $4 billion agreement for rocket artillery production.",
+      "RTX awarded a subcontract to GM Defense for Tomahawk missile components supporting a $22.9 billion U.S. production contract.",
+      "Italy contracted Fincantieri and Leonardo for naval vessels capable of intelligence gathering and unmanned vehicle deployment."
+    ],
+    "divergence": [
+      "Aljazeera frames Japanese military expansion within the context of regional tension and 'sharp increases' in spending, while focusing on Chinese diplomatic opposition.",
+      "DefenseNews frames the European procurement as 'upgrading capabilities' and 'heavy-hitting' munitions, utilizing industry-focused language regarding 'scaling to meet demand'.",
+      "No single news source encompasses all these events; each reports on fragmented regional military activities, reflecting the localized nature of the disparate procurement contracts."
+    ],
+    "sources": [
+      {
+        "id": "art_1797629498733_rh4mc",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Drones, arms exports: What’s in Japan’s new national security strategy?"
+      },
+      {
+        "id": "art_1797629508056_uhkaf",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+        "source": "defensenews",
+        "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units"
+      },
+      {
+        "id": "art_1797615474679_da0d0",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+        "source": "defensenews",
+        "title": "RTX awards subcontract to GM for Tomahawk missile components"
+      },
+      {
+        "id": "art_1797615484980_rgccu",
+        "url": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+        "source": "defensenews",
+        "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "12aa9cf8eb4a7f5c",
+    "topic_label": "Migrant Shipwreck off Lampedusa Coast",
+    "event_window_start": "2026-12-18T16:24:32.000Z",
+    "event_window_end": "2026-12-18T20:47:38.000Z",
+    "article_ids": [
+      "art_1797629503797_91oc3",
+      "art_1797615477920_3o3ce",
+      "art_1797615485552_wcw1v"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "bbc"
+    ],
+    "article_count": 3,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T05:48:42.059Z",
+    "updated_at": "2026-12-19T05:48:42.059Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Maritime / Search and Rescue",
+    "synthesis": "A rubber dinghy carrying an estimated 50 migrants departed Zuwara, Libya, on Wednesday. During transit, the vessel collided with coastal rocks near Cala Maluk, Lampedusa, Italy, at approximately 01:00 local time on Friday. The impact resulted in at least 15 fatalities, including eight women and seven children. Italian Coast Guard vessels and aircraft are conducting search and recovery operations for three missing individuals; 32 survivors have been processed by the Italian Red Cross.",
+    "consensus": [
+      "A rubber dinghy carrying migrants hit rocks off the coast of Lampedusa, Italy.",
+      "The vessel departed from Zuwara, Libya, on Wednesday.",
+      "The collision occurred at approximately 01:00 local time on Friday.",
+      "At least 15 individuals are confirmed dead.",
+      "32 survivors were rescued by the Italian Red Cross.",
+      "Search operations by Italian authorities for missing persons are ongoing."
+    ],
+    "divergence": [
+      "BBC focused on the physical event and immediate rescue efforts.",
+      "Al Jazeera and Fox reports included in the prompt were unrelated to the maritime incident and were excluded from this analysis per the protocol to analyze the same event."
+    ],
+    "sources": [
+      {
+        "id": "art_1797629503797_91oc3",
+        "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN"
+      },
+      {
+        "id": "art_1797615477920_3o3ce",
+        "url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
+        "source": "fox",
+        "title": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG"
+      },
+      {
+        "id": "art_1797615485552_wcw1v",
+        "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "At least 15 migrants dead as dinghy hits rocks off Italian island"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "0f2df71a475cb6f2",
+    "topic_label": "Sentencing of arsonists for 2024 Vina del Mar mass-fatality wildfires",
+    "event_window_start": "2026-12-18T21:18:24.000Z",
+    "event_window_end": "2026-12-19T00:43:17.000Z",
+    "article_ids": [
+      "art_1797642258821_jxd9m",
+      "art_1797629499989_2vxo3"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-19T05:48:42.059Z",
+    "updated_at": "2026-12-19T05:48:42.059Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Terrorism",
+    "synthesis": "A Chilean court has sentenced seven individuals—comprised of firefighters and forestry workers—to prison terms ranging from 21 to 38 years for the deliberate ignition of forest fires in February 2024. These actions resulted in 138 confirmed fatalities and the destruction of residential infrastructure that rendered over 20,000 people homeless in the Valparaiso region. The defendants were convicted of arson resulting in death and operating as a criminal organization; the court rejected prosecution requests for life imprisonment, while two additional suspects were acquitted.",
+    "consensus": [
+      "Seven individuals were sentenced to prison terms between 21 and 38 years.",
+      "Convictions included arson resulting in death and membership in a criminal organization.",
+      "The fires caused 138 deaths in February 2024 near Vina del Mar and Valparaiso.",
+      "More than 20,000 people were displaced due to the destruction of housing.",
+      "Two other defendants were acquitted of the charges.",
+      "Prosecutors requested life sentences, which were denied by the court."
+    ],
+    "divergence": [
+      "Al Jazeera specifies the sentencing occurred on Friday and notes a restitution order of approximately $200,000 for property damage, details not present in the BBC report.",
+      "BBC emphasizes the scale of humanitarian impact by explicitly citing the figure of 20,000 homeless individuals, whereas Al Jazeera focuses on the specific sentencing breakdown of key figures like Franco Pinto and Francisco Mondaca.",
+      "Al Jazeera frames the group's planning timeline as beginning in October 2023, a detail omitted by the BBC."
+    ],
+    "sources": [
+      {
+        "id": "art_1797642258821_jxd9m",
+        "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Chile firefighters, forestry workers get long jail terms for fatal arson"
+      },
+      {
+        "id": "art_1797629499989_2vxo3",
+        "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "040dc69e617480c8",
     "topic_label": "Multiple Distinct Kinetic and Geopolitical Events in Gaza and Israel",
     "event_window_start": "2026-12-18T02:02:10.000Z",
@@ -1514,58 +1901,6 @@
         "url": "https://www.foxnews.com/outkick-sports/celtics-jordan-walsh-blanks-ella-langley-mega-celebrities-name-that-random-celebrity-competition",
         "source": "fox",
         "title": "Celtics' Jordan Walsh blanks on Ella Langley, mega-celebrities in 'Name That Random Celebrity' competition"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "69975973f9e42999",
-    "topic_label": "Kinetic Strike on Kerch Strait Bridge",
-    "event_window_start": "2026-12-18T10:34:43.000Z",
-    "event_window_end": "2026-12-18T10:55:10.000Z",
-    "article_ids": [
-      "art_1797595898222_ubyed",
-      "art_1797595898830_irz5s"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-18T16:41:33.973Z",
-    "updated_at": "2026-12-18T16:41:33.973Z",
-    "region_tag": "global",
-    "severity": "HIGH",
-    "incident_type": "Infrastructure",
-    "synthesis": "Ukrainian forces executed an overnight kinetic strike on the Kerch Strait Bridge, a critical logistical artery connecting the Russian mainland to the Crimean peninsula. The attack targeted the structural integrity of the crossing, resulting in a temporary cessation of rail transit and disruption of road movement. The bridge, a high-value military supply route, sustained damage of indeterminate extent, with Russian regional authorities initiating emergency recovery protocols to restore operations.",
-    "consensus": [
-      "A physical strike occurred against the Kerch Strait Bridge.",
-      "The attack resulted in a temporary suspension of rail and road traffic across the structure.",
-      "Sergei Aksyonov, the Russian-installed head of Crimea, confirmed the incident.",
-      "There is no immediate official claim of responsibility from the Ukrainian government.",
-      "No casualties have been confirmed at this time."
-    ],
-    "divergence": [
-      "The BBC explicitly reports that rail services have resumed, while Al Jazeera states the extent of damage remains unclear and mentions emergency services are currently active on-site.",
-      "The BBC explicitly mentions that Ukraine previously destroyed the road section of the bridge last month, providing historical context on the structural vulnerability of the target."
-    ],
-    "sources": [
-      {
-        "id": "art_1797595898222_ubyed",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
-      },
-      {
-        "id": "art_1797595898830_irz5s",
-        "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Ukraine strikes key bridge that connects Russia with Crimea"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13184,296 +13519,6 @@
         "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back?traffic_source=rss",
         "source": "aljazeera",
         "title": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "503d3e03b7c72b71",
-    "topic_label": "US Military Kinetic Neutralization of M/V Pacific Archer in Gulf of Oman",
-    "event_window_start": "2026-11-27T03:49:08.000Z",
-    "event_window_end": "2026-11-27T22:22:02.000Z",
-    "article_ids": [
-      "art_1795822292227_yqk90",
-      "art_1795791335681_20lo5",
-      "art_1795791336226_1yads",
-      "art_1795791338581_ojjc3",
-      "art_1795791339111_43a8u",
-      "art_1795755666611_al73v"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "defensenews",
-      "fox",
-      "fox-politics"
-    ],
-    "article_count": 6,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T02:01:16.194Z",
-    "updated_at": "2026-11-28T02:01:16.194Z",
-    "region_tag": "middle-east",
-    "severity": "HIGH",
-    "incident_type": "Maritime / Military Interdiction",
-    "synthesis": "US Central Command aircraft utilized precision munitions to strike the stern of the Palau-flagged merchant vessel M/V Pacific Archer in the Gulf of Oman, resulting in the total disablement of the vessel's propulsion system. The vessel had departed the Iranian port of Bandar Abbas, and US authorities identified the action as an enforcement of an American-imposed maritime blockade on Iranian commercial ports. This event constitutes the 15th confirmed kinetic interdiction of a merchant vessel by US forces since April.",
-    "consensus": [
-      "US military aircraft utilized precision munitions against the M/V Pacific Archer.",
-      "The attack targeted the stern of the vessel, resulting in the loss of propulsion.",
-      "The vessel departed from Bandar Abbas, Iran.",
-      "The US military claims the action was taken to enforce an active maritime blockade.",
-      "The M/V Pacific Archer is flagged in Palau."
-    ],
-    "divergence": [
-      "Al Jazeera explicitly identifies the event as a military-enforced blockade violation and provides historical context on the frequency of such interdictions (15 total since April).",
-      "Defense News and Fox News provided no coverage of this kinetic maritime event, focusing instead on military technology pacts and executive branch public relations respectively."
-    ],
-    "sources": [
-      {
-        "id": "art_1795822292227_yqk90",
-        "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US military says it disabled merchant ship trying to breach Iran blockade"
-      },
-      {
-        "id": "art_1795791335681_20lo5",
-        "url": "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26/",
-        "source": "defensenews",
-        "title": "A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26"
-      },
-      {
-        "id": "art_1795791336226_1yads",
-        "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
-        "source": "defensenews",
-        "title": "France kicks off defense-industry pact to build up counter-drone efforts"
-      },
-      {
-        "id": "art_1795791338581_ojjc3",
-        "url": "https://www.foxnews.com/politics/us-pilot-tells-trump-which-fighter-jet-worlds-greatest-thanksgiving-phone-call",
-        "source": "fox",
-        "title": "US pilot tells Trump which fighter jet is ‘world’s greatest’ during Thanksgiving phone call"
-      },
-      {
-        "id": "art_1795791339111_43a8u",
-        "url": "https://www.foxnews.com/politics/us-pilot-tells-trump-which-fighter-jet-worlds-greatest-thanksgiving-phone-call",
-        "source": "fox-politics",
-        "title": "US pilot tells Trump which fighter jet is ‘world’s greatest’ during Thanksgiving phone call"
-      },
-      {
-        "id": "art_1795755666611_al73v",
-        "url": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Trump downplays Russia, China support for Iran during talks with US troops"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "278b546d926d8d56",
-    "topic_label": "US Thanksgiving Storm System Infrastructure Outages and Aviation Disruption",
-    "event_window_start": "2026-11-27T04:34:43.000Z",
-    "event_window_end": "2026-11-27T14:49:59.000Z",
-    "article_ids": [
-      "art_1795791337456_uehro",
-      "art_1795755664935_ofjw0"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-27T18:55:32.563Z",
-    "updated_at": "2026-11-27T18:55:32.563Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Infrastructure / Meteorological",
-    "synthesis": "A widespread meteorological event featuring high-velocity winds and precipitation impacted both US coasts during the Thanksgiving period. The physical impact resulted in the disconnection of approximately 900,000 electrical service points, with the highest concentration of infrastructure failures occurring in Eastern states. Aviation operations sustained significant kinetic disruption, characterized by the grounding and delayed scheduling of over 2,400 flights, alongside the cessation of public parade proceedings in New York City due to wind-induced hazards. State-level emergency status was triggered in New Jersey and New York to facilitate utility and infrastructure restoration.",
-    "consensus": [
-      "Approximately 900,000 residential and commercial entities experienced loss of electrical power.",
-      "Infrastructure failure was concentrated in Eastern US states.",
-      "Flight disruptions reached over 2,000 delays and 400 cancellations.",
-      "Meteorological conditions necessitated the postponement of the Macy's Thanksgiving Day Parade.",
-      "Poweroutage.us is the primary data source for electricity disruption metrics."
-    ],
-    "divergence": [
-      "BBC emphasizes regional coastal flooding and structural roof damage while providing a lower conservative estimate of 'hundreds of thousands' of power outages.",
-      "Al Jazeera specifies the disruption to the Macy's parade and utilizes a higher, more precise estimate of nearly one million power outages, citing specific state-level emergency declarations in New Jersey and New York."
-    ],
-    "sources": [
-      {
-        "id": "art_1795791337456_uehro",
-        "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Hundreds of thousands still without power after storms hit US on Thanksgiving"
-      },
-      {
-        "id": "art_1795755664935_ofjw0",
-        "url": "https://www.aljazeera.com/news/2026/11/27/thanksgiving-storms-leave-nearly-a-million-without-power-across-the-us?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Thanksgiving storms leave nearly a million without power across the US"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "397dc1ae62a5fc55",
-    "topic_label": "Conviction of Paul Mackenzie for Mass Starvation Deaths in Shakahola Forest",
-    "event_window_start": "2026-11-27T22:33:17.000Z",
-    "event_window_end": "2026-11-27T17:19:31.000Z",
-    "article_ids": [
-      "art_1795822287196_gml18",
-      "art_1795822290562_0xnqo"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T02:01:16.194Z",
-    "updated_at": "2026-11-28T02:01:16.194Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Criminal / Mass Casualty",
-    "synthesis": "Paul Mackenzie, leader of the Good News International Church, was convicted in a Kenyan court for the manslaughter of 123 followers following his previous conviction for the murder of 191 individuals. Between 2021 and 2023, Mackenzie coerced his followers into systematic starvation within the Shakahola forest, resulting in over 400 total verified fatalities discovered in shallow graves. Mackenzie is currently facing multiple criminal convictions, including child cruelty and radicalization, while he and 29 associates await sentencing for the manslaughter charges.",
-    "consensus": [
-      "Paul Mackenzie was convicted of manslaughter regarding 123 deaths in a Kenyan court.",
-      "The deaths occurred due to forced starvation in the Shakahola forest between 2021 and 2023.",
-      "Mackenzie was previously sentenced to 200 years for the murder of 191 people in the same case.",
-      "Total discovered remains in Shakahola forest exceed 400 individuals.",
-      "29 other associates were convicted alongside Mackenzie."
-    ],
-    "divergence": [
-      "BBC emphasizes the 'doomsday cult' narrative and 'pastor' title.",
-      "Al Jazeera includes specific details regarding the conviction of his wife, Rhoda Mumbua, and additional charges of child cruelty, assault, and radicalization omitted by the BBC."
-    ],
-    "sources": [
-      {
-        "id": "art_1795822287196_gml18",
-        "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Kenyan doomsday cult leader convicted over further 123 deaths  "
-      },
-      {
-        "id": "art_1795822290562_0xnqo",
-        "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "75d6b7c19444cbfd",
-    "topic_label": "Spanish National Election Campaign Finalization",
-    "event_window_start": "2026-11-27T21:55:53.000Z",
-    "event_window_end": "2026-11-27T21:59:11.000Z",
-    "article_ids": [
-      "art_1795822294448_c26sw",
-      "art_1795822295543_ae4dz"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T02:01:16.194Z",
-    "updated_at": "2026-11-28T02:01:16.194Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Political",
-    "synthesis": "The Spanish national political apparatus is concluding its final campaign cycle ahead of the upcoming election. Prime Minister Pedro Sánchez and challenger Alberto Núñez Feijóo conducted final rallies in major urban centers including Madrid, Barcelona, and Seville. The physical actions involved mass public gatherings, campaign speech delivery, and media outreach aimed at voter mobilization. The event represents a standard democratic transition cycle with no kinetic activity, security breach, or administrative disruption.",
-    "consensus": [
-      "National election is scheduled for Sunday.",
-      "Pedro Sánchez (PSOE) held final campaign rallies.",
-      "Alberto Núñez Feijóo (PP) held final campaign rallies in Barcelona and Seville.",
-      "PP is polling narrowly ahead of PSOE according to published data."
-    ],
-    "divergence": [
-      "Al Jazeera focuses exclusively on the socio-cultural activities of minor non-governmental cultural centers (La Parceria, Espacio Afro) and their efforts to counter far-right narratives.",
-      "BBC reports on the institutional party platforms and the rhetoric exchanged between the two primary candidates, omitting the local cultural center activities reported by Al Jazeera."
-    ],
-    "sources": [
-      {
-        "id": "art_1795822294448_c26sw",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "‘Activists of rhythm’: Fighting Spain’s far-right through art"
-      },
-      {
-        "id": "art_1795822295543_ae4dz",
-        "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Spanish PM and rivals rally supporters in final pitch for votes"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "55fac412f95d56c5",
-    "topic_label": "Lethal Drone Strike on Rheinmetall Facility in Kuwait",
-    "event_window_start": "2026-11-26T21:17:53.000Z",
-    "event_window_end": "2026-11-26T23:19:59.000Z",
-    "article_ids": [
-      "art_1795755664295_wjxke",
-      "art_1795733522277_6xo3o"
-    ],
-    "source_ids": [
-      "fox",
-      "bbc"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-27T18:55:32.563Z",
-    "updated_at": "2026-11-27T18:55:32.563Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Ballistic / Terrorism",
-    "synthesis": "A coordinated drone strike targeted a Rheinmetall defense facility in Kuwait, resulting in the confirmed deaths of two Italian technicians and injuries to at least two others. Kuwaiti and Italian officials attribute the strike to Iranian forces, citing intercepted drone telemetry. Iran has formally denied culpability, characterizing the event as a potential false flag operation intended to escalate regional conflict and internationalize the theater of operations.",
-    "consensus": [
-      "A drone strike occurred at a Rheinmetall facility in Kuwait.",
-      "Two Italian defense technicians are confirmed dead.",
-      "Two additional individuals (one Kuwaiti, one Pakistani) were injured by shrapnel.",
-      "Kuwaiti and Italian authorities officially blame Iran for the strike.",
-      "Iran has publicly denied responsibility for the attack."
-    ],
-    "divergence": [
-      "Fox News frames the incident through the lens of Iranian rhetoric, highlighting claims of a 'false flag' operation and alleged Ukrainian involvement to influence U.S. policy.",
-      "BBC reports the event as a confirmed strike attributed by authorities, omitting the specific claims regarding Ukrainian involvement found in the Fox News report.",
-      "Fox News includes commentary from a retired U.S. military official to contextualize regional shifts, while BBC focuses on the official ministerial denials and confirmation of victim nationalities."
-    ],
-    "sources": [
-      {
-        "id": "art_1795755664295_wjxke",
-        "url": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-        "source": "fox",
-        "title": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention"
-      },
-      {
-        "id": "art_1795733522277_6xo3o",
-        "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
