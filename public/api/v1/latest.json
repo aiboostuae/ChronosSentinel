@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:14:39.863Z",
+  "generated_at": "2026-12-19T19:52:30.797Z",
   "status": "healthy",
   "clusters_count": 200,
   "impact_count": 159,
@@ -30,6 +30,32 @@
         }
       ],
       "updated_at": "2026-12-19T11:36:08.992Z"
+    },
+    {
+      "cluster_id": "60155ff55a6e75c5",
+      "topic_label": "Japan Defense Spending Increase and Strategic Security Overhaul",
+      "event_window_start": "2026-12-18T20:47:45.000Z",
+      "event_window_end": "2026-12-19T03:10:23.000Z",
+      "article_count": 2,
+      "source_count": 2,
+      "region_tag": "global",
+      "shared_facts": [],
+      "source_differences": [],
+      "synthesis": "The Japanese government has formally adopted a five-year national security strategy mandating a 66.3 trillion yen expenditure on military buildup. This revision aims to increase defense spending to 3 percent of GDP by 2031, representing a 54 percent increase over previous fiscal projections. The policy shift explicitly identifies China as the primary strategic challenge, triggering immediate diplomatic friction and accusations from Beijing regarding regional stability.",
+      "confidence": "",
+      "sources": [
+        {
+          "source": "bbc",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'"
+        },
+        {
+          "source": "aljazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+          "title": "Drones, arms exports: What’s in Japan’s new national security strategy?"
+        }
+      ],
+      "updated_at": "2026-12-19T19:52:27.348Z"
     },
     {
       "cluster_id": "51808370d0749891",
@@ -363,37 +389,6 @@
         }
       ],
       "updated_at": "2026-12-19T05:48:42.059Z"
-    },
-    {
-      "cluster_id": "12aa9cf8eb4a7f5c",
-      "topic_label": "Migrant Shipwreck off Lampedusa Coast",
-      "event_window_start": "2026-12-18T16:24:32.000Z",
-      "event_window_end": "2026-12-18T20:47:38.000Z",
-      "article_count": 3,
-      "source_count": 3,
-      "region_tag": "middle-east",
-      "shared_facts": [],
-      "source_differences": [],
-      "synthesis": "A rubber dinghy carrying an estimated 50 migrants departed Zuwara, Libya, on Wednesday. During transit, the vessel collided with coastal rocks near Cala Maluk, Lampedusa, Italy, at approximately 01:00 local time on Friday. The impact resulted in at least 15 fatalities, including eight women and seven children. Italian Coast Guard vessels and aircraft are conducting search and recovery operations for three missing individuals; 32 survivors have been processed by the Italian Red Cross.",
-      "confidence": "",
-      "sources": [
-        {
-          "source": "aljazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-          "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN"
-        },
-        {
-          "source": "fox",
-          "url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
-          "title": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG"
-        },
-        {
-          "source": "bbc",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island"
-        }
-      ],
-      "updated_at": "2026-12-19T05:48:42.059Z"
     }
   ],
   "latest_impact": [
@@ -417,6 +412,25 @@
       "related_watchlist_id": "watch-003",
       "operator_hint": "Check GDACS logs and local weather radar; ensure communication loops are active.",
       "updated_at": "2026-12-19T11:36:08.992Z"
+    },
+    {
+      "id": "impact-60155ff5",
+      "title": "Japan Defense Spending Increase and Strategic Security Overhaul",
+      "severity": "medium",
+      "status": "active",
+      "region": "Global",
+      "domains": [
+        "conflict"
+      ],
+      "why_it_matters": "The Japanese government has formally adopted a five-year national security strategy mandating a 66.3 trillion yen expenditure on military buildup. This revision aims to increase defense spending to 3 percent of GDP by 2031, representing a 54 percent increase over previous fiscal projections. The policy shift explicitly identifies China as the primary strategic challenge, triggering immediate diplomatic friction and accusations from Beijing regarding regional stability.",
+      "evidence_summary": "2 source(s), low confidence.",
+      "confidence_label": "low",
+      "corroboration_level": "moderate",
+      "source_count": 2,
+      "related_cluster_id": "60155ff55a6e75c5",
+      "related_watchlist_id": null,
+      "operator_hint": "Verify kinetic assets and deployment paths; cross-reference military feeds.",
+      "updated_at": "2026-12-19T19:52:27.348Z"
     },
     {
       "id": "impact-51808370",
@@ -576,25 +590,6 @@
       "related_cluster_id": "12aa9cf8eb4a7f5c",
       "related_watchlist_id": null,
       "operator_hint": "Verify kinetic assets and deployment paths; cross-reference military feeds.",
-      "updated_at": "2026-12-19T05:48:42.059Z"
-    },
-    {
-      "id": "impact-0f2df71a",
-      "title": "Sentencing of arsonists for 2024 Vina del Mar mass-fatality wildfires",
-      "severity": "medium",
-      "status": "active",
-      "region": "Middle East",
-      "domains": [
-        "grid"
-      ],
-      "why_it_matters": "A Chilean court has sentenced seven individuals—comprised of firefighters and forestry workers—to prison terms ranging from 21 to 38 years for the deliberate ignition of forest fires in February 2024. These actions resulted in 138 confirmed fatalities and the destruction of residential infrastructure that rendered over 20,000 people homeless in the Valparaiso region. The defendants were convicted of arson resulting in death and operating as a criminal organization; the court rejected prosecution requests for life imprisonment, while two additional suspects were acquitted.",
-      "evidence_summary": "2 source(s), low confidence.",
-      "confidence_label": "low",
-      "corroboration_level": "moderate",
-      "source_count": 2,
-      "related_cluster_id": "0f2df71a475cb6f2",
-      "related_watchlist_id": null,
-      "operator_hint": "Monitor power grid frequencies and grid status maps.",
       "updated_at": "2026-12-19T05:48:42.059Z"
     }
   ]
