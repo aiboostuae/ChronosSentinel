@@ -1,16 +1,16 @@
 [
   {
-    "cluster_id": "dfdf6ca9d4a603ed",
-    "topic_label": "Release of Department of War UAP Archive Documents",
-    "event_window_start": "2026-12-20T12:00:07.000Z",
-    "event_window_end": "2026-12-20T12:00:07.000Z",
+    "cluster_id": "0309d9e55d77834a",
+    "topic_label": "Kinetic Interdiction of Kerch Bridge and Black Sea Commercial Vessels",
+    "event_window_start": "2026-12-20T16:46:28.000Z",
+    "event_window_end": "2026-12-20T15:50:30.000Z",
     "article_ids": [
-      "art_1797776246668_gtg2z",
-      "art_1797776247225_6okuj"
+      "art_1797793062792_kn8cr",
+      "art_1797793074926_ccpzn"
     ],
     "source_ids": [
-      "fox",
-      "fox-us"
+      "bbc",
+      "aljazeera"
     ],
     "article_count": 2,
     "source_count": 2,
@@ -18,35 +18,87 @@
     "qualification_score": 0.9,
     "primary_geography": null,
     "topic_type": null,
-    "created_at": "2026-12-20T18:21:25.797Z",
-    "updated_at": "2026-12-20T18:21:25.797Z",
+    "created_at": "2026-12-20T22:05:56.039Z",
+    "updated_at": "2026-12-20T22:05:56.039Z",
     "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Government Records Disclosure",
-    "synthesis": "The Department of War has released a historical archive of Unidentified Anomalous Phenomena (UAP) records covering an eight-decade period from 1947 to 2026. The documentation consists of mixed inputs including military flight safety logs, historical radar tracks, eyewitness testimony, and archived audio from 1952 regarding aerial anomalies. The release includes records of a 2026 FBI-Pentagon investigation into a stationary aerial object characterized as a 'smoke object.' No kinetic activity or active threat status is associated with this data release.",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Maritime",
+    "synthesis": "Ukrainian forces executed a multi-stage kinetic operation utilizing over 200 drones and missiles against the Kerch Bridge, resulting in a total suspension of rail transit to the Crimean peninsula due to structural damage. Concurrently, Russian forces have engaged in a campaign of drone strikes against commercial maritime vessels in the Black Sea, with at least 12 ships struck off the coasts of NATO members Romania and Bulgaria, disrupting critical trade corridors and creating an active kinetic threat zone in international waters.",
     "consensus": [
-      "Department of War released an archive of UAP records.",
-      "The archive spans from 1947 to 2026.",
-      "Included in the files is a 2026 FBI-Pentagon probe of a hovering smoke object.",
-      "Files include transcribed audio from a 1952 Pentagon press conference."
+      "Ukrainian forces conducted a multi-stage drone and missile attack on the Kerch Bridge.",
+      "Rail traffic on the Kerch Bridge is suspended following the strike.",
+      "Russian-installed Crimean authorities confirmed the use of over 200 projectiles in the bridge attack.",
+      "Over 12 commercial vessels were struck by drones in the Black Sea during October and November.",
+      "Russian drone strikes on shipping occurred near the sovereign waters of NATO member states."
     ],
     "divergence": [
-      "Fox News frames the document release as a collection of 'weirdest' reports, focusing on the sensationalist aspects of the files.",
-      "Fox News uses the term 'Department of War' instead of the standard 'Department of Defense' in their reporting.",
-      "The reporting lacks external verification from other major news syndicates regarding the veracity of the '2026' date or the nature of the specific 2026 incident mentioned."
+      "BBC frames the Kerch Bridge attack as part of a strategic isolation effort; omits civilian or non-military impact of rail stoppage.",
+      "Al Jazeera focuses on the geopolitical spillover and NATO territory implications of Black Sea ship strikes; omits specific attribution for the tactical command of the ship-targeting drones beyond attributing them to Russian forces.",
+      "BBC does not mention the simultaneous surge in Black Sea commercial ship attacks reported by Al Jazeera.",
+      "Al Jazeera does not mention the status of the Kerch Bridge structural integrity or the suspension of rail traffic."
     ],
     "sources": [
       {
-        "id": "art_1797776246668_gtg2z",
-        "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
-        "source": "fox",
-        "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports"
+        "id": "art_1797793062792_kn8cr",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
       },
       {
-        "id": "art_1797776247225_6okuj",
-        "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
-        "source": "fox-us",
-        "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports"
+        "id": "art_1797793074926_ccpzn",
+        "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "17ee0ec6c20a34ed",
+    "topic_label": "Hezbollah Mass Mobilization and Lethal Shooting in Beirut",
+    "event_window_start": "2026-12-20T16:23:27.000Z",
+    "event_window_end": "2026-12-20T17:57:08.000Z",
+    "article_ids": [
+      "art_1797793066836_lj8lp",
+      "art_1797793076019_x5lj7"
+    ],
+    "source_ids": [
+      "bbc"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-20T22:05:56.039Z",
+    "updated_at": "2026-12-20T22:05:56.039Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Civil Unrest / Armed Confrontation",
+    "synthesis": "Tens of thousands of Hezbollah affiliates gathered in central Beirut to oppose government directives regarding the forced disarmament of the organization. The demonstration occurred in the vicinity of state administrative headquarters. Kinetic escalation resulted in at least one fatality following the discharge of firearms as the crowds dispersed from the protest site. This event represents a peak in the ongoing conflict between the Lebanese state apparatus and the Hezbollah paramilitary structure.",
+    "consensus": [
+      "Tens of thousands of Hezbollah supporters staged a mass rally in central Beirut.",
+      "Protests are centered on opposition to a Lebanese government initiative to disarm the group.",
+      "The standoff involves a US-brokered agreement between Lebanon and Israel.",
+      "At least one fatality occurred due to gunfire during the dispersal of the rally."
+    ],
+    "divergence": [
+      "The BBC emphasizes the protest as a reaction to a specific government disarmament decision while omitting the internal political mechanics of the state-Hezbollah power struggle.",
+      "The BBC report avoids explicitly naming the state security forces or specific opposing militias, attributing the shooting vaguely to the crowd's dispersal rather than identifying the firing party."
+    ],
+    "sources": [
+      {
+        "id": "art_1797793066836_lj8lp",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+      },
+      {
+        "id": "art_1797793076019_x5lj7",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -107,6 +159,125 @@
         "url": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue",
         "source": "fox-us",
         "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "a245a840ce69ff28",
+    "topic_label": "US Senate Approval of FISA Section 702 Six-Month Extension",
+    "event_window_start": "2026-12-20T10:00:36.000Z",
+    "event_window_end": "2026-12-20T17:55:17.000Z",
+    "article_ids": [
+      "art_1797793067396_7umij",
+      "art_1797793068458_d7ubo",
+      "art_1797793068991_fkqy8",
+      "art_1797776249531_b2qz5"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-politics"
+    ],
+    "article_count": 4,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-20T22:05:56.039Z",
+    "updated_at": "2026-12-20T22:05:56.039Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Legislative / Infrastructure",
+    "synthesis": "The United States Senate voted 73-25 to extend the Foreign Intelligence Surveillance Act (FISA) Section 702 for six months, following a 333-88 House approval. The legislation maintains the authority for the FBI and NSA to conduct warrantless surveillance on non-citizens located outside the US, a process that inherently captures communications between foreign targets and US citizens. The extension was passed without mandatory judicial warrant requirements for querying domestic communications, and the bill now awaits signature by President Trump.",
+    "consensus": [
+      "Senate voted 73-25 to extend FISA Section 702 for six months.",
+      "House previously approved the extension 333-88.",
+      "The legislation is currently awaiting President Trump's signature.",
+      "The act authorizes warrantless surveillance of non-citizens outside the US, which includes collection of communications involving US citizens."
+    ],
+    "divergence": [
+      "Al Jazeera focuses on the 'bipartisan compromise' aspect and characterizes the outcome as the resolution of a deadlock.",
+      "Fox News and Fox Politics emphasize the absence of new privacy safeguards, specifically the omission of a warrant requirement for FBI searches of US citizen data.",
+      "Fox Politics additionally attributes the passing of the bill to Senate Democrats 'buckling' under time pressure and notes the failure to pass the annual defense bill, details omitted by Al Jazeera."
+    ],
+    "sources": [
+      {
+        "id": "art_1797793067396_7umij",
+        "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk"
+      },
+      {
+        "id": "art_1797793068458_d7ubo",
+        "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+        "source": "fox",
+        "title": "Senate extends surveillance power without new safeguards for Americans"
+      },
+      {
+        "id": "art_1797793068991_fkqy8",
+        "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+        "source": "fox-politics",
+        "title": "Senate extends surveillance power without new safeguards for Americans"
+      },
+      {
+        "id": "art_1797776249531_b2qz5",
+        "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
+        "source": "fox-politics",
+        "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "dfdf6ca9d4a603ed",
+    "topic_label": "Release of Department of War UAP Archive Documents",
+    "event_window_start": "2026-12-20T12:00:07.000Z",
+    "event_window_end": "2026-12-20T12:00:07.000Z",
+    "article_ids": [
+      "art_1797776246668_gtg2z",
+      "art_1797776247225_6okuj"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-20T18:21:25.797Z",
+    "updated_at": "2026-12-20T18:21:25.797Z",
+    "region_tag": "global",
+    "severity": "LOW",
+    "incident_type": "Government Records Disclosure",
+    "synthesis": "The Department of War has released a historical archive of Unidentified Anomalous Phenomena (UAP) records covering an eight-decade period from 1947 to 2026. The documentation consists of mixed inputs including military flight safety logs, historical radar tracks, eyewitness testimony, and archived audio from 1952 regarding aerial anomalies. The release includes records of a 2026 FBI-Pentagon investigation into a stationary aerial object characterized as a 'smoke object.' No kinetic activity or active threat status is associated with this data release.",
+    "consensus": [
+      "Department of War released an archive of UAP records.",
+      "The archive spans from 1947 to 2026.",
+      "Included in the files is a 2026 FBI-Pentagon probe of a hovering smoke object.",
+      "Files include transcribed audio from a 1952 Pentagon press conference."
+    ],
+    "divergence": [
+      "Fox News frames the document release as a collection of 'weirdest' reports, focusing on the sensationalist aspects of the files.",
+      "Fox News uses the term 'Department of War' instead of the standard 'Department of Defense' in their reporting.",
+      "The reporting lacks external verification from other major news syndicates regarding the veracity of the '2026' date or the nature of the specific 2026 incident mentioned."
+    ],
+    "sources": [
+      {
+        "id": "art_1797776246668_gtg2z",
+        "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
+        "source": "fox",
+        "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports"
+      },
+      {
+        "id": "art_1797776247225_6okuj",
+        "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
+        "source": "fox-us",
+        "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13404,169 +13575,6 @@
         "url": "https://www.foxnews.com/outkick-sports/clemson-south-carolina-benches-clearing-brawl-every-single-player-assessed-penalty",
         "source": "fox",
         "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "3d0d6dbbb10c75f3",
-    "topic_label": "Myanmar Military Aerial Bombardment of Civil Infrastructure",
-    "event_window_start": "2026-11-28T15:59:08.000Z",
-    "event_window_end": "2026-11-28T16:53:20.000Z",
-    "article_ids": [
-      "art_1795902591815_22zd0",
-      "art_1795902592405_ypz5w"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T23:29:10.536Z",
-    "updated_at": "2026-11-28T23:29:10.536Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Military Kinetic Operations",
-    "synthesis": "The Myanmar military executed coordinated aerial bombardment missions targeting civilian infrastructure, specifically a wedding venue in Moe Bye village, Shan State, and a school in In Yon village, Magway region. The strikes resulted in at least 41 confirmed civilian fatalities, including children, students, and teachers. The deployment of air assets against non-combatant concentrations constitutes a direct kinetic engagement of civilian targets within the ongoing civil conflict.",
-    "consensus": [
-      "Myanmar military conducted air strikes in Moe Bye village, Shan State.",
-      "Air strikes resulted in at least 21 deaths at a wedding venue.",
-      "Air strikes conducted in In Yon village, Magway region, killed at least 20 people including students and teachers.",
-      "The Myanmar military government has issued no formal statement regarding these operations."
-    ],
-    "divergence": [
-      "BBC explicitly identifies the targets as a 'wedding venue' and 'school' and notes the involvement of the National Unity Government (NUG) in reporting the Magway casualties.",
-      "Al Jazeera emphasizes the presence of children among the 21 fatalities at the wedding venue and frames the event within the broader timeline of the post-2021 civil war.",
-      "BBC reports on the military activity in Mrauk-U, which is omitted by Al Jazeera."
-    ],
-    "sources": [
-      {
-        "id": "art_1795902591815_22zd0",
-        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school"
-      },
-      {
-        "id": "art_1795902592405_ypz5w",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "648281cd994e4990",
-    "topic_label": "Explosion of Mining Explosives in Asadabad, Afghanistan",
-    "event_window_start": "2026-11-28T12:49:44.000Z",
-    "event_window_end": "2026-11-28T20:41:24.000Z",
-    "article_ids": [
-      "art_1795902600252_3exfm",
-      "art_1795874838964_ftik0"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T23:29:10.536Z",
-    "updated_at": "2026-11-28T23:29:10.536Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Infrastructure / Explosive Ordnance Incident",
-    "synthesis": "An explosion occurred in a residential building utilized as a storage facility for commercial mining explosives in Asadabad, Kunar province, Afghanistan. The blast destroyed the structure and impacted the adjacent Shagai Middle School, resulting in the deaths of at least 10 children and injuries to approximately 110 others. Taliban interior ministry officials attribute the event to negligence during the preparation of explosives for rock blasting.",
-    "consensus": [
-      "Explosion occurred on Saturday morning in Asadabad, Kunar province.",
-      "Blast originated from an explosives storage site in a house near Shagai Middle School.",
-      "Casualties include at least 10 dead and approximately 110 injured.",
-      "Materials involved were explosives intended for mining and rock blasting operations.",
-      "Taliban interior ministry has initiated an investigation citing negligence."
-    ],
-    "divergence": [
-      "Al Jazeera describes the material as 'dynamite' while BBC references general 'explosives' for mining.",
-      "Al Jazeera identifies the event as a 'deadly blast' with a focus on the impact on the school, whereas the BBC includes specific attribution to the Taliban interior ministry spokesperson's statement on X regarding 'negligence and carelessness'.",
-      "Al Jazeera omits the specific named neighborhood (Anderseir) provided by the BBC report."
-    ],
-    "sources": [
-      {
-        "id": "art_1795902600252_3exfm",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Afghan school rocked by deadly blast"
-      },
-      {
-        "id": "art_1795874838964_ftik0",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "6b74b02e1a7f0564",
-    "topic_label": "Norse Atlantic Bankruptcy and Lethal Drone Strike in Kuwait",
-    "event_window_start": "2026-11-28T12:56:53.000Z",
-    "event_window_end": "2026-11-28T23:57:47.000Z",
-    "article_ids": [
-      "art_1795920717355_or5ym",
-      "art_1795902593010_2jyq7",
-      "art_1795874837914_ck5w1"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-29T04:08:32.254Z",
-    "updated_at": "2026-11-29T04:08:32.254Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Aviation and Warfare",
-    "synthesis": "The regional conflict involving the United States, Israel, and Iran has resulted in direct kinetic outcomes, including a lethal drone strike on a military facility in Kuwait that killed two Italian nationals, and the collapse of the commercial airline Norse Atlantic due to fuel price volatility and supply chain disruption in the Strait of Hormuz. Iran has denied attribution for the drone strike, characterizing the event as a false flag operation, while simultaneously exerting diplomatic pressure on Iraq regarding border security and economic cooperation to mitigate the impact of the ongoing conflict.",
-    "consensus": [
-      "Two Italian nationals, Antonio Saccoccio and Emanuele Lo Russo, died in a drone strike on a military site in Kuwait.",
-      "Norse Atlantic Airways AS filed for bankruptcy in the Agder District Court on Friday.",
-      "Norse Atlantic halted all flight operations and ticket sales citing inability to secure short-term financing.",
-      "Iran is currently pressuring Iraq regarding border management and economic relations.",
-      "Regional conflict conditions have disrupted transit through the Strait of Hormuz, driving up jet fuel costs."
-    ],
-    "divergence": [
-      "Al Jazeera frames the death of the Italian nationals as an 'alleged' Iranian attack, while reporting Iran's official denial and claim of a 'false flag' operation.",
-      "Al Jazeera attributes the Norse Atlantic collapse directly to the 'US-Israel war on Iran', emphasizing the downstream economic consequences of kinetic military activity on global logistics."
-    ],
-    "sources": [
-      {
-        "id": "art_1795920717355_or5ym",
-        "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown"
-      },
-      {
-        "id": "art_1795902593010_2jyq7",
-        "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike"
-      },
-      {
-        "id": "art_1795874837914_ck5w1",
-        "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
