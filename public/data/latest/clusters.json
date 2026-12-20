@@ -52,6 +52,107 @@
     "model_used": "gemini-3.1-flash-lite"
   },
   {
+    "cluster_id": "71ba7d076d16c377",
+    "topic_label": "Industrial Expansion of US Munitions Production and Japanese Defense Budget Realignment",
+    "event_window_start": "2026-12-19T03:10:23.000Z",
+    "event_window_end": "2026-12-19T02:14:00.000Z",
+    "article_ids": [
+      "art_1797660593591_oaeb9",
+      "art_1797660601143_rxoc3"
+    ],
+    "source_ids": [
+      "defensenews",
+      "bbc"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-20T01:52:30.724Z",
+    "updated_at": "2026-12-20T01:52:30.724Z",
+    "region_tag": "global",
+    "severity": "MODERATE",
+    "incident_type": "Infrastructure / Diplomacy",
+    "synthesis": "L3Harris has initiated construction on a $1 billion solid rocket motor manufacturing facility in Orange County, Virginia, designed to increase Javelin missile production rates to one motor every 14 minutes by mid-2027. Simultaneously, the Japanese government has ratified a five-year, 66.3 trillion yen defense spending increase, representing a 54% budgetary surge intended to counter identified strategic threats from China. Both developments reflect a synchronized acceleration in industrial and military posture adjustments within the US-Japan alliance framework.",
+    "consensus": [
+      "L3Harris has commenced a $1 billion expansion of a solid rocket motor campus in Virginia.",
+      "The new facility aims to output one Javelin missile motor every 14 minutes by 2027.",
+      "Japan has approved a 66.3 trillion yen, five-year defense spending plan.",
+      "The Japanese defense budget represents a 54% increase over 2022 levels."
+    ],
+    "divergence": [
+      "DefenseNews frames the L3Harris expansion primarily as a response to 'military needs' while omitting the broader geopolitical climate mentioned in the Japan reporting.",
+      "BBC frames the Japanese defense budget increase through the lens of political rhetoric and 'crises' rather than detailing the specific physical procurement or force projection capabilities being funded.",
+      "BBC omits any reference to the role of US-based defense contractors in supplying the hardware required for Japan's defense shift, focusing instead on China-Japan diplomatic friction."
+    ],
+    "sources": [
+      {
+        "id": "art_1797660593591_oaeb9",
+        "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+        "source": "defensenews",
+        "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls"
+      },
+      {
+        "id": "art_1797660601143_rxoc3",
+        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "d968a5dd5ca4c963",
+    "topic_label": "US Judicial Injunction Against Offshore Detention and State Department Directive for Somali Deportations",
+    "event_window_start": "2026-12-19T04:54:24.000Z",
+    "event_window_end": "2026-12-19T04:57:37.000Z",
+    "article_ids": [
+      "art_1797660595729_yt2xn",
+      "art_1797660596828_b7st1"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-20T01:52:30.724Z",
+    "updated_at": "2026-12-20T01:52:30.724Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Legal / Migration Governance",
+    "synthesis": "The US administration has faced a dual-front development regarding migrant detention and deportation. Secretary of State Marco Rubio issued a directive authorizing the Department of Homeland Security to initiate removal proceedings for all Somali refugees currently lacking permanent resident status, citing unspecified national security concerns and adverse foreign policy impacts. Simultaneously, US District Judge Sparkle Sooknanan issued a formal ruling barring the executive branch from utilizing the Guantanamo Bay naval base as an offshore detention site for migrants awaiting deportation, asserting that current legislative authority for detention is geographically limited to US borders.",
+    "consensus": [
+      "Secretary of State Marco Rubio ordered the Department of Homeland Security to commence deportation proceedings for Somali refugees without permanent residence.",
+      "US District Judge Sparkle Sooknanan ruled the administration's plan to hold deportees at Guantanamo Bay illegal.",
+      "The judiciary maintains that current statutes do not grant the executive branch power to establish immigration detention facilities outside US borders."
+    ],
+    "divergence": [
+      "Al Jazeera's coverage links the two events as concurrent legal/policy actions by the administration but does not clarify if the deportations of Somalis were intended to be facilitated specifically by the now-blocked Guantanamo facility.",
+      "The State Department's justification for the deportation order uses the phrase 'serious adverse foreign policy consequences' without providing specific evidence or telemetric intelligence regarding the cited terrorist threat."
+    ],
+    "sources": [
+      {
+        "id": "art_1797660595729_yt2xn",
+        "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Rubio clears way to deport Somali refugees without permanent residence"
+      },
+      {
+        "id": "art_1797660596828_b7st1",
+        "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "7a4df2f3e1084304",
     "topic_label": "Sentencing of Luigi Mangione for the Homicide of Brian Thompson",
     "event_window_start": "2026-12-18T23:54:54.000Z",
@@ -13456,108 +13557,6 @@
         "url": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa",
         "source": "fox-us",
         "title": "Zeldin touts 'best-case scenario' after massive controlled detonation in Iowa"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "fdfc1d7a41033da3",
-    "topic_label": "Ground Collision of Two American Airlines Boeing 737-800 Aircraft at DCA",
-    "event_window_start": "2026-11-28T01:31:43.000Z",
-    "event_window_end": "2026-11-28T01:31:43.000Z",
-    "article_ids": [
-      "art_1795842426422_kej4g",
-      "art_1795842426955_s99j2"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T09:57:06.399Z",
-    "updated_at": "2026-11-28T09:57:06.399Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Aviation",
-    "synthesis": "At approximately 5:10 p.m. at Ronald Reagan Washington National Airport (DCA), two American Airlines Boeing 737-800 aircraft were involved in a ground collision while taxiing for departure. The wing of Flight 638, destined for Dallas, made physical contact with the wing of Flight 2152, destined for Chicago. Both aircraft were forced to terminate their departure sequences and return to their respective gates for damage assessment by Airports Authority Fire and Rescue personnel. No injuries were reported.",
-    "consensus": [
-      "Two American Airlines Boeing 737-800 aircraft were involved in a wing-to-wing collision.",
-      "The collision occurred at Ronald Reagan Washington National Airport during taxi operations.",
-      "Flight 638 (bound for Dallas) and Flight 2152 (bound for Chicago) were identified as the involved aircraft.",
-      "Both aircraft returned to gates following the collision.",
-      "The FAA has initiated an investigation into the ground collision.",
-      "Zero injuries occurred during the event."
-    ],
-    "divergence": [
-      "Both provided source entries (Fox and Fox-US) are identical, representing redundant syndication of the same report with no divergence in coverage or framing."
-    ],
-    "sources": [
-      {
-        "id": "art_1795842426422_kej4g",
-        "url": "https://www.foxnews.com/us/american-airlines-planes-clip-wings-busy-holiday-travel-weekend-reagan-national-dc",
-        "source": "fox",
-        "title": "American Airlines planes clip wings during busy holiday travel weekend at Reagan National in DC"
-      },
-      {
-        "id": "art_1795842426955_s99j2",
-        "url": "https://www.foxnews.com/us/american-airlines-planes-clip-wings-busy-holiday-travel-weekend-reagan-national-dc",
-        "source": "fox-us",
-        "title": "American Airlines planes clip wings during busy holiday travel weekend at Reagan National in DC"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "0ff550cef52b27d2",
-    "topic_label": "Seismic Event Near Los Angeles International Airport Disrupting Flight Operations",
-    "event_window_start": "2026-11-28T21:23:30.000Z",
-    "event_window_end": "2026-11-28T21:23:30.000Z",
-    "article_ids": [
-      "art_1795902595246_uirhl",
-      "art_1795902595779_6s5o3"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-28T23:29:10.536Z",
-    "updated_at": "2026-11-28T23:29:10.536Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Seismic / Aviation",
-    "synthesis": "A 5.0 magnitude earthquake occurred in proximity to Los Angeles International Airport (LAX) on Saturday morning. The seismic activity forced an active flight operations suspension for at least one aircraft, Delta Air Lines flight 1972, which executed a go-around maneuver and aborted its landing sequence due to the ground displacement. Operations at the facility were physically disrupted, causing personnel to halt maintenance tasks and passengers to evacuate terminal areas as post-Thanksgiving travel volume peaked.",
-    "consensus": [
-      "A 5.0 magnitude earthquake occurred near Los Angeles International Airport.",
-      "Delta Air Lines flight 1972 aborted its landing attempt and performed a go-around during the seismic event.",
-      "The event caused physical disruption to airport ground operations and passenger flow."
-    ],
-    "divergence": [
-      "Fox and Fox-US provided identical reporting, omitting specific structural damage assessments at the airfield.",
-      "Both reports focused on anecdotal social media accounts and traveler emotional states rather than detailed telemetry of ground motion or structural integrity reports from the FAA or airport authority."
-    ],
-    "sources": [
-      {
-        "id": "art_1795902595246_uirhl",
-        "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-        "source": "fox",
-        "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush"
-      },
-      {
-        "id": "art_1795902595779_6s5o3",
-        "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-        "source": "fox-us",
-        "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
