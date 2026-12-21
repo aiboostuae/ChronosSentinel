@@ -54,6 +54,56 @@
     "model_used": "gemini-3.1-flash-lite"
   },
   {
+    "cluster_id": "bd87e5ff8aa5dbec",
+    "topic_label": "Israeli Military Arrest Raids and Gaza Aerial Strikes",
+    "event_window_start": "2026-12-20T18:25:29.000Z",
+    "event_window_end": "2026-12-20T18:37:44.000Z",
+    "article_ids": [
+      "art_1797793064038_yw6c8",
+      "art_1797793065713_pqb39"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-21T01:07:50.531Z",
+    "updated_at": "2026-12-21T01:07:50.531Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Military Operations",
+    "synthesis": "Israeli security forces executed targeted arrest operations resulting in at least 63 detentions across six West Bank governorates, including Qalqilya, Nablus, Salfit, Tulkarem, Ramallah, and East Jerusalem. Concurrently, Israeli military aircraft conducted kinetic strikes in the Gaza Strip, resulting in 12 fatalities. Separately, domestic unrest manifested in Tel Aviv as approximately 7,000 demonstrators obstructed the Ayalon highway to protest the sitting government.",
+    "consensus": [
+      "Israeli forces arrested at least 63 Palestinians across six West Bank governorates.",
+      "Israeli military strikes in Gaza resulted in at least 12 deaths.",
+      "Over 7,000 protesters blocked the Ayalon highway in Tel Aviv.",
+      "Settler-led violence reported in 14 separate incidents on Saturday."
+    ],
+    "divergence": [
+      "Al Jazeera's reporting on the West Bank focuses on the specific geography of arrests and reports of settler violence, whereas the Jerusalem Daily report focuses on the intersection of domestic political protest and the ongoing kinetic strikes in Gaza.",
+      "The Jerusalem Daily report references a specific 'Eisenkot government' in its title, a detail absent from the broader coverage of the West Bank operations."
+    ],
+    "sources": [
+      {
+        "id": "art_1797793064038_yw6c8",
+        "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank"
+      },
+      {
+        "id": "art_1797793065713_pqb39",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "17ee0ec6c20a34ed",
     "topic_label": "Hezbollah Mass Mobilization and Lethal Shooting in Beirut",
     "event_window_start": "2026-12-20T16:23:27.000Z",
@@ -99,6 +149,197 @@
         "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
         "source": "bbc",
         "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "8f86a746d6cdc560",
+    "topic_label": "US military kinetic strike on go-fast vessel in Caribbean",
+    "event_window_start": "2026-12-20T13:14:56.000Z",
+    "event_window_end": "2026-12-20T13:14:56.000Z",
+    "article_ids": [
+      "art_1797776247782_josj8",
+      "art_1797776248344_73ppw"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-21T01:07:50.531Z",
+    "updated_at": "2026-12-21T01:07:50.531Z",
+    "region_tag": "global",
+    "severity": "HIGH",
+    "incident_type": "Maritime / Kinetic Military Strike",
+    "synthesis": "On December 19, U.S. Southern Command's Joint Task Force Western Hemisphere conducted a kinetic strike against a go-fast vessel operating in the Caribbean. Visual evidence confirms the destruction of the craft via explosion. The military operation resulted in the confirmed death of four individuals characterized by the U.S. military as narco-terrorists. The strike is categorized as part of an ongoing high-seas interdiction campaign.",
+    "consensus": [
+      "U.S. Southern Command directed a lethal kinetic strike on a go-fast vessel.",
+      "The incident occurred on December 19 in the Caribbean.",
+      "Four individuals were killed during the operation.",
+      "Video evidence shows the destruction of the vessel."
+    ],
+    "divergence": [
+      "Fox and Fox-US utilized identical text, providing no cross-source verification or independent perspective to reconcile the 'narcoterrorist' labeling versus conventional suspect status.",
+      "The reporting frames the event as part of a specific administration's campaign, omitting independent verification of the individuals' status as combatants versus non-state actors."
+    ],
+    "sources": [
+      {
+        "id": "art_1797776247782_josj8",
+        "url": "https://www.foxnews.com/us/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route",
+        "source": "fox",
+        "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route"
+      },
+      {
+        "id": "art_1797776248344_73ppw",
+        "url": "https://www.foxnews.com/us/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route",
+        "source": "fox-us",
+        "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "d714dd2fe2cefe52",
+    "topic_label": "Furniture Factory Fire in India",
+    "event_window_start": "2026-12-20T14:04:24.000Z",
+    "event_window_end": "2026-12-20T18:09:55.000Z",
+    "article_ids": [
+      "art_1797793066269_k51hb",
+      "art_1797793070631_s1lc5",
+      "art_1797776251214_9msdn"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 3,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-21T01:07:50.531Z",
+    "updated_at": "2026-12-21T01:07:50.531Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Industrial Disaster",
+    "synthesis": "A structural fire occurred at a furniture manufacturing facility in India, resulting in the death of at least nine employees who were asleep inside the building during the ignition. The incident involved rapid smoke accumulation causing fatal respiratory distress (suffocation) among the onsite workforce.",
+    "consensus": [
+      "A fire occurred at a furniture manufacturing facility in India.",
+      "At least nine individuals are confirmed dead.",
+      "The primary cause of death was smoke inhalation (suffocation).",
+      "The ignition occurred while workers were occupying the building for sleep."
+    ],
+    "divergence": [
+      "Al Jazeera's coverage emphasizes the visual impact of smoke and flames via video documentation.",
+      "Local media reports, as cited by the source, focus on the timeline of the workers' state (asleep) at the time of ignition.",
+      "There is a total omission of specific geographic coordinates or the precise industrial site name in the current report."
+    ],
+    "sources": [
+      {
+        "id": "art_1797793066269_k51hb",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Chile suspends Anglo American copper mine after toxic river spill"
+      },
+      {
+        "id": "art_1797793070631_s1lc5",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC"
+      },
+      {
+        "id": "art_1797776251214_9msdn",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Fire kills furniture factory workers in India"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "4e48e64724d0c8c2",
+    "topic_label": "Legislative Extension of FISA Section 702 Surveillance Authorities",
+    "event_window_start": "2026-12-20T13:13:48.000Z",
+    "event_window_end": "2026-12-20T17:55:17.000Z",
+    "article_ids": [
+      "art_1797793067396_7umij",
+      "art_1797793068458_d7ubo",
+      "art_1797793068991_fkqy8",
+      "art_1797776249531_b2qz5",
+      "art_1797776257245_7dhul",
+      "art_1797776258518_dzq8t"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-politics"
+    ],
+    "article_count": 6,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-21T01:07:50.531Z",
+    "updated_at": "2026-12-21T01:07:50.531Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "Legislative / Infrastructure Policy",
+    "synthesis": "The United States Congress has enacted a six-month extension of the Foreign Intelligence Surveillance Act (FISA) Section 702. The legislation, which passed the House 333-88 and the Senate 73-25, permits the Federal Bureau of Investigation (FBI) and the National Security Agency (NSA) to maintain existing authorities for warrantless, targeted signal intelligence collection on non-citizens residing outside U.S. borders. The act maintains current operational parameters without requiring judicial warrants for the incidental collection and subsequent querying of domestic U.S. communications within the established foreign intelligence datasets. The bill is pending presidential signature.",
+    "consensus": [
+      "FISA Section 702 surveillance authority has been extended for six months.",
+      "The Senate passed the extension with a 73-25 vote.",
+      "The House passed the extension with a 333-88 vote.",
+      "The legislative extension does not include new warrant requirements for FBI access to domestic communications.",
+      "The bill is currently awaiting final executive signature by President Donald Trump."
+    ],
+    "divergence": [
+      "Al Jazeera frames the event as a 'bipartisan compromise' to end months of deadlock, focusing on the bureaucratic mechanism of the renewal.",
+      "Fox News frames the event as a failure to implement privacy safeguards, highlighting the omission of warrant requirements for the surveillance of Americans' communications.",
+      "Fox-Politics includes supplemental, potentially contradictory reporting regarding the status of the House bill, describing it as having failed to pass in one segment while confirming the 333-88 vote in the initial reports; this indicates significant editorial inconsistency regarding the immediate legislative history of the bill."
+    ],
+    "sources": [
+      {
+        "id": "art_1797793067396_7umij",
+        "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk"
+      },
+      {
+        "id": "art_1797793068458_d7ubo",
+        "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+        "source": "fox",
+        "title": "Senate extends surveillance power without new safeguards for Americans"
+      },
+      {
+        "id": "art_1797793068991_fkqy8",
+        "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+        "source": "fox-politics",
+        "title": "Senate extends surveillance power without new safeguards for Americans"
+      },
+      {
+        "id": "art_1797776249531_b2qz5",
+        "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
+        "source": "fox-politics",
+        "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump"
+      },
+      {
+        "id": "art_1797776257245_7dhul",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US border security chief vows to ramp up ICE arrests next year"
+      },
+      {
+        "id": "art_1797776258518_dzq8t",
+        "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13328,255 +13569,5 @@
       }
     ],
     "model_used": "gemini-3.5-flash"
-  },
-  {
-    "cluster_id": "a593853982697eb3",
-    "topic_label": "Spanish General Election Parliamentary Composition Voting",
-    "event_window_start": "2026-11-29T08:01:46.000Z",
-    "event_window_end": "2026-11-29T19:20:37.000Z",
-    "article_ids": [
-      "art_1795981526530_zhrpe",
-      "art_1795952547324_u83t8",
-      "art_1795952556249_4u9pp",
-      "art_1795952557845_9gq6q",
-      "art_1795952558372_9p3hr"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox",
-      "bbc"
-    ],
-    "article_count": 5,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-29T21:21:40.458Z",
-    "updated_at": "2026-11-29T21:21:40.458Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Diplomacy",
-    "synthesis": "Spanish electorate participated in a snap general election to determine the distribution of 350 seats in the Congress of Deputies. The polling process began at 09:00 local time and concluded at 20:00 local time. Projections indicate a contest between the incumbent Socialist Party (PSOE) and the opposition People's Party (PP), with the potential necessity for the PP to secure a coalition with the Vox party to reach the 176-seat majority threshold required to form a government.",
-    "consensus": [
-      "Spanish snap general election held on Sunday.",
-      "Polling stations open from 09:00 to 20:00 local time.",
-      "The Congress of Deputies consists of 350 seats.",
-      "A majority of 176 seats is required to form a government.",
-      "Incumbent Prime Minister Pedro Sánchez called the election early following legislative rejection of housing policy.",
-      "The People's Party (PP) and the Socialist Party (PSOE) are the primary competing entities."
-    ],
-    "divergence": [
-      "Fox frames the event primarily through the lens of an 'immigration crisis' and opposition to socialist rule.",
-      "Al Jazeera emphasizes the potential inclusion of the 'far-right' Vox party in a governing coalition.",
-      "BBC links the snap election call specifically to failed housing legislation, rail crashes, and corruption scandals, while other sources omit the rail and corruption references."
-    ],
-    "sources": [
-      {
-        "id": "art_1795981526530_zhrpe",
-        "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Exit poll puts Spain’s conservatives and far right within reach of majority"
-      },
-      {
-        "id": "art_1795952547324_u83t8",
-        "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
-        "source": "fox",
-        "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule"
-      },
-      {
-        "id": "art_1795952556249_4u9pp",
-        "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Why Spain's election is so important"
-      },
-      {
-        "id": "art_1795952557845_9gq6q",
-        "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Spaniards vote in general election with PM Sanchez in tight race"
-      },
-      {
-        "id": "art_1795952558372_9p3hr",
-        "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Spain votes in snap election dominated by housing and immigration issues"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "857dcb0c0ad524aa",
-    "topic_label": "Seismic Event Interruption of Delta Flight 1972 at LAX",
-    "event_window_start": "2026-11-28T21:23:30.000Z",
-    "event_window_end": "2026-11-29T00:25:48.000Z",
-    "article_ids": [
-      "art_1795920715944_wk26z",
-      "art_1795902595246_uirhl",
-      "art_1795902595779_6s5o3"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox",
-      "fox-us"
-    ],
-    "article_count": 3,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-29T04:08:32.254Z",
-    "updated_at": "2026-11-29T04:08:32.254Z",
-    "region_tag": "middle-east",
-    "severity": "MODERATE",
-    "incident_type": "Aviation / Seismic Event",
-    "synthesis": "A magnitude 5.0 earthquake centered near Los Angeles International Airport forced air traffic control to initiate a go-around command for Delta Air Lines Flight 1972 during its landing approach. The physical event caused ground instability and disrupted airport operations during a high-volume travel period. Subsequent seismic activity included at least one 3.7 magnitude aftershock, necessitating temporary adjustments to flight path management.",
-    "consensus": [
-      "A magnitude 5.0 earthquake occurred in the vicinity of Los Angeles International Airport.",
-      "Delta Air Lines flight 1972 was ordered to abort its landing and perform a go-around.",
-      "The event coincided with post-Thanksgiving airport travel operations.",
-      "At least one aftershock measuring 3.7 magnitude was recorded in the area."
-    ],
-    "divergence": [
-      "Fox News emphasizes the chaotic nature of the event by incorporating anecdotal 'scurrying' behavior and third-party social media reports of ground-level staff experiences.",
-      "Al Jazeera maintains a more clinical focus, reporting strictly on the ATC command and the seismic data without the inclusion of subjective passenger or worker reactions.",
-      "Fox News frames the event within the context of the 'post-Thanksgiving rush,' adding emotional weight to the operational disruption."
-    ],
-    "sources": [
-      {
-        "id": "art_1795920715944_wk26z",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Pilot ordered to abort landing as earthquake shakes LAX"
-      },
-      {
-        "id": "art_1795902595246_uirhl",
-        "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-        "source": "fox",
-        "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush"
-      },
-      {
-        "id": "art_1795902595779_6s5o3",
-        "url": "https://www.foxnews.com/us/los-angeles-residents-travelers-react-5-0-magnitude-earthquake-near-lax-amid-post-thanksgiving-rush",
-        "source": "fox-us",
-        "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "19ebc3dac730156b",
-    "topic_label": "Multiple Global Emergency Extraction and Rescue Operations",
-    "event_window_start": "2026-11-28T23:53:41.000Z",
-    "event_window_end": "2026-11-29T19:25:44.000Z",
-    "article_ids": [
-      "art_1795981525986_fckmr",
-      "art_1795920708458_idqw6",
-      "art_1795920717911_dbc3j"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-29T21:21:40.458Z",
-    "updated_at": "2026-11-29T21:21:40.458Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Humanitarian / Emergency Operations",
-    "synthesis": "Global emergency rescue operations have been triggered by discrete, localized kinetic and environmental incidents. In Greece, authorities conducted mass maritime search and recovery operations, resulting in the retrieval of over 1,000 survivors and two fatalities. In Peru and Ecuador, heavy rainfall exceeding 143mm in 24 hours has induced severe flooding, forcing state-directed evacuations of hundreds and the deployment of rescue crews for citizens trapped in inundation zones. Concurrently, in Indonesia, inter-agency emergency services including military and police units executed a confined-space extraction of a child from a 30-meter-deep subterranean structure.",
-    "consensus": [
-      "Greek maritime authorities rescued over 1,000 individuals and recovered two bodies.",
-      "Peru and Ecuador are experiencing significant flooding due to heavy rainfall, leading to 400 rescues and approximately 2,000 affected families.",
-      "A 12-year-old child was extracted by a multi-agency task force from a 30-meter borehole in Indonesia."
-    ],
-    "divergence": [
-      "Al Jazeera’s report on Greece frames the operation as the 'most difficult' of the year, focusing on the subjective difficulty of the environment rather than the systemic failure to prevent maritime mass-casualty scenarios.",
-      "Al Jazeera’s report on Peru/Ecuador emphasizes the 'extraordinary' climate phenomenon of El Nino, potentially obscuring the lack of disaster-resilient infrastructure in the affected regions.",
-      "Al Jazeera’s report on Indonesia utilizes the term 'miraculous' to characterize a standard civil engineering and medical extraction operation, masking the inherent physical risks associated with open, unguarded industrial or agricultural boreholes."
-    ],
-    "sources": [
-      {
-        "id": "art_1795981525986_fckmr",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Over 1,000 migrants rescued off Greek coast"
-      },
-      {
-        "id": "art_1795920708458_idqw6",
-        "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations"
-      },
-      {
-        "id": "art_1795920717911_dbc3j",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Miraculous rescue of boy from borehole in Indonesia"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "84658688199a036e",
-    "topic_label": "Multiple Non-State Kinetic Altercations in Public and Sports Venues",
-    "event_window_start": "2026-11-28T23:47:58.000Z",
-    "event_window_end": "2026-11-29T18:09:46.000Z",
-    "article_ids": [
-      "art_1795981536751_h54wv",
-      "art_1795920710105_2yhts",
-      "art_1795920718435_81kr9"
-    ],
-    "source_ids": [
-      "fox"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-11-29T21:21:40.458Z",
-    "updated_at": "2026-11-29T21:21:40.458Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Civil Disturbance / Physical Altercations",
-    "synthesis": "Three discrete physical altercations occurred in separate settings involving interpersonal violence. The first event involved a physical fight at the North Ridge Lift of the Killington ski resort on November 21. The second event involved a post-game physical altercation between Penn State and Maryland football personnel at SECU Stadium, featuring helmet-striking. The third event involved a benches-clearing mass physical struggle between Clemson and South Carolina players following a targeted impact on the Clemson quarterback during a touchdown play.",
-    "consensus": [
-      "A physical altercation occurred at the North Ridge Lift at Killington Resort on November 21.",
-      "A post-game physical confrontation occurred between Penn State and Maryland football teams at SECU Stadium.",
-      "A mass physical altercation occurred between Clemson and South Carolina football players during a game following a tackle on the Clemson quarterback."
-    ],
-    "divergence": [
-      "Fox News frames the Killington ski resort incident as a 'wild brawl' to drive consumer engagement for winter sports coverage.",
-      "Fox News contextualizes the collegiate football fights within the narrative of sports rivalries and betting-related content, failing to classify the actions as deliberate interpersonal violence.",
-      "The source report conflates entirely unrelated events—an aviation incident (Biman Bangladesh), a ski lift fight, and collegiate sports brawls—into a singular narrative stream without analytical distinction."
-    ],
-    "sources": [
-      {
-        "id": "art_1795981536751_h54wv",
-        "url": "https://www.foxnews.com/travel/wild-brawl-breaks-out-ski-lift-opening-weekend-punches-fly-slopes",
-        "source": "fox",
-        "title": "Wild brawl breaks out at ski lift on opening weekend as punches fly on the slopes"
-      },
-      {
-        "id": "art_1795920710105_2yhts",
-        "url": "https://www.foxnews.com/outkick-sports/melee-breaks-field-penn-state-pulls-massive-comeback-maryland",
-        "source": "fox",
-        "title": "Melee breaks out on the field after Penn State pulls off massive comeback over Maryland"
-      },
-      {
-        "id": "art_1795920718435_81kr9",
-        "url": "https://www.foxnews.com/outkick-sports/clemson-south-carolina-benches-clearing-brawl-every-single-player-assessed-penalty",
-        "source": "fox",
-        "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
   }
 ]
