@@ -1,5 +1,80 @@
 [
   {
+    "cluster_id": "2ab18faa031ad7da",
+    "topic_label": "Intercept of Iranian Missile and Drone Salvo over Kuwait",
+    "event_window_start": "2026-12-21T16:50:03.000Z",
+    "event_window_end": "2026-12-22T00:18:08.000Z",
+    "article_ids": [
+      "art_1797921930017_9frdp",
+      "art_1797898597120_8j3er",
+      "art_1797875269809_rnnan",
+      "art_1797875272244_iomhw",
+      "art_1797875282176_i28zk"
+    ],
+    "source_ids": [
+      "fox",
+      "aljazeera",
+      "defensenews"
+    ],
+    "article_count": 5,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T12:12:01.890Z",
+    "updated_at": "2026-12-22T12:12:01.890Z",
+    "region_tag": "global",
+    "severity": "HIGH",
+    "incident_type": "Ballistic / Aviation",
+    "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) launched a coordinated strike utilizing unmanned aerial vehicles and ballistic missiles against a U.S. military installation located within Kuwaiti territory. Kuwaiti military authorities confirmed the activation of national air defense systems, resulting in the successful kinetic interception and destruction of the incoming projectiles. This escalation occurs within the broader context of an ongoing armed conflict between the United States and Iran, exacerbated by legislative instability in the U.S. regarding defense authorization and internal Israeli political disputes concerning strike preparedness.",
+    "consensus": [
+      "The IRGC launched a missile and drone strike targeting a U.S. base in Kuwait.",
+      "Kuwaiti air defense systems were activated and successfully intercepted incoming projectiles.",
+      "The Kuwaiti military issued official public advisories regarding the interception events.",
+      "An ongoing state of armed conflict exists between the United States and Iran."
+    ],
+    "divergence": [
+      "Fox News frames the event primarily as a kinetic attack on U.S. infrastructure and highlights executive branch responses.",
+      "Al Jazeera focuses on the legislative failure of the U.S. Pentagon funding bill and internal Israeli political rhetoric.",
+      "Defense News omits the immediate kinetic incident, focusing on future legislative investigations into the origins of the U.S.-Iran conflict.",
+      "Netanyahu claims a previous strike plan was canceled, while current Israeli Prime Minister Gadi Eisenkot's administration explicitly denies this claim."
+    ],
+    "sources": [
+      {
+        "id": "art_1797921930017_9frdp",
+        "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+        "source": "fox",
+        "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait"
+      },
+      {
+        "id": "art_1797898597120_8j3er",
+        "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails"
+      },
+      {
+        "id": "art_1797875269809_rnnan",
+        "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+        "source": "fox",
+        "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting"
+      },
+      {
+        "id": "art_1797875272244_iomhw",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Netanyahu says Israel must strike Iran ‘with or without the US’"
+      },
+      {
+        "id": "art_1797875282176_i28zk",
+        "url": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
+        "source": "defensenews",
+        "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "32b6d21498be5c47",
     "topic_label": "Drone strike on vehicle in Dhi Qar province, Iraq",
     "event_window_start": "2026-12-21T21:05:29.000Z",
@@ -53,6 +128,253 @@
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
         "source": "aljazeera",
         "title": "Four people killed in drone attack on Iraq highway"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "3b2c2589d5acb66b",
+    "topic_label": "Kassala Province Mine Shaft Collapse",
+    "event_window_start": "2026-12-21T17:32:06.000Z",
+    "event_window_end": "2026-12-21T15:48:12.000Z",
+    "article_ids": [
+      "art_1797875272828_cinge",
+      "art_1797875276681_6vyvu"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-21T23:28:40.731Z",
+    "updated_at": "2026-12-21T23:28:40.731Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure",
+    "synthesis": "A structural failure occurred at the Al-Karkara gold mine in the Nahr Atbara district of Kassala, Sudan, resulting in the fatality of at least 30 to 43 individuals. The physical trigger for the mass-casualty event was the mechanical failure of a ladder assembly within the extraction shaft, leading to a localized subterranean collapse. While government entities claim all trapped miners were extracted, the divergence in reported casualty figures suggests significant discrepancies in official site accountability and mortality verification.",
+    "consensus": [
+      "A structural failure occurred at the Al-Karkara mine in the Nahr Atbara district of Kassala, Sudan.",
+      "The collapse was initiated by the mechanical failure of a ladder system within the mine shaft.",
+      "Casualty counts are reported between 30 and 43 deceased individuals.",
+      "The Sudanese Mineral Resources Company has initiated an investigation into the structural integrity failure."
+    ],
+    "divergence": [
+      "Reuters reports a minimum of 30 fatalities based on government sources, while AFP reports at least 43 fatalities.",
+      "The Sudanese Mineral Resources Company claims that all trapped miners were rescued, a narrative that conflicts with the high death toll reported by news agencies, suggesting a potential effort to minimize the operational failure of the site's safety protocols."
+    ],
+    "sources": [
+      {
+        "id": "art_1797875272828_cinge",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Sudan drone attack kills more than 40 civilians, says MSF"
+      },
+      {
+        "id": "art_1797875276681_6vyvu",
+        "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Sudan gold mine collapse kills at least 30 people"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "835d95911df69855",
+    "topic_label": "Israeli Military Strikes in Gaza and West Bank Operational Lockdown",
+    "event_window_start": "2026-12-21T16:47:53.000Z",
+    "event_window_end": "2026-12-22T05:30:27.000Z",
+    "article_ids": [
+      "art_1797921931757_e2458",
+      "art_1797921933927_e4wwh",
+      "art_1797921936578_3eahs",
+      "art_1797898594301_av7op",
+      "art_1797875278841_tpf6h",
+      "art_1797875280523_lgzyy",
+      "art_1797875282739_d7taj"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc",
+      "fox"
+    ],
+    "article_count": 7,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T12:12:01.890Z",
+    "updated_at": "2026-12-22T12:12:01.890Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Military",
+    "synthesis": "The Israeli military is conducting ongoing kinetic operations across the Gaza Strip and West Bank. Recent artillery engagements in Gaza City resulted in the destruction of a UNRWA-operated facility, resulting in confirmed civilian fatalities, including a child, a woman, and a man. Simultaneous military activity includes the demolition of residential infrastructure in Masafer Yatta and regional lockdowns in the West Bank. These events occur concurrent to a leadership transition in Israel, with Prime Minister Gadi Eisenkot meeting U.S. leadership to discuss geopolitical objectives while military operations continue in multiple theaters.",
+    "consensus": [
+      "Israeli artillery struck a UNRWA facility in Gaza City.",
+      "At least seven Palestinians were killed in recent Israeli strikes across Gaza.",
+      "Israeli forces are conducting building demolitions in the West Bank.",
+      "Gadi Eisenkot has replaced Benjamin Netanyahu as Israeli Prime Minister.",
+      "Diplomatic meetings between U.S. and Israeli leadership are currently underway in Florida."
+    ],
+    "divergence": [
+      "Al Jazeera frames the military activity as a 'genocidal war' and emphasizes civilian displacement and suffering.",
+      "BBC reports on the same kinetic strikes with a focus on casualty counts and the specific targeting of a UN building.",
+      "Fox News provides zero coverage of the kinetic events, focusing exclusively on cultural/political discourse regarding Israel within the American entertainment industry.",
+      "Al Jazeera includes details on European diplomatic pressure regarding settlement policy that is absent from the BBC report."
+    ],
+    "sources": [
+      {
+        "id": "art_1797921931757_e2458",
+        "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Palestine Weekly: New Israeli government talks change, but attacks continue"
+      },
+      {
+        "id": "art_1797921933927_e4wwh",
+        "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect"
+      },
+      {
+        "id": "art_1797921936578_3eahs",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Palestinian man saves puppy after Israeli demolition"
+      },
+      {
+        "id": "art_1797898594301_av7op",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace"
+      },
+      {
+        "id": "art_1797875278841_tpf6h",
+        "url": "https://www.foxnews.com/entertainment/nobody-wants-this-actress-feldshuh-takes-hollywood-anti-israel-rhetoric-three-greatest-myths",
+        "source": "fox",
+        "title": "'Nobody Wants This' actress Feldshuh takes on Hollywood's anti-Israel rhetoric and 'three greatest myths'"
+      },
+      {
+        "id": "art_1797875280523_lgzyy",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy"
+      },
+      {
+        "id": "art_1797875282739_d7taj",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "France’s foreign minister briefly visits Gaza"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "5758819a64deaaa1",
+    "topic_label": "Pentagon Barracks Emergency Relocation and Infrastructure Overhaul",
+    "event_window_start": "2026-12-21T17:29:28.000Z",
+    "event_window_end": "2026-12-22T05:06:16.000Z",
+    "article_ids": [
+      "art_1797921932842_76b6t",
+      "art_1797898593504_pe7c5",
+      "art_1797898594927_ijte9",
+      "art_1797898595470_3j344",
+      "art_1797875269175_3lzhn",
+      "art_1797875271647_ilkdi",
+      "art_1797875273349_9j0dp",
+      "art_1797875273871_u5z3y",
+      "art_1797875275472_4rdtg",
+      "art_1797875277207_lk0d6"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox",
+      "fox-politics",
+      "defensenews"
+    ],
+    "article_count": 10,
+    "source_count": 4,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T12:12:01.890Z",
+    "updated_at": "2026-12-22T12:12:01.890Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Infrastructure / Unilateral Dispatch",
+    "synthesis": "The U.S. Department of Defense has initiated an emergency infrastructure overhaul following the forced relocation of over 5,000 military personnel due to substandard and hazardous living conditions in barracks. The Pentagon officially rescinded a prior maintenance protocol that required a minimum of 10 square feet of fungal contamination to trigger emergency intervention. The corrective action and housing policy shifts are being managed by a Barracks Task Force, with oversight from advisor Dakota Meyer.",
+    "consensus": [
+      "The Pentagon rescinded the 10-square-foot mold threshold policy for emergency barracks repairs.",
+      "More than 5,000 U.S. military service members were relocated from their housing due to hazardous conditions over a 60-day period.",
+      "A Barracks Task Force led by advisor Dakota Meyer is overseeing a systemic review of military housing safety standards."
+    ],
+    "divergence": [
+      "Unilateral exclusive dispatch via Fox. Mainstream syndicates (BBC/Reuters/AP) have not published corresponding coverage in this 24h window; evaluate for exclusive access or narrative embargo."
+    ],
+    "sources": [
+      {
+        "id": "art_1797921932842_76b6t",
+        "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "NASA chief urges Space Force protection amid ‘threatening assets’"
+      },
+      {
+        "id": "art_1797898593504_pe7c5",
+        "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "North Korea adopts new measures to strengthen nuclear arsenal"
+      },
+      {
+        "id": "art_1797898594927_ijte9",
+        "url": "https://www.foxnews.com/politics/thousands-troops-evacuated-unsafe-barracks-pentagon-overhaul-emergency-policy",
+        "source": "fox",
+        "title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy"
+      },
+      {
+        "id": "art_1797898595470_3j344",
+        "url": "https://www.foxnews.com/politics/thousands-troops-evacuated-unsafe-barracks-pentagon-overhaul-emergency-policy",
+        "source": "fox-politics",
+        "title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy"
+      },
+      {
+        "id": "art_1797875269175_3lzhn",
+        "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "North Korea’s growing nuclear and missile arsenal, visualised"
+      },
+      {
+        "id": "art_1797875271647_ilkdi",
+        "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+        "source": "defensenews",
+        "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress"
+      },
+      {
+        "id": "art_1797875273349_9j0dp",
+        "url": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
+        "source": "defensenews",
+        "title": "Pentagon investigates housing concerns | MOAA Headlines"
+      },
+      {
+        "id": "art_1797875273871_u5z3y",
+        "url": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+        "source": "defensenews",
+        "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26"
+      },
+      {
+        "id": "art_1797875275472_4rdtg",
+        "url": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+        "source": "defensenews",
+        "title": "Pentagon embraces generative AI but results remain unclear, review says"
+      },
+      {
+        "id": "art_1797875277207_lk0d6",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
+        "source": "defensenews",
+        "title": "US troops on frontline with China step up training to repair runways under fire"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -215,56 +537,6 @@
         "url": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
         "source": "defensenews",
         "title": "Pentagon investigates housing concerns | MOAA Headlines"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "3b2c2589d5acb66b",
-    "topic_label": "Kassala Province Mine Shaft Collapse",
-    "event_window_start": "2026-12-21T17:32:06.000Z",
-    "event_window_end": "2026-12-21T15:48:12.000Z",
-    "article_ids": [
-      "art_1797875272828_cinge",
-      "art_1797875276681_6vyvu"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-21T23:28:40.731Z",
-    "updated_at": "2026-12-21T23:28:40.731Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Infrastructure",
-    "synthesis": "A structural failure occurred at the Al-Karkara gold mine in the Nahr Atbara district of Kassala, Sudan, resulting in the fatality of at least 30 to 43 individuals. The physical trigger for the mass-casualty event was the mechanical failure of a ladder assembly within the extraction shaft, leading to a localized subterranean collapse. While government entities claim all trapped miners were extracted, the divergence in reported casualty figures suggests significant discrepancies in official site accountability and mortality verification.",
-    "consensus": [
-      "A structural failure occurred at the Al-Karkara mine in the Nahr Atbara district of Kassala, Sudan.",
-      "The collapse was initiated by the mechanical failure of a ladder system within the mine shaft.",
-      "Casualty counts are reported between 30 and 43 deceased individuals.",
-      "The Sudanese Mineral Resources Company has initiated an investigation into the structural integrity failure."
-    ],
-    "divergence": [
-      "Reuters reports a minimum of 30 fatalities based on government sources, while AFP reports at least 43 fatalities.",
-      "The Sudanese Mineral Resources Company claims that all trapped miners were rescued, a narrative that conflicts with the high death toll reported by news agencies, suggesting a potential effort to minimize the operational failure of the site's safety protocols."
-    ],
-    "sources": [
-      {
-        "id": "art_1797875272828_cinge",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Sudan drone attack kills more than 40 civilians, says MSF"
-      },
-      {
-        "id": "art_1797875276681_6vyvu",
-        "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Sudan gold mine collapse kills at least 30 people"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
@@ -13254,194 +13526,6 @@
         "url": "https://www.foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
         "source": "fox",
         "title": "Iran unveils new ‘troop killer’ drones, including US weapon look-alike, expert warns"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "2e59bc821bd6f51a",
-    "topic_label": "Supreme Court Oral Arguments Regarding Asylum Status Revocation and Green Card Eligibility",
-    "event_window_start": "2026-12-01T15:00:34.000Z",
-    "event_window_end": "2026-12-01T15:00:34.000Z",
-    "article_ids": [
-      "art_1796137753574_idphb",
-      "art_1796137754115_iqmll"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-politics"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-01T22:04:46.040Z",
-    "updated_at": "2026-12-01T22:04:46.040Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Judicial / Diplomacy",
-    "synthesis": "During Supreme Court oral arguments, Justice Clarence Thomas engaged in questioning regarding the eligibility of individuals to receive green cards after their asylum status has been revoked. Thomas utilized an analogy comparing the revocation of asylum to a disbarred attorney losing the authority to practice before the court, challenging the legal standing of the petitioner's argument for continued status eligibility.",
-    "consensus": [
-      "Supreme Court oral arguments were held regarding asylum status and green card eligibility.",
-      "Justice Clarence Thomas used a hypothetical scenario about a disbarred attorney during the proceedings.",
-      "The core legal question involves whether individuals who lose asylum status remain eligible for permanent residency."
-    ],
-    "divergence": [
-      "Both Fox News and Fox Politics provide identical, syndicated reporting, showing zero variation in framing or content.",
-      "The coverage focuses exclusively on the rhetorical framing of Justice Thomas's questioning, omitting technical details of the underlying legal statutes or the opposing counsel's specific counter-arguments."
-    ],
-    "sources": [
-      {
-        "id": "art_1796137753574_idphb",
-        "url": "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy",
-        "source": "fox",
-        "title": "Clarence Thomas dismantles lawyer’s sweeping asylum claim with biting courtroom analogy"
-      },
-      {
-        "id": "art_1796137754115_iqmll",
-        "url": "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy",
-        "source": "fox-politics",
-        "title": "Clarence Thomas dismantles lawyer’s sweeping asylum claim with biting courtroom analogy"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "fc386a6587c23fb8",
-    "topic_label": "Reported Mortality of Public Figures and Entertainment Industry Personnel",
-    "event_window_start": "2026-11-30T23:20:45.000Z",
-    "event_window_end": "2026-12-01T15:00:05.000Z",
-    "article_ids": [
-      "art_1796137754651_ry3ol",
-      "art_1796137756381_m5qbh",
-      "art_1796137756912_jywv2",
-      "art_1796137759627_u7mwi",
-      "art_1796137760720_jz82p",
-      "art_1796084093285_o2wom",
-      "art_1796084093803_9oh08"
-    ],
-    "source_ids": [
-      "fox"
-    ],
-    "article_count": 7,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-01T22:04:46.040Z",
-    "updated_at": "2026-12-01T22:04:46.040Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Social / Entertainment",
-    "synthesis": "Recent reports indicate the deaths of multiple public figures including musician Mike Love, professional wrestler Jermain Haley (Bronson Reed), and Denver Broncos assistant coach Jamar Cain. The reports cite 'sudden passing' or general medical emergencies without specific forensic causes of death for these individuals. Additionally, industry-related activities in professional sports and country music continue to operate, with WWE coverage focusing on memorialization protocols and music charts reflecting ongoing consumption patterns.",
-    "consensus": [
-      "Mike Love died at age 85 in Malibu.",
-      "Jermain Haley (Bronson Reed) died at age 38.",
-      "Jamar Cain died at age 46.",
-      "WWE provided a 10-bell salute for Bronson Reed during a pre-show event."
-    ],
-    "divergence": [
-      "Fox News provided detailed reporting on the specific administrative and social responses to these deaths, framing them within the context of celebrity and sports industry coverage.",
-      "The sources vary in their documentation of medical events; Fox News explicitly uses emergency responder radio traffic to characterize the death of Mike Love, while the deaths of Jamar Cain and Bronson Reed are reported via institutional announcements without disclosed clinical causes."
-    ],
-    "sources": [
-      {
-        "id": "art_1796137754651_ry3ol",
-        "url": "https://www.foxnews.com/entertainment/beach-boys-singer-mike-love-battled-cousin-brian-wilson-multimillion-dollar-lawsuits-before-death",
-        "source": "fox",
-        "title": "Beach Boys singer Mike Love battled cousin Brian Wilson in multimillion-dollar lawsuits before death"
-      },
-      {
-        "id": "art_1796137756381_m5qbh",
-        "url": "https://www.foxnews.com/outkick-sports/wwe-avoids-outright-bronson-reed-tribute-raw-stars-subtly-remember-late-wrestler",
-        "source": "fox",
-        "title": "WWE avoids outright Bronson Reed tribute on 'Raw' as stars subtly remember late wrestler"
-      },
-      {
-        "id": "art_1796137756912_jywv2",
-        "url": "https://www.foxnews.com/outkick-sports/late-broncos-assistant-coach-wife-speaks-out-after-his-death-nothing-was-different",
-        "source": "fox",
-        "title": "Late Broncos assistant coach's wife speaks out after his death: 'Nothing was different'"
-      },
-      {
-        "id": "art_1796137759627_u7mwi",
-        "url": "https://www.foxnews.com/outkick-sports/nfl-fans-confused-cowboys-cheerleader-dating-eagles-cooper-dejean-stunned-spears-fan-fights",
-        "source": "fox",
-        "title": "NFL fans are confused by Cowboys cheerleader dating Eagles' Cooper DeJean, stunned Spears & fan fights"
-      },
-      {
-        "id": "art_1796137760720_jz82p",
-        "url": "https://www.foxnews.com/outkick-culture/choosin-texas-extends-billboard-hot-100-record-30-weeks-langley-domination-continues",
-        "source": "fox",
-        "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues"
-      },
-      {
-        "id": "art_1796084093285_o2wom",
-        "url": "https://www.foxnews.com/entertainment/jennifer-lopez-ignites-backlash-over-relationship-advice-after-four-failed-marriages-please-stop",
-        "source": "fox",
-        "title": "Jennifer Lopez ignites backlash over relationship advice after four failed marriages: ‘Please stop’"
-      },
-      {
-        "id": "art_1796084093803_9oh08",
-        "url": "https://www.foxnews.com/food-drink/trader-joes-holiday-mini-tote-bags-spark-backlash-shoppers-slam-new-designs",
-        "source": "fox",
-        "title": "Trader Joe’s holiday mini tote bags spark backlash as shoppers slam new designs"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "069f17dcf416eb7c",
-    "topic_label": "Arson Attacks on Christian Churches in Taybeh and Aboud",
-    "event_window_start": "2026-12-01T13:46:27.000Z",
-    "event_window_end": "2026-12-01T14:52:25.000Z",
-    "article_ids": [
-      "art_1796137755310_i7546",
-      "art_1796137763967_xk0f6"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-01T22:04:46.040Z",
-    "updated_at": "2026-12-01T22:04:46.040Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Terrorism / Infrastructure",
-    "synthesis": "Israeli extremists conducted arson attacks against Christian church infrastructure in the Palestinian villages of Taybeh and Aboud, West Bank. Perpetrators utilized accelerants to ignite structural fires and applied Hebrew-language graffiti featuring 'revenge' and 'religious war' slogans. The physical assault resulted in significant structural damage to at least one facility. Israeli security services have initiated a criminal investigation into the arson and vandalism events, which occurred during the Christmas holiday period.",
-    "consensus": [
-      "Arson attacks occurred at two churches in the West Bank villages of Taybeh and Aboud.",
-      "Hebrew graffiti reading 'revenge' and 'religious war' was identified at the scenes.",
-      "CCTV footage corroborates the physical act of ignition by unknown individuals.",
-      "One church sustained heavy structural damage."
-    ],
-    "divergence": [
-      "Al Jazeera frames the attacks as part of systemic 'settler pogroms' and explicitly attributes the acts to 'Israeli settlers,' emphasizing perceived state negligence.",
-      "BBC reports the incidents with more focus on the US Ambassador’s specific condemnation and the statements of Israeli government officials, while identifying the perpetrators as 'Israeli extremists' rather than settlers.",
-      "Al Jazeera omits the specific details of the graffiti slogans and the CCTV evidence provided in the BBC reporting.",
-      "BBC omits the broader context of historical/long-term settler violence dynamics cited by Al Jazeera."
-    ],
-    "sources": [
-      {
-        "id": "art_1796137755310_i7546",
-        "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israeli settler attacks on churches in the occupied West Bank: What we know"
-      },
-      {
-        "id": "art_1796137763967_xk0f6",
-        "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
