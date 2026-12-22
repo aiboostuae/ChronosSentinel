@@ -1,5 +1,286 @@
 [
   {
+    "cluster_id": "5adaa2017e817dd0",
+    "topic_label": "First Kinetic Employment of Ukrainian FP-7 Ballistic Missile",
+    "event_window_start": "2026-12-22T20:37:56.000Z",
+    "event_window_end": "2026-12-22T20:04:03.000Z",
+    "article_ids": [
+      "art_1797972478911_51hte",
+      "art_1797972479538_0kcdi"
+    ],
+    "source_ids": [
+      "bbc",
+      "fox"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T23:58:38.140Z",
+    "updated_at": "2026-12-22T23:58:38.140Z",
+    "region_tag": "global",
+    "severity": "HIGH",
+    "incident_type": "Ballistic",
+    "synthesis": "The Ukrainian government, via President Volodymyr Zelenskyy, announced the first combat deployment of a domestically produced ballistic missile designated as the FP-7. The system was utilized in a kinetic strike against a Russian military target. The event marks the introduction of an indigenously manufactured long-range ballistic capability into the ongoing conflict, intended to operate as a functional equivalent to the U.S.-supplied ATACMS munitions.",
+    "consensus": [
+      "Ukrainian President Zelenskyy confirmed the first combat use of a domestic ballistic missile designated 'FP-7'.",
+      "The FP-7 missile was deployed against a Russian military target.",
+      "The Ukrainian government claims the strike was successful and 100% effective."
+    ],
+    "divergence": [
+      "Fox News frames the system as an 'ATACMS rival' and explicitly utilizes the '100% effective' claim as an editorialized headline.",
+      "BBC provides additional context regarding the broader strategic environment, specifically mentioning concurrent attacks on bridges and the scheduled ceasefires, which Fox News omits.",
+      "Fox News utilizes inflammatory, pro-Ukrainian rhetoric ('unleashes', 'ATACMS rival'), whereas the BBC maintains a more neutral descriptive tone regarding the weapon's development."
+    ],
+    "sources": [
+      {
+        "id": "art_1797972478911_51hte",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "What we know about Ukraine's new ballistic missile"
+      },
+      {
+        "id": "art_1797972479538_0kcdi",
+        "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+        "source": "fox",
+        "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "60237ebf8d999f99",
+    "topic_label": "Dhi Qar Vehicle Drone Strike and Fatalities",
+    "event_window_start": "2026-12-22T10:54:11.000Z",
+    "event_window_end": "2026-12-22T16:35:18.000Z",
+    "article_ids": [
+      "art_1797972481169_0rbky",
+      "art_1797950933698_gbldf",
+      "art_1797950934248_nhnmo",
+      "art_1797950935366_o202c"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 4,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T23:58:38.140Z",
+    "updated_at": "2026-12-22T23:58:38.140Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Aviation / Military Strike",
+    "synthesis": "On Monday, a drone strike executed against a moving vehicle on a highway in the Dhi Qar province of southern Iraq resulted in the destruction of the vehicle and the death of four individuals. The deceased include three Iranian nationals and one senior commander affiliated with the Kataib Hezbollah militia. The remains of the Iranian nationals have been repatriated to Iran via the Shalamcheh border crossing. The United States has been accused by Iranian government officials and the Kataib Hezbollah militia of conducting the strike, while a report from Axios citing an anonymous American official indicates US involvement.",
+    "consensus": [
+      "A drone strike occurred in Dhi Qar province, Iraq, on Monday.",
+      "The strike targeted and destroyed a vehicle on the Basra-Baghdad highway.",
+      "Four individuals were killed: three Iranian nationals and one Iraqi national identified as a senior Kataib Hezbollah commander.",
+      "The bodies of the three Iranian nationals were transported to the Shalamcheh border crossing for repatriation.",
+      "Iran’s Ministry of Foreign Affairs and security leadership have formally accused the US of the strike and threatened retaliatory action."
+    ],
+    "divergence": [
+      "Al Jazeera focuses on the geopolitical narrative regarding Iraq's attempt to limit Iranian-backed militia influence.",
+      "BBC incorporates the specific identity of the Iraqi victim as a 'senior commander' of Kataib Hezbollah, which is less emphasized in other reports.",
+      "US official confirmation remains unsourced and unverified by official government channels, appearing only via secondary reporting (Axios) cited by the BBC.",
+      "Iranian state media rhetoric characterizes the strike as a 'terrorist attack' and 'blatant violation of sovereignty', while the BBC and Al Jazeera frame these as diplomatic statements rather than established facts."
+    ],
+    "sources": [
+      {
+        "id": "art_1797972481169_0rbky",
+        "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?"
+      },
+      {
+        "id": "art_1797950933698_gbldf",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Iran blames US for deadly drone strike in Iraq"
+      },
+      {
+        "id": "art_1797950934248_nhnmo",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Bodies of Iranians killed in drone strike arrive in Iran"
+      },
+      {
+        "id": "art_1797950935366_o202c",
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "35818b7c207509f9",
+    "topic_label": "Middle East Diplomatic Alignment and Security Escalation",
+    "event_window_start": "2026-12-22T05:00:41.000Z",
+    "event_window_end": "2026-12-22T15:06:08.000Z",
+    "article_ids": [
+      "art_1797972482280_q0k0e",
+      "art_1797972483699_ny7ut",
+      "art_1797950935917_p3gbw",
+      "art_1797950937048_1ygx8",
+      "art_1797950939283_6j9ag",
+      "art_1797950941450_hh0zi",
+      "art_1797921933927_e4wwh"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc",
+      "fox"
+    ],
+    "article_count": 7,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T23:58:38.140Z",
+    "updated_at": "2026-12-22T23:58:38.140Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Diplomacy / Military Infrastructure",
+    "synthesis": "The geopolitical landscape is shifting as Israeli Prime Minister Gadi Eisenkot meets with US President Donald Trump in Florida to discuss regional security strategy, primarily concerning Iran. Concurrently, the US State Department has authorized a $12 billion sale of ballistic missile warning satellites and ground control infrastructure to Saudi Arabia. Tensions are exacerbated by a formal legal complaint filed by Iran against the United Arab Emirates at the UN Security Council, following admissions by an Emirati official regarding the UAE's role in supporting US and Israeli military operations against Iran.",
+    "consensus": [
+      "Gadi Eisenkot has replaced Benjamin Netanyahu as Prime Minister of Israel.",
+      "Prime Minister Eisenkot is meeting with President Donald Trump in Florida.",
+      "The US State Department approved a $12 billion arms sale of ballistic missile warning systems to Saudi Arabia.",
+      "Iran intends to refer the UAE to the UN Security Council regarding military involvement in strikes against Iran.",
+      "An Emirati advisor admitted to UAE participation in military operations against Iran."
+    ],
+    "divergence": [
+      "Al Jazeera frames the UAE admission as 'evidence of a violation of international law', whereas mainstream Western coverage focus primarily on the Eisenkot-Trump bilateral summit.",
+      "Al Jazeera explicitly links the US-Saudi arms sale to the 'conflict with the Yemen-based Houthis', while other reports focus on the broader context of Iran-aligned tensions.",
+      "BBC characterizes Eisenkot as 'less eager' than Netanyahu to resume military strikes against Iran, while Al Jazeera highlights Netanyahu's public advocacy for military action despite his departure from office."
+    ],
+    "sources": [
+      {
+        "id": "art_1797972482280_q0k0e",
+        "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US approves $12bn ballistic warning system sale to Saudi Arabia"
+      },
+      {
+        "id": "art_1797972483699_ny7ut",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News"
+      },
+      {
+        "id": "art_1797950935917_p3gbw",
+        "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes"
+      },
+      {
+        "id": "art_1797950937048_1ygx8",
+        "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends"
+      },
+      {
+        "id": "art_1797950939283_6j9ag",
+        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda"
+      },
+      {
+        "id": "art_1797950941450_hh0zi",
+        "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+        "source": "fox",
+        "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says"
+      },
+      {
+        "id": "art_1797921933927_e4wwh",
+        "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "34a2e1721d5148c4",
+    "topic_label": "Kinetic Strike on Gaza City and Concurrent Regional Developments",
+    "event_window_start": "2026-12-22T03:58:42.000Z",
+    "event_window_end": "2026-12-22T13:36:01.000Z",
+    "article_ids": [
+      "art_1797950933007_3keam",
+      "art_1797950943105_xpp98",
+      "art_1797950943657_zpus7",
+      "art_1797921931757_e2458",
+      "art_1797921936578_3eahs"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 5,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-22T23:58:38.140Z",
+    "updated_at": "2026-12-22T23:58:38.140Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Military Strike / Occupation Infrastructure",
+    "synthesis": "Israeli forces conducted a drone-launched missile strike on a civilian vehicle on Al Jalaa Street in Gaza City, resulting in at least three confirmed deaths and multiple injuries requiring medical evacuation. The strike occurred in a high-density area near commercial fuel vendors and municipal offices. Simultaneously, regional operations persist, including the mechanical demolition of residential infrastructure in Masafer Yatta, administrative detentions in the West Bank, and diplomatic movements involving European officials overseeing aid transit into the enclave.",
+    "consensus": [
+      "An Israeli drone launched a missile strike on a vehicle in Gaza City, resulting in at least three fatalities.",
+      "Israeli military forces carried out home demolitions in Masafer Yatta.",
+      "French Foreign Minister Jean-Noel Barrot entered the Gaza Strip accompanied by seven aid trucks.",
+      "Administrative detention of individuals continues in the West Bank.",
+      "Diplomatic engagement between EU officials and the new Israeli government is active regarding humanitarian aid and territorial policy."
+    ],
+    "divergence": [
+      "Al Jazeera framing characterizes the Israeli military actions as 'genocidal' and utilizes specific ideological descriptors regarding the motives of the new Israeli government.",
+      "The French Foreign Ministry's portrayal of the blockade being 'lifted' is characterized by Al Jazeera as a 'media stunt' based on the brevity of the official visit and the limitations of the aid convoy access.",
+      "The reports omit specific tactical data regarding the identity of the targets in the Gaza City vehicle strike, focusing on the civilian status of the area rather than military justification."
+    ],
+    "sources": [
+      {
+        "id": "art_1797950933007_3keam",
+        "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli drone strike kills three in central Gaza"
+      },
+      {
+        "id": "art_1797950943105_xpp98",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli students shave heads in solidarity with detained Palestinian"
+      },
+      {
+        "id": "art_1797950943657_zpus7",
+        "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs"
+      },
+      {
+        "id": "art_1797921931757_e2458",
+        "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Palestine Weekly: New Israeli government talks change, but attacks continue"
+      },
+      {
+        "id": "art_1797921936578_3eahs",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Palestinian man saves puppy after Israeli demolition"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "f0f18f72725015fd",
     "topic_label": "Targeted Lethal Drone Strike on Kataib Hezbollah Vehicle in Dhi Qar Province",
     "event_window_start": "2026-12-21T21:05:29.000Z",
@@ -13365,266 +13646,5 @@
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "c25e6f052cc5f866",
-    "topic_label": "US Defense Budget Advocacy and Pentagon Personnel Stability",
-    "event_window_start": "2026-12-03T15:01:31.000Z",
-    "event_window_end": "2026-12-04T08:41:23.000Z",
-    "article_ids": [
-      "art_1796375338842_8c088",
-      "art_1796375339383_no03l",
-      "art_1796375339945_zv1ju",
-      "art_1796313194690_29qxk",
-      "art_1796313200158_9f7tk"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-politics",
-      "defensenews",
-      "aljazeera"
-    ],
-    "article_count": 5,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-04T10:09:37.523Z",
-    "updated_at": "2026-12-04T10:09:37.523Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Diplomacy / Military Administration",
-    "synthesis": "The US administration is currently engaged in a dual-track effort to secure a $1.5 trillion defense budget increase via a signed letter of support from 20 four-star officers while simultaneously maintaining public internal stability regarding the tenure of Secretary of Defense Pete Hegseth. Parallel to these administrative efforts, the Department of Defense is shifting its focus toward cybersecurity hardening for operational technology and weapon systems, while the Army is refining recruiting protocols to prioritize technical specialists in precision fires, unmanned systems, and air defense.",
-    "consensus": [
-      "A letter dated Dec. 3 signed by 20 four-star officers advocates for a $1.5 trillion defense budget.",
-      "President Trump has issued a public statement confirming the retention of Secretary of Defense Pete Hegseth.",
-      "The Department of Defense is prioritizing the cybersecurity of operational technology and weapon systems.",
-      "The US Army is transitioning recruitment strategies toward specialized occupational fields including precision fires and unmanned systems."
-    ],
-    "divergence": [
-      "Fox News and Fox Politics frame the '80 Star Letter' as a primary justification for defense spending, focusing on the request for funds.",
-      "Al Jazeera frames the administration's activity around the political stability of the Pentagon leadership following media reports of potential firing.",
-      "Defense News focuses exclusively on technical and bureaucratic shifts in cybersecurity policy and Army recruitment standards, omitting the political messaging surrounding the budget and the Secretary of Defense's status."
-    ],
-    "sources": [
-      {
-        "id": "art_1796375338842_8c088",
-        "url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
-        "source": "fox",
-        "title": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request"
-      },
-      {
-        "id": "art_1796375339383_no03l",
-        "url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
-        "source": "fox-politics",
-        "title": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request"
-      },
-      {
-        "id": "art_1796375339945_zv1ju",
-        "url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-        "source": "defensenews",
-        "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology"
-      },
-      {
-        "id": "art_1796313194690_29qxk",
-        "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth"
-      },
-      {
-        "id": "art_1796313200158_9f7tk",
-        "url": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
-        "source": "defensenews",
-        "title": "US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "e4a49b566cb2a73c",
-    "topic_label": "Strait of Hormuz Maritime Blockade and Kinetic Targeting",
-    "event_window_start": "2026-12-03T14:56:18.000Z",
-    "event_window_end": "2026-12-04T06:48:59.000Z",
-    "article_ids": [
-      "art_1796375346116_ubihp",
-      "art_1796375347227_t4yq9",
-      "art_1796375349504_1rbr5",
-      "art_1796313202359_q8wbd"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 4,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-04T10:09:37.523Z",
-    "updated_at": "2026-12-04T10:09:37.523Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Maritime / Infrastructure",
-    "synthesis": "Following February military strikes initiated by the United States and Israel against Iranian territory, Iranian military forces established an active blockade of the Strait of Hormuz. The blockade is enforced through the utilization of missiles, drones, and naval mines against commercial maritime traffic. The physical result is the cessation of standard oil and gas transit through the waterway and the confirmed targeting of at least 150 commercial vessels, fundamentally disrupting global energy logistics.",
-    "consensus": [
-      "A blockade of the Strait of Hormuz is in effect.",
-      "At least 150 commercial vessels have been targeted in the waterway.",
-      "Iran is utilizing missiles, drones, and mines to enforce the blockade.",
-      "Military strikes were conducted by the United States and Israel against Iran in February."
-    ],
-    "divergence": [
-      "Al Jazeera frames the Iranian actions as reactive responses to prior US-Israeli strikes, while omitting specific Iranian naval directives or individual engagement rules.",
-      "Al Jazeera utilizes the term 'genocidal war' regarding Gaza, which is a political characterization rather than a neutral kinetic description of the humanitarian and conflict status.",
-      "Al Jazeera reports on internal UK parliamentary lobbying, which functions as a peripheral political reaction to the broader regional conflict rather than a direct kinetic event."
-    ],
-    "sources": [
-      {
-        "id": "art_1796375346116_ubihp",
-        "url": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israeli settlers want to rid the Holy Land of Christians"
-      },
-      {
-        "id": "art_1796375347227_t4yq9",
-        "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "In Gaza, quail farming becomes a lifeline for families trying to survive"
-      },
-      {
-        "id": "art_1796375349504_1rbr5",
-        "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war"
-      },
-      {
-        "id": "art_1796313202359_q8wbd",
-        "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "4f8a7aac94a716ec",
-    "topic_label": "LATACC2 European Battlefield Sensor Integration Project Commencement",
-    "event_window_start": "2026-12-03T15:22:11.000Z",
-    "event_window_end": "2026-12-03T15:25:17.000Z",
-    "article_ids": [
-      "art_1796313196322_neqz3",
-      "art_1796313197438_rs8d5"
-    ],
-    "source_ids": [
-      "fox",
-      "defensenews"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-04T10:09:37.523Z",
-    "updated_at": "2026-12-04T10:09:37.523Z",
-    "region_tag": "global",
-    "severity": "MODERATE",
-    "incident_type": "Defense / Infrastructure",
-    "synthesis": "The European Union has transitioned the Land Tactical Collaborative Combat project (LATACC2) into its second phase, following a November multi-national live fire test involving eight nations. Led by the French defense contractor Thales and backed by €45 million in European Defence Fund capital, the initiative focuses on standardizing data exchange between disparate national tactical sensors to unify battlefield targeting capabilities. The project is currently scheduled to operate through November 2030 to address fragmentation in European military command structures.",
-    "consensus": [
-      "LATACC2 entered its second phase on December 1, 2023.",
-      "The project is led by Thales and funded by the European Defence Fund with a €45 million budget.",
-      "A live field test involving eight nations occurred in November to demonstrate sensor interoperability.",
-      "The project objective is to integrate battlefield sensor data across national forces."
-    ],
-    "divergence": [
-      "DefenseNews emphasizes the strategic implication of accelerating the sensor-to-shooter loop and notes the operational challenge of 30 fractured national command chains.",
-      "Fox News provided no coverage of this event, as its report was limited to unrelated aerospace material science development."
-    ],
-    "sources": [
-      {
-        "id": "art_1796313196322_neqz3",
-        "url": "https://www.foxnews.com/tech/new-space-armor-stops-debris-traveling-16100-mph",
-        "source": "fox",
-        "title": "New space armor stops debris traveling at 16,100 mph"
-      },
-      {
-        "id": "art_1796313197438_rs8d5",
-        "url": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/",
-        "source": "defensenews",
-        "title": "EU project to link battlefield sensors advances after 8-nation live test"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "470af82a80adac2c",
-    "topic_label": "Fallback Synthesis",
-    "event_window_start": "2026-12-03T01:30:22.000Z",
-    "event_window_end": "2026-12-02T23:26:31.000Z",
-    "article_ids": [
-      "art_1796313190641_x62g4",
-      "art_1796313191307_ry9jw",
-      "art_1796313191858_t5weg",
-      "art_1796313192498_zviwn",
-      "art_1796313193051_0fgx1"
-    ],
-    "source_ids": [
-      "fox-us",
-      "bbc",
-      "aljazeera",
-      "fox-politics"
-    ],
-    "article_count": 5,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-03T19:16:23.141Z",
-    "updated_at": "2026-12-03T19:16:23.141Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "System",
-    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
-    "consensus": [
-      "Fallback activated."
-    ],
-    "divergence": [
-      "No comparative data."
-    ],
-    "sources": [
-      {
-        "id": "art_1796313190641_x62g4",
-        "url": "https://www.foxnews.com/us/army-review-says-every-effort-made-prevent-casualties-fatal-iranian-drone-strike-troops-cite-gaps",
-        "source": "fox-us",
-        "title": "Army review says 'every effort' was made to prevent casualties in fatal Iranian drone strike; troops cite gaps"
-      },
-      {
-        "id": "art_1796313191307_ry9jw",
-        "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Watch: Moment drone strike hits near Kyiv Opera House"
-      },
-      {
-        "id": "art_1796313191858_t5weg",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
-      },
-      {
-        "id": "art_1796313192498_zviwn",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Four injured in Riyadh after Houthi missile intercepted"
-      },
-      {
-        "id": "art_1796313193051_0fgx1",
-        "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
-        "source": "fox-politics",
-        "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns"
-      }
-    ],
-    "model_used": "deterministic-fallback"
   }
 ]
