@@ -1,5 +1,355 @@
 [
   {
+    "cluster_id": "f97c3c8f22ceadc2",
+    "topic_label": "Ballistic Missile Strike on Kyiv Following Ceasefire Expiration",
+    "event_window_start": "2026-12-25T23:21:36.000Z",
+    "event_window_end": "2026-12-26T03:26:31.000Z",
+    "article_ids": [
+      "art_1798267351862_m3xp9",
+      "art_1798267353027_19hn3",
+      "art_1798245768240_qfxnd"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 3,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T10:43:05.973Z",
+    "updated_at": "2026-12-26T10:43:05.973Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Ballistic",
+    "synthesis": "Following the expiration of a 48-hour US-brokered truce at 21:01 GMT on Friday, Russian forces conducted a ballistic missile strike targeting Kyiv. Local authorities confirmed multiple explosions occurring approximately one hour after the ceasefire window ended. The strikes resulted in localized damage to infrastructure, confirmed by reports of power and water service disruptions in the capital. The kinetic action signifies a resumption of high-intensity bombardment against civilian urban centers.",
+    "consensus": [
+      "A 48-hour Christmas ceasefire expired at 21:01 GMT on Friday.",
+      "Ballistic missile strikes occurred in Kyiv approximately one hour after the truce ended.",
+      "Mayor Vitali Klitschko confirmed explosions and urged residents to shelter.",
+      "Infrastructure damage occurred, resulting in power and water outages.",
+      "No immediate reports of human casualties."
+    ],
+    "divergence": [
+      "Al Jazeera emphasizes the broader geopolitical context of three planned holiday ceasefires, whereas the BBC focuses on the failure of the specific 48-hour window to extend.",
+      "The BBC explicitly mentions mutual accusations of ceasefire violations during the 48-hour period, which is omitted in the Al Jazeera summaries.",
+      "Al Jazeera provides specific local timestamps (12:11 am local time) for the strikes, while the BBC uses more general temporal references."
+    ],
+    "sources": [
+      {
+        "id": "art_1798267351862_m3xp9",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Kyiv attacked by missiles as Christmas ceasefire ends"
+      },
+      {
+        "id": "art_1798267353027_19hn3",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor"
+      },
+      {
+        "id": "art_1798245768240_qfxnd",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "50c27f8e87495e84",
+    "topic_label": "Fallback Synthesis",
+    "event_window_start": "2026-12-25T23:15:50.000Z",
+    "event_window_end": "2026-12-26T02:38:16.000Z",
+    "article_ids": [
+      "art_1798267352459_lluig",
+      "art_1798267353660_5l5ak",
+      "art_1798267357742_j9qzf",
+      "art_1798245770511_ylllx"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox"
+    ],
+    "article_count": 4,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T10:43:05.973Z",
+    "updated_at": "2026-12-26T10:43:05.973Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "System",
+    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
+    "consensus": [
+      "Fallback activated."
+    ],
+    "divergence": [
+      "No comparative data."
+    ],
+    "sources": [
+      {
+        "id": "art_1798267352459_lluig",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US warship spotted off Cuban coast as fears of a strike grow"
+      },
+      {
+        "id": "art_1798267353660_5l5ak",
+        "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+        "source": "fox",
+        "title": "Cuba braces for possible US military strike with air-raid drills, school exercises"
+      },
+      {
+        "id": "art_1798267357742_j9qzf",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US warship spotted near Cuba as military tensions escalate"
+      },
+      {
+        "id": "art_1798245770511_ylllx",
+        "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+        "source": "fox",
+        "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount"
+      }
+    ],
+    "model_used": "deterministic-fallback"
+  },
+  {
+    "cluster_id": "cf8d9116e5b90473",
+    "topic_label": "Mass Casualty Event from Landslides and Flash Flooding in Esmeraldas Province",
+    "event_window_start": "2026-12-26T03:31:11.000Z",
+    "event_window_end": "2026-12-26T06:13:54.000Z",
+    "article_ids": [
+      "art_1798267354822_hsnpq",
+      "art_1798267362933_50yc2",
+      "art_1798267364061_nifu1"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 3,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T10:43:05.973Z",
+    "updated_at": "2026-12-26T10:43:05.973Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Natural Disaster",
+    "synthesis": "Heavy precipitation in Northern Ecuador on Thursday and Friday triggered lethal landslides and significant flash flooding, resulting in at least 17 confirmed fatalities in the Esmeraldas and Atacames cantons. The physical impact includes widespread destruction of residential property, obstruction of regional transit corridors due to debris and structural failure of culverts, and the deployment of heavy machinery for search and recovery operations. The incident occurs within the context of a government-declared national state of emergency regarding extreme El Niño climate conditions.",
+    "consensus": [
+      "At least 17 deaths confirmed in Esmeraldas province.",
+      "Casualties caused by landslides and flooding following heavy rains on Thursday and Friday.",
+      "Infrastructure damage includes blocked roads, collapsed culverts, and destroyed housing.",
+      "The Government of Ecuador has issued a nationwide state of emergency due to El Niño.",
+      "Minister of Infrastructure Roberto Luque is coordinating recovery and debris removal."
+    ],
+    "divergence": [
+      "BBC highlights the concurrent death toll from a separate flash flood in San Vicente (19 dead) to emphasize the broader climatic impact, which Al Jazeera excludes from the primary casualty reporting of the Esmeraldas event.",
+      "Al Jazeera focuses on the specific ministerial oversight and deployment of relief, whereas the BBC frames the narrative around the intensity of the El Niño phenomenon compared to historical climate records."
+    ],
+    "sources": [
+      {
+        "id": "art_1798267354822_hsnpq",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "17 people killed in landslides and floods in Ecuador"
+      },
+      {
+        "id": "art_1798267362933_50yc2",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides"
+      },
+      {
+        "id": "art_1798267364061_nifu1",
+        "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "17 dead in Ecuador after El Nino-linked floods and landslides"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "3d26ac3206b00f5c",
+    "topic_label": "US Winter Storm Infrastructure and Aviation Disruption",
+    "event_window_start": "2026-12-25T12:38:55.000Z",
+    "event_window_end": "2026-12-25T18:59:08.000Z",
+    "article_ids": [
+      "art_1798231562960_wmllp",
+      "art_1798231563486_g3p6u",
+      "art_1798211749214_um93a",
+      "art_1798211752951_6vorm"
+    ],
+    "source_ids": [
+      "fox",
+      "fox-us",
+      "bbc",
+      "aljazeera"
+    ],
+    "article_count": 4,
+    "source_count": 4,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T10:43:05.973Z",
+    "updated_at": "2026-12-26T10:43:05.973Z",
+    "region_tag": "global",
+    "severity": "MODERATE",
+    "incident_type": "Infrastructure",
+    "synthesis": "An extensive winter storm system impacting the United States has caused widespread infrastructure failure and transportation disruption. Meteorological conditions characterized by high winds, snow, and rain have resulted in over 239,000 power grid outages, primarily concentrated on the East Coast. Aviation operations have sustained significant kinetic disruption, with the FAA mandating ground stops at major hubs including JFK, LaGuardia, and Newark due to wind gusts exceeding 97 km/h. FlightAware telemetry confirms hundreds of daily cancellations and thousands of delays cumulatively affecting national and international transit capacity.",
+    "consensus": [
+      "Winter storm system causing major transit and utility disruptions across the US.",
+      "Power outages affecting approximately 239,000 customers.",
+      "FlightAware data confirms hundreds of flight cancellations and thousands of delays.",
+      "FAA implemented ground stops at major New York City area airports due to high winds.",
+      "National Weather Service issued warnings for the Great Lakes and eastern US regions."
+    ],
+    "divergence": [
+      "Fox focuses on the disruption volume specifically on Christmas Day, emphasizing the impact on holiday travelers.",
+      "BBC highlights the specific grid failure metrics (239,000 customers) and geographical distribution of power outages.",
+      "Al Jazeera provides detailed meteorological telemetry, specifically noting wind gust speeds at 97 km/h, and specifies the FAA-mandated operational halts at New York area airports."
+    ],
+    "sources": [
+      {
+        "id": "art_1798231562960_wmllp",
+        "url": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day",
+        "source": "fox",
+        "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day"
+      },
+      {
+        "id": "art_1798231563486_g3p6u",
+        "url": "https://www.foxnews.com/us/storms-force-hundreds-us-flight-cancellations-nearly-1900-delays-christmas-day",
+        "source": "fox-us",
+        "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day"
+      },
+      {
+        "id": "art_1798211749214_um93a",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day"
+      },
+      {
+        "id": "art_1798211752951_6vorm",
+        "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "acadeddcf8cffaf9",
+    "topic_label": "Regional Conflict and Domestic Political Shift in Levant and Iran",
+    "event_window_start": "2026-12-25T12:05:58.000Z",
+    "event_window_end": "2026-12-26T06:26:45.000Z",
+    "article_ids": [
+      "art_1798267354272_8m38v",
+      "art_1798267355372_6il7e",
+      "art_1798267358865_8rxdl",
+      "art_1798267359419_sbjx1",
+      "art_1798231552294_cvb63",
+      "art_1798231555150_5bp1p",
+      "art_1798231564044_rg4xu",
+      "art_1798211745841_yaimx",
+      "art_1798211754583_2utaw"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 9,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T10:43:05.973Z",
+    "updated_at": "2026-12-26T10:43:05.973Z",
+    "region_tag": "middle-east",
+    "severity": "HIGH",
+    "incident_type": "Military / Geopolitical",
+    "synthesis": "The Middle East is currently defined by active kinetic warfare and internal political restructuring. The United States and Israel are engaged in a state of declared war and blockade against Iran. In Israel, Gadi Eisenkot has assumed the premiership following a parliamentary vote, initiating a return to mandatory security briefings for opposition leader Benjamin Netanyahu. In Lebanon, the security and political dominance of Hezbollah is being contested by the state government, leading to public unrest and power-sharing volatility. Concurrently, Israeli military forces are conducting sustained aerial strikes resulting in physical destruction across the Gaza Strip.",
+    "consensus": [
+      "Israel is currently conducting aerial strikes in the Gaza Strip.",
+      "Gadi Eisenkot is the Prime Minister of Israel as of December 10.",
+      "A formal state of war exists between Iran, the United States, and Israel.",
+      "Hezbollah is facing challenges to its political and domestic influence in Lebanon.",
+      "The Israeli government has reinstated mandatory security briefings for the opposition leader."
+    ],
+    "divergence": [
+      "Al Jazeera's reports on the Iran conflict utilize the term 'siege' while describing the broader geopolitical friction as a 'war' involving the US and Israel.",
+      "Reporting on Lebanese internal affairs categorizes Hezbollah's response to government pressure as 'challenging the government's moves' through street mobilization.",
+      "Al Jazeera frames the Israeli military actions in Gaza as 'widespread destruction' without detailing specific tactical military objectives or casualty figures."
+    ],
+    "sources": [
+      {
+        "id": "art_1798267354272_8m38v",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "War and inflation define uncertain future prospects for Iranians"
+      },
+      {
+        "id": "art_1798267355372_6il7e",
+        "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Government versus Hezbollah: Can Lebanon’s political system change?"
+      },
+      {
+        "id": "art_1798267358865_8rxdl",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse"
+      },
+      {
+        "id": "art_1798267359419_sbjx1",
+        "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Eisenkot to restore regular briefings for opposition head Netanyahu"
+      },
+      {
+        "id": "art_1798231552294_cvb63",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli strikes leave widespread destruction across Gaza"
+      },
+      {
+        "id": "art_1798231555150_5bp1p",
+        "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?"
+      },
+      {
+        "id": "art_1798231564044_rg4xu",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base"
+      },
+      {
+        "id": "art_1798211745841_yaimx",
+        "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing"
+      },
+      {
+        "id": "art_1798211754583_2utaw",
+        "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "3043b200dbb32c8a",
     "topic_label": "Termination of Christmas Ceasefire and Escalation of Russian Conscription",
     "event_window_start": "2026-12-25T03:58:01.000Z",
@@ -13777,292 +14127,6 @@
         "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
         "source": "aljazeera",
         "title": "South Africa probing teen’s flight to Hong Kong without documents check"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "8a47416131feb963",
-    "topic_label": "Airstrike on Al-Mawasi Displacement Tent",
-    "event_window_start": "2026-12-12T12:44:39.000Z",
-    "event_window_end": "2026-12-12T14:58:44.000Z",
-    "article_ids": [
-      "art_1797103789121_5cu7g",
-      "art_1797103790327_zv0ez"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-12T20:11:44.029Z",
-    "updated_at": "2026-12-12T20:11:44.029Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Military Strike",
-    "synthesis": "An Israeli kinetic air strike on a displacement tent in Al-Mawasi, southern Gaza, resulted in the deaths of two adults, identified as 37-year-old Rawya Abu Musa and 38-year-old Tawfiq Abu Musa. Following the strike, medical personnel at Nasser Hospital performed an emergency post-mortem caesarean section to extract the couple's fetus. The infant survived the procedure but remains in critical condition under neonatal intensive care.",
-    "consensus": [
-      "An Israeli air strike occurred in Al-Mawasi, southern Gaza.",
-      "Rawya Abu Musa and Tawfiq Abu Musa were killed in the strike.",
-      "Medical staff performed an emergency caesarean section on the deceased mother.",
-      "The infant survived the delivery and is currently in neonatal intensive care in critical condition."
-    ],
-    "divergence": [
-      "Al Jazeera focuses on the displacement context, omitting the potential target identity of the husband.",
-      "BBC mentions the specific identity of the husband (Tawfiq Abu Musa) and cites the local belief that he was the intended target of the strike.",
-      "BBC includes broader political context regarding Israeli leadership changes (Gadi Eisenkot's tenure) not mentioned in the Al Jazeera text."
-    ],
-    "sources": [
-      {
-        "id": "art_1797103789121_5cu7g",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother"
-      },
-      {
-        "id": "art_1797103790327_zv0ez",
-        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "0a0efb013093c3d2",
-    "topic_label": "Multiple Detonation Events at Prva Iskra Munitions Facility",
-    "event_window_start": "2026-12-12T17:59:21.000Z",
-    "event_window_end": "2026-12-12T18:15:40.000Z",
-    "article_ids": [
-      "art_1797103797896_aqvln",
-      "art_1797103798969_g1uys",
-      "art_1797103800528_56l4x"
-    ],
-    "source_ids": [
-      "bbc"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-12T20:11:44.029Z",
-    "updated_at": "2026-12-12T20:11:44.029Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Industrial Infrastructure / Explosives Detonation",
-    "synthesis": "At 03:14 local time on Saturday, a series of at least 10 explosions occurred at the Prva Iskra explosives manufacturing facility in Barič, Serbia. The events triggered seismic activity measured at 2.8 magnitude. The kinetic impact resulted in 11 confirmed fatalities, over 1,700 injuries, widespread structural destruction in the surrounding residential area, and forced mass evacuations. The Serbian government has declared a state of emergency and a period of three days of national mourning; the cause remains under investigation, with state officials noting the possibility of sabotage.",
-    "consensus": [
-      "Location of event: Prva Iskra factory, Barič, Serbia",
-      "Time of event: 03:14 local time (02:14 GMT) on Saturday",
-      "Casualties: 11 fatalities confirmed",
-      "Injuries: Over 1,700 individuals injured",
-      "Instrument: High-energy explosive detonations (10+ events within 15 minutes)",
-      "Infrastructure impact: Significant destruction of residential property, seismic activity recorded at 2.8 magnitude",
-      "Administrative response: State of emergency declared and mass evacuation order issued"
-    ],
-    "divergence": [
-      "The BBC report attributes the casualty numbers and status updates to Prime Minister Đuro Macut, while also citing acting Defence Minister Bratislav Gašić regarding the potential for sabotage, highlighting a lack of definitive causal explanation from state authorities.",
-      "Variations in injury count range from 'more than 1,700' to 'nearly 1,800', reflecting ongoing updates from local emergency management during the recovery phase."
-    ],
-    "sources": [
-      {
-        "id": "art_1797103797896_aqvln",
-        "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700"
-      },
-      {
-        "id": "art_1797103798969_g1uys",
-        "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes"
-      },
-      {
-        "id": "art_1797103800528_56l4x",
-        "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "3cad967251625799",
-    "topic_label": "Milwaukee Islamic Dawah Center Armed Attack",
-    "event_window_start": "2026-12-12T01:25:30.000Z",
-    "event_window_end": "2026-12-12T01:35:57.000Z",
-    "article_ids": [
-      "art_1797047419907_bfims",
-      "art_1797047420986_w9ii8"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-12T04:39:14.604Z",
-    "updated_at": "2026-12-12T04:39:14.604Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Terrorism / Active Shooter",
-    "synthesis": "A 19-year-old male perpetrator executed an armed assault on the Islamic Dawah Center in Milwaukee, Wisconsin, on Friday at approximately 13:15 local time. The assailant, equipped with military-grade body armor and a helmet, arrived via vehicle and opened fire on worshippers gathered for prayer, resulting in one fatality and one injury. The assailant livestreamed the assault. The event concluded when an armed bystander engaged the perpetrator with lethal fire, resulting in the death of the shooter.",
-    "consensus": [
-      "A 19-year-old gunman committed a shooting attack at the Milwaukee Islamic Dawah Center on Friday at 13:15 local time.",
-      "The perpetrator utilized military-style body armor and a helmet.",
-      "Two victims were shot; one died, one sustained injuries.",
-      "The perpetrator was killed by an armed civilian.",
-      "The attack was livestreamed by the assailant."
-    ],
-    "divergence": [
-      "BBC characterizes the armed bystander as 'heroic', a subjective moral judgment not supported by kinetic analysis.",
-      "Al Jazeera omits the specific age of the shooter, the fact that the shooter was killed, and the presence of neo-Nazi iconography (swastika) on the shooter's gear, focusing instead on the witness perspective.",
-      "The BBC report includes the specific hate-symbol imagery (swastika) which is omitted in the Al Jazeera summary."
-    ],
-    "sources": [
-      {
-        "id": "art_1797047419907_bfims",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Eyewitness recounts surviving the Milwaukee mosque shooting"
-      },
-      {
-        "id": "art_1797047420986_w9ii8",
-        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "598dbd5f8fa16ab7",
-    "topic_label": "Kinetic Strikes on Passenger Buses and Kyiv Vehicle-Borne Improvised Explosive Device",
-    "event_window_start": "2026-12-11T21:15:44.000Z",
-    "event_window_end": "2026-12-11T22:21:56.000Z",
-    "article_ids": [
-      "art_1797047409570_k2r25",
-      "art_1797047410135_s5m4k"
-    ],
-    "source_ids": [
-      "bbc",
-      "aljazeera"
-    ],
-    "article_count": 2,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-12T04:39:14.604Z",
-    "updated_at": "2026-12-12T04:39:14.604Z",
-    "region_tag": "global",
-    "severity": "CRITICAL",
-    "incident_type": "Ballistic / Terrorism",
-    "synthesis": "Russian forces conducted a kinetic strike on a passenger bus in Zaporizhzhia, resulting in 20 confirmed civilian fatalities and 11 injuries. A secondary strike on another minibus in the same city resulted in 5 fatalities. Concurrently, a vehicle-borne improvised explosive device (VBIED) detonated in Kyiv, killing three senior military officers. Total confirmed fatalities across these events are 29, with ongoing discussions regarding potential temporary ceasefire arrangements involving the US, Russia, and Ukraine.",
-    "consensus": [
-      "A Russian-origin strike on a passenger bus in Zaporizhzhia killed 20 people and injured 11.",
-      "A separate strike on a minibus in Zaporizhzhia resulted in 5 fatalities.",
-      "A car bomb detonation in Kyiv resulted in the deaths of three senior military officers.",
-      "Total reported fatalities across the combined events equal 29."
-    ],
-    "divergence": [
-      "BBC explicitly mentions the car bomb incident and the specific targeting of senior military officers, whereas Al Jazeera omits the Kyiv VBIED and focuses exclusively on the Zaporizhzhia bus strikes.",
-      "BBC provides political context regarding ceasefire negotiations with the US President, which Al Jazeera excludes from their reporting."
-    ],
-    "sources": [
-      {
-        "id": "art_1797047409570_k2r25",
-        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
-      },
-      {
-        "id": "art_1797047410135_s5m4k",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "6506ed537cae1181",
-    "topic_label": "US Federal Funding Extension Legislation",
-    "event_window_start": "2026-12-12T02:16:56.000Z",
-    "event_window_end": "2026-12-12T19:21:06.000Z",
-    "article_ids": [
-      "art_1797103790921_dc70x",
-      "art_1797047413923_du3yx",
-      "art_1797047414457_9eeuo",
-      "art_1797047416595_hp4y5"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox",
-      "fox-politics",
-      "bbc"
-    ],
-    "article_count": 4,
-    "source_count": 4,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-12T20:11:44.029Z",
-    "updated_at": "2026-12-12T20:11:44.029Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Diplomacy",
-    "synthesis": "The United States Congress passed a continuing resolution to extend federal funding to prevent the expiration of agency budgets. The House of Representatives approved the measure with a 344-74 vote, followed by an 82-14 vote in the Senate. President Donald Trump signed the legislation into law. The funding package ensures the operation of federal agencies until March 2027, with specific provisions for veterans' affairs and military construction extending through September 30.",
-    "consensus": [
-      "The US House of Representatives passed a funding bill with a vote of 344-74.",
-      "The US Senate passed the funding bill with a vote of 82-14.",
-      "President Trump signed the continuing resolution into law.",
-      "The legislation prevents a federal government shutdown.",
-      "Funding for federal agencies is extended until mid-March."
-    ],
-    "divergence": [
-      "Al Jazeera frames the event as a standard legislative achievement, focusing on the aversion of a shutdown.",
-      "Fox News and Fox Politics frame the legislative process as chaotic, using rhetoric from Rep. Tom McClintock to characterize the procedure as a 'high school prank.'",
-      "BBC provides specific detail on the funding duration (March 19) and includes specific agency funding categories like military construction, which are omitted by other sources.",
-      "Al Jazeera reports the extension duration as 'March 2027' while other sources report it as 'mid-March' or '19 March', suggesting a discrepancy in reporting or terminology regarding the stopgap measure."
-    ],
-    "sources": [
-      {
-        "id": "art_1797103790921_dc70x",
-        "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Trump signs spending bill, averting last-minute government shutdown"
-      },
-      {
-        "id": "art_1797047413923_du3yx",
-        "url": "https://www.foxnews.com/politics/high-school-prank-thats-plan-mcclintock-says-congress-rams-through-spending-bill",
-        "source": "fox",
-        "title": "A high school prank: 'That's the plan,' McClintock says as Congress rams through spending bill"
-      },
-      {
-        "id": "art_1797047414457_9eeuo",
-        "url": "https://www.foxnews.com/politics/high-school-prank-thats-plan-mcclintock-says-congress-rams-through-spending-bill",
-        "source": "fox-politics",
-        "title": "A high school prank: 'That's the plan,' McClintock says as Congress rams through spending bill"
-      },
-      {
-        "id": "art_1797047416595_hp4y5",
-        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Senate passes funding bill to avert US government shutdown"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
