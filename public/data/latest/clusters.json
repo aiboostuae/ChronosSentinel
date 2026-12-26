@@ -1,5 +1,535 @@
 [
   {
+    "cluster_id": "08c1588c1c7b2682",
+    "topic_label": "Russian Ballistic Missile and Drone Strikes on Kyiv Infrastructure",
+    "event_window_start": "2026-12-25T20:18:38.000Z",
+    "event_window_end": "2026-12-26T13:06:43.000Z",
+    "article_ids": [
+      "art_1798293115119_ie8if",
+      "art_1798267351862_m3xp9",
+      "art_1798267353027_19hn3",
+      "art_1798245768240_qfxnd",
+      "art_1798231554555_8diug"
+    ],
+    "source_ids": [
+      "fox",
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 5,
+    "source_count": 3,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "global",
+    "severity": "CRITICAL",
+    "incident_type": "Ballistic / Infrastructure",
+    "synthesis": "Following the expiration of a 48-hour US-brokered Christmas ceasefire at 23:01 Kyiv time on Friday, Russian forces executed a coordinated kinetic strike on Kyiv utilizing ballistic missiles and drones. The attack targeted municipal utility infrastructure, resulting in localized power and water outages and at least 14 casualties, including one confirmed fatality. Ukrainian municipal authorities confirmed multiple explosions and initiated air raid protocols for the civilian population.",
+    "consensus": [
+      "A 48-hour US-brokered ceasefire expired at 23:01 Kyiv time on Friday.",
+      "Russian forces launched missile and drone strikes on Kyiv approximately one hour after the ceasefire expired.",
+      "Municipal infrastructure, including heating, power, and water facilities, sustained damage.",
+      "Mayor Vitali Klitschko issued emergency shelter orders via Telegram."
+    ],
+    "divergence": [
+      "Fox reports a specific casualty count of 14, including one death, whereas BBC and Al Jazeera reported no immediate casualty information at the time of their respective publications.",
+      "Al Jazeera's analytical coverage frames the event within the context of psychological anticipation of renewed attacks, whereas Fox frames the event as a direct, aggressive retaliation immediately following the truce.",
+      "BBC emphasizes the existence of mutual accusations regarding truce violations throughout the 48-hour window, which is omitted from the direct reporting by other outlets."
+    ],
+    "sources": [
+      {
+        "id": "art_1798293115119_ie8if",
+        "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+        "source": "fox",
+        "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends"
+      },
+      {
+        "id": "art_1798267351862_m3xp9",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Kyiv attacked by missiles as Christmas ceasefire ends"
+      },
+      {
+        "id": "art_1798267353027_19hn3",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor"
+      },
+      {
+        "id": "art_1798245768240_qfxnd",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+      },
+      {
+        "id": "art_1798231554555_8diug",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "49ca8fa3c37f0dbf",
+    "topic_label": "Fallback Synthesis",
+    "event_window_start": "2026-12-25T18:45:31.000Z",
+    "event_window_end": "2026-12-26T13:13:59.000Z",
+    "article_ids": [
+      "art_1798293118620_xaqr8",
+      "art_1798293122949_isulg",
+      "art_1798267358865_8rxdl",
+      "art_1798267359419_sbjx1",
+      "art_1798231552294_cvb63",
+      "art_1798231564044_rg4xu"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox"
+    ],
+    "article_count": 6,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "middle-east",
+    "severity": "LOW",
+    "incident_type": "System",
+    "synthesis": "Automated deterministic fallback summary due to AI provider failure.",
+    "consensus": [
+      "Fallback activated."
+    ],
+    "divergence": [
+      "No comparative data."
+    ],
+    "sources": [
+      {
+        "id": "art_1798293118620_xaqr8",
+        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl"
+      },
+      {
+        "id": "art_1798293122949_isulg",
+        "url": "https://www.foxnews.com/media/nonpartisan-push-stop-fast-food-anti-israel-tiktok-myths-infecting-congress",
+        "source": "fox",
+        "title": "Inside a nonpartisan push to stop 'fast food' anti-Israel TikTok myths from infecting Congress"
+      },
+      {
+        "id": "art_1798267358865_8rxdl",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse"
+      },
+      {
+        "id": "art_1798267359419_sbjx1",
+        "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Eisenkot to restore regular briefings for opposition head Netanyahu"
+      },
+      {
+        "id": "art_1798231552294_cvb63",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Israeli strikes leave widespread destruction across Gaza"
+      },
+      {
+        "id": "art_1798231564044_rg4xu",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base"
+      }
+    ],
+    "model_used": "deterministic-fallback"
+  },
+  {
+    "cluster_id": "f71f2ba76a453e0c",
+    "topic_label": "Deployment of USS Hershel 'Woody' Williams off Cuban Coast",
+    "event_window_start": "2026-12-25T23:15:50.000Z",
+    "event_window_end": "2026-12-26T13:32:25.000Z",
+    "article_ids": [
+      "art_1798293117537_362qp",
+      "art_1798293124148_ndtfb",
+      "art_1798267352459_lluig",
+      "art_1798267353660_5l5ak",
+      "art_1798267357742_j9qzf",
+      "art_1798245770511_ylllx"
+    ],
+    "source_ids": [
+      "fox",
+      "aljazeera"
+    ],
+    "article_count": 6,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "global",
+    "severity": "MODERATE",
+    "incident_type": "Maritime / Military Maneuvers",
+    "synthesis": "The US Navy expeditionary sea base USS Hershel 'Woody' Williams was documented by civilian witnesses operating 12km from the coast of Playa Covarrubias, Cuba, on Christmas Eve. The vessel, designed for special operations support, helicopter deployment, and command-and-control missions, was identified via AIS tracking data and verified by Reuters. Concurrently, the Cuban government has increased state readiness through civil defense exercises, including air-raid drills and troop deployments, citing a perceived threat of imminent kinetic action by the United States.",
+    "consensus": [
+      "The USS Hershel 'Woody' Williams (ESB-4) was sighted 12km off the coast of Playa Covarrubias, Cuba.",
+      "The vessel's identity and location were verified via cruise ship passenger video and maritime tracking data.",
+      "The Cuban government has conducted military and civil defense exercises, including drills for air-raid preparedness."
+    ],
+    "divergence": [
+      "Fox News frames the naval presence as a catalyst for immediate 'invasion fears' and links the movement to potential imminent executive orders for military intervention.",
+      "Al Jazeera emphasizes the geopolitical narrative by positioning the ship movement within the broader context of a multi-year pressure campaign by the Trump administration to topple the Cuban government.",
+      "Fox News includes reports on '1,000 territorial defense exercises' across the country, providing more granular detail on Cuban domestic military mobilization compared to the Al Jazeera coverage."
+    ],
+    "sources": [
+      {
+        "id": "art_1798293117537_362qp",
+        "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+        "source": "fox",
+        "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount"
+      },
+      {
+        "id": "art_1798293124148_ndtfb",
+        "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "As the US threatens Cuba, what are the possible scenarios?"
+      },
+      {
+        "id": "art_1798267352459_lluig",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US warship spotted off Cuban coast as fears of a strike grow"
+      },
+      {
+        "id": "art_1798267353660_5l5ak",
+        "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+        "source": "fox",
+        "title": "Cuba braces for possible US military strike with air-raid drills, school exercises"
+      },
+      {
+        "id": "art_1798267357742_j9qzf",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "US warship spotted near Cuba as military tensions escalate"
+      },
+      {
+        "id": "art_1798245770511_ylllx",
+        "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+        "source": "fox",
+        "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "80c1a0647906aaaf",
+    "topic_label": "Escalation of Kinetic and Cyber Threats between US and Iran",
+    "event_window_start": "2026-12-25T19:15:48.000Z",
+    "event_window_end": "2026-12-26T12:38:46.000Z",
+    "article_ids": [
+      "art_1798293123578_vadc5",
+      "art_1798267354272_8m38v",
+      "art_1798245773236_di9to",
+      "art_1798245779336_5gib7",
+      "art_1798231555150_5bp1p",
+      "art_1798231560705_vpcaj"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "fox"
+    ],
+    "article_count": 6,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Military / Cyber Warfare",
+    "synthesis": "The United States and Iran are currently engaged in active state-level warfare characterized by a multi-modal blockade and threats of infrastructure destruction. The US is maintaining a naval blockade on Iranian oil exports and claims neutralization of Iranian conventional air and naval capabilities. Iran, through the IRGC, has explicitly threatened to conduct kinetic or cyber attacks targeting US artificial intelligence infrastructure in response to military pressure. Simultaneously, on-the-ground stability in Baghdad is deteriorating, with Iran-aligned militant group Kataib Hezbollah issuing tactical displacement orders to residents near the US Embassy, prompting a heavy deployment of Iraqi internal security forces to prevent further militant encroachment.",
+    "consensus": [
+      "The US and Iran are in an ongoing state of war.",
+      "The US is enforcing a naval blockade preventing Iranian sea-borne oil exports.",
+      "The IRGC has issued direct threats to destroy US-linked AI infrastructure.",
+      "Kataib Hezbollah has issued an order for residents to evacuate a 250-meter radius around the US Embassy in Baghdad.",
+      "The Iraqi Interior Ministry has ordered a total mobilization of security forces in Baghdad in response to militia activity."
+    ],
+    "divergence": [
+      "Al Jazeera focuses on the social and economic impact on Iranian civilians while framing the conflict as a 'siege' or 'blockade' impacting future prospects.",
+      "The reporting frames the US stance as unilateral dominance while highlighting Iranian state claims of continued oil exports through 'alternative routes' despite international tracking data showing a halt.",
+      "There is a notable shift in reporting from battlefield assessments of destroyed air/naval forces to cyber-warfare capabilities against AI centers."
+    ],
+    "sources": [
+      {
+        "id": "art_1798293123578_vadc5",
+        "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats"
+      },
+      {
+        "id": "art_1798267354272_8m38v",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "War and inflation define uncertain future prospects for Iranians"
+      },
+      {
+        "id": "art_1798245773236_di9to",
+        "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?"
+      },
+      {
+        "id": "art_1798245779336_5gib7",
+        "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "How is Iran exporting oil despite the US naval blockade?"
+      },
+      {
+        "id": "art_1798231555150_5bp1p",
+        "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?"
+      },
+      {
+        "id": "art_1798231560705_vpcaj",
+        "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+        "source": "fox",
+        "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "cf8d9116e5b90473",
+    "topic_label": "Mass Casualty Event from Landslides and Flash Flooding in Esmeraldas Province",
+    "event_window_start": "2026-12-26T03:31:11.000Z",
+    "event_window_end": "2026-12-26T06:13:54.000Z",
+    "article_ids": [
+      "art_1798267354822_hsnpq",
+      "art_1798267362933_50yc2",
+      "art_1798267364061_nifu1"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 3,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T10:43:05.973Z",
+    "updated_at": "2026-12-26T10:43:05.973Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Infrastructure / Natural Disaster",
+    "synthesis": "Heavy precipitation in Northern Ecuador on Thursday and Friday triggered lethal landslides and significant flash flooding, resulting in at least 17 confirmed fatalities in the Esmeraldas and Atacames cantons. The physical impact includes widespread destruction of residential property, obstruction of regional transit corridors due to debris and structural failure of culverts, and the deployment of heavy machinery for search and recovery operations. The incident occurs within the context of a government-declared national state of emergency regarding extreme El Niño climate conditions.",
+    "consensus": [
+      "At least 17 deaths confirmed in Esmeraldas province.",
+      "Casualties caused by landslides and flooding following heavy rains on Thursday and Friday.",
+      "Infrastructure damage includes blocked roads, collapsed culverts, and destroyed housing.",
+      "The Government of Ecuador has issued a nationwide state of emergency due to El Niño.",
+      "Minister of Infrastructure Roberto Luque is coordinating recovery and debris removal."
+    ],
+    "divergence": [
+      "BBC highlights the concurrent death toll from a separate flash flood in San Vicente (19 dead) to emphasize the broader climatic impact, which Al Jazeera excludes from the primary casualty reporting of the Esmeraldas event.",
+      "Al Jazeera focuses on the specific ministerial oversight and deployment of relief, whereas the BBC frames the narrative around the intensity of the El Niño phenomenon compared to historical climate records."
+    ],
+    "sources": [
+      {
+        "id": "art_1798267354822_hsnpq",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "17 people killed in landslides and floods in Ecuador"
+      },
+      {
+        "id": "art_1798267362933_50yc2",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides"
+      },
+      {
+        "id": "art_1798267364061_nifu1",
+        "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "17 dead in Ecuador after El Nino-linked floods and landslides"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "84c737510c489ba2",
+    "topic_label": "Homicide of Sbahle Mpisane in Brixton, Johannesburg",
+    "event_window_start": "2026-12-25T19:26:38.000Z",
+    "event_window_end": "2026-12-26T13:42:22.000Z",
+    "article_ids": [
+      "art_1798293116446_gt167",
+      "art_1798231559122_o07do"
+    ],
+    "source_ids": [
+      "aljazeera",
+      "bbc"
+    ],
+    "article_count": 2,
+    "source_count": 2,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Homicide",
+    "synthesis": "Sbahle Mpisane, a 33-year-old fitness personality, was discovered deceased in the Brixton suburb of Johannesburg on December 24. Forensic indicators confirm death by multiple stab wounds. Law enforcement agencies have detained one person of interest for interrogation to determine if the location of discovery was the primary crime scene or a secondary site for body disposal.",
+    "consensus": [
+      "Sbahle Mpisane (33) is deceased.",
+      "The body was found in the Brixton suburb of Johannesburg.",
+      "Cause of death identified as stabbing.",
+      "Police have identified and are interrogating a person of interest."
+    ],
+    "divergence": [
+      "Aljazeera identifies the discovery date as Christmas Eve (December 24).",
+      "BBC reports the discovery date as Thursday, conflicting with Aljazeera's timeline.",
+      "Aljazeera asserts the victim was found stabbed to death, omitting the ongoing police investigation regarding the potential secondary nature of the crime scene mentioned by the BBC."
+    ],
+    "sources": [
+      {
+        "id": "art_1798293116446_gt167",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "South African fitness influencer Sbahle Mpisane found stabbed to death"
+      },
+      {
+        "id": "art_1798231559122_o07do",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "source": "bbc",
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "ad3281c59b3c53ee",
+    "topic_label": "Bundibugyo Ebola Outbreak in DR Congo",
+    "event_window_start": "2026-12-25T20:51:52.000Z",
+    "event_window_end": "2026-12-26T11:35:49.000Z",
+    "article_ids": [
+      "art_1798293127028_oyumv",
+      "art_1798245778778_xdap6"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 2,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "middle-east",
+    "severity": "CRITICAL",
+    "incident_type": "Biological / Public Health",
+    "synthesis": "An ongoing outbreak of the Bundibugyo virus in the Democratic Republic of the Congo has resulted in 13,946 confirmed infections and 7,021 fatalities, yielding a case-fatality ratio exceeding 50 percent. The virus, for which no approved vaccine or treatment exists, emerged in Ituri province on May 15. Currently, 870 patients are held in isolation facilities, while 3,921 individuals have recorded recovery.",
+    "consensus": [
+      "7,021 deaths recorded in the DRC.",
+      "13,946 total confirmed cases of Ebola.",
+      "The pathogen identified is the Bundibugyo virus.",
+      "No approved vaccine or curative treatment is currently available.",
+      "The outbreak is centered in Ituri province and began on May 15."
+    ],
+    "divergence": [
+      "Al Jazeera's report titled 'Christmas gifts bring cheer' omits specific mortality data and technical clinical details found in the primary ministry data dispatch.",
+      "The first Al Jazeera report provides specific ministry data on the case-fatality ratio and current isolation patient count, whereas the second report utilizes lower, deprecated mortality figures.",
+      "Discrepancies in total casualty figures exist between the two Al Jazeera pieces (6,800 vs 7,021), indicating reporting lags or inconsistent sourcing within the same outlet."
+    ],
+    "sources": [
+      {
+        "id": "art_1798293127028_oyumv",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Ebola death toll surpasses 7,000 in DR Congo"
+      },
+      {
+        "id": "art_1798245778778_xdap6",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Christmas gifts bring cheer to children with Ebola in DR Congo"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
+    "cluster_id": "abe54011cd7f7847",
+    "topic_label": "Closure of Al Jazeera Islamabad Bureau by Pakistani Authorities",
+    "event_window_start": "2026-12-25T18:23:08.000Z",
+    "event_window_end": "2026-12-25T21:58:09.000Z",
+    "article_ids": [
+      "art_1798245773802_j6qxn",
+      "art_1798231556765_xuc75",
+      "art_1798231565652_z7cxi"
+    ],
+    "source_ids": [
+      "aljazeera"
+    ],
+    "article_count": 3,
+    "source_count": 1,
+    "qualification_status": "qualified",
+    "qualification_score": 0.9,
+    "primary_geography": null,
+    "topic_type": null,
+    "created_at": "2026-12-26T16:50:11.421Z",
+    "updated_at": "2026-12-26T16:50:11.421Z",
+    "region_tag": "middle-east",
+    "severity": "MODERATE",
+    "incident_type": "Infrastructure / Diplomacy",
+    "synthesis": "Pakistani government authorities physically shuttered the Al Jazeera media bureau in Islamabad, supported by a deployment of 15 police and security personnel. This enforcement action follows persistent technical disruptions to the network's digital and satellite broadcasts, which began on December 5, 2026. The state-mandated closure was precipitated by governmental dissatisfaction regarding the network's coverage of an armed attack on a mining facility in Balochistan that resulted in eight fatalities. The bureau remains currently closed.",
+    "consensus": [
+      "The Pakistani Ministry of Information and Broadcasting ordered the closure of the Al Jazeera Islamabad bureau.",
+      "A team of 15 police and security personnel physically executed the closure of the office.",
+      "Al Jazeera's broadcast and web accessibility within Pakistan has been disrupted since December 5, 2026.",
+      "The government cited coverage of an armed attack on a Balochistan mining facility as the primary catalyst for the shutdown."
+    ],
+    "divergence": [
+      "Al Jazeera frames the event as an 'escalation against press freedom' and a violation of journalistic independence.",
+      "The Pakistani government characterizes the closure as a response to 'serious concern' over national security-related reporting.",
+      "Imtiaz Gul (Centre for Research and Security Studies) interprets the move as an indicator of state intolerance toward foreign media operations."
+    ],
+    "sources": [
+      {
+        "id": "art_1798245773802_j6qxn",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Analyst criticises closure of Al Jazeera in Pakistan"
+      },
+      {
+        "id": "art_1798231556765_xuc75",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Pakistan shuts Al Jazeera bureau in Islamabad"
+      },
+      {
+        "id": "art_1798231565652_z7cxi",
+        "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+        "source": "aljazeera",
+        "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau"
+      }
+    ],
+    "model_used": "gemini-3.1-flash-lite"
+  },
+  {
     "cluster_id": "f97c3c8f22ceadc2",
     "topic_label": "Ballistic Missile Strike on Kyiv Following Ceasefire Expiration",
     "event_window_start": "2026-12-25T23:21:36.000Z",
@@ -119,65 +649,6 @@
       }
     ],
     "model_used": "deterministic-fallback"
-  },
-  {
-    "cluster_id": "cf8d9116e5b90473",
-    "topic_label": "Mass Casualty Event from Landslides and Flash Flooding in Esmeraldas Province",
-    "event_window_start": "2026-12-26T03:31:11.000Z",
-    "event_window_end": "2026-12-26T06:13:54.000Z",
-    "article_ids": [
-      "art_1798267354822_hsnpq",
-      "art_1798267362933_50yc2",
-      "art_1798267364061_nifu1"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 3,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-26T10:43:05.973Z",
-    "updated_at": "2026-12-26T10:43:05.973Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Infrastructure / Natural Disaster",
-    "synthesis": "Heavy precipitation in Northern Ecuador on Thursday and Friday triggered lethal landslides and significant flash flooding, resulting in at least 17 confirmed fatalities in the Esmeraldas and Atacames cantons. The physical impact includes widespread destruction of residential property, obstruction of regional transit corridors due to debris and structural failure of culverts, and the deployment of heavy machinery for search and recovery operations. The incident occurs within the context of a government-declared national state of emergency regarding extreme El Niño climate conditions.",
-    "consensus": [
-      "At least 17 deaths confirmed in Esmeraldas province.",
-      "Casualties caused by landslides and flooding following heavy rains on Thursday and Friday.",
-      "Infrastructure damage includes blocked roads, collapsed culverts, and destroyed housing.",
-      "The Government of Ecuador has issued a nationwide state of emergency due to El Niño.",
-      "Minister of Infrastructure Roberto Luque is coordinating recovery and debris removal."
-    ],
-    "divergence": [
-      "BBC highlights the concurrent death toll from a separate flash flood in San Vicente (19 dead) to emphasize the broader climatic impact, which Al Jazeera excludes from the primary casualty reporting of the Esmeraldas event.",
-      "Al Jazeera focuses on the specific ministerial oversight and deployment of relief, whereas the BBC frames the narrative around the intensity of the El Niño phenomenon compared to historical climate records."
-    ],
-    "sources": [
-      {
-        "id": "art_1798267354822_hsnpq",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "17 people killed in landslides and floods in Ecuador"
-      },
-      {
-        "id": "art_1798267362933_50yc2",
-        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "Rescuers search for survivors after deadly Ecuador landslides"
-      },
-      {
-        "id": "art_1798267364061_nifu1",
-        "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "17 dead in Ecuador after El Nino-linked floods and landslides"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
   },
   {
     "cluster_id": "3d26ac3206b00f5c",
@@ -13670,463 +14141,6 @@
         "url": "https://www.foxnews.com/politics/chinese-3d-printers-us-nuclear-weapons-lab-pentagon-ban-foreign-tech-looms",
         "source": "fox-politics",
         "title": "Chinese 3D printers used at US nuclear weapons lab as Pentagon ban on foreign tech looms"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "133ce790dd85fed9",
-    "topic_label": "U.S. Border Patrol Zero-Release Milestone and Encounter Statistics",
-    "event_window_start": "2026-12-14T12:02:52.000Z",
-    "event_window_end": "2026-12-14T12:15:31.000Z",
-    "article_ids": [
-      "art_1797256286410_iowj5",
-      "art_1797256286948_n3q7j",
-      "art_1797256287490_aqy33",
-      "art_1797256288031_inexb"
-    ],
-    "source_ids": [
-      "fox",
-      "fox-politics"
-    ],
-    "article_count": 4,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-15T10:44:52.649Z",
-    "updated_at": "2026-12-15T10:44:52.649Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Border Security / Unilateral Dispatch",
-    "synthesis": "The U.S. Customs and Border Protection agency reports 19 consecutive months of zero border releases, a metric describing the absence of processed migrant releases from federal custody into the interior. Simultaneously, federal data indicates the lowest recorded start to a fiscal year for nationwide border encounters since the inception of combined tracking. These statistics, currently touted by administration supporters as the result of enforcement policy, reflect a cessation of the 'catch-and-release' practice as defined by the current administration.",
-    "consensus": [
-      "CBP reports 19 months without Border Patrol migrant releases.",
-      "Nationwide border encounter data for the start of the fiscal year is at a historical low since record keeping began.",
-      "Rep. Pat Fallon cites these metrics to argue for the efficacy of current executive enforcement strategies over legislative action."
-    ],
-    "divergence": [
-      "Unilateral exclusive dispatch via Fox. Mainstream syndicates (BBC/Reuters/AP) have not published corresponding coverage in this 24h window; evaluate for exclusive access or narrative embargo.",
-      "Source framing emphasizes a causal link between executive intent and operational success while omitting external variables such as regional migration shifts or third-party country transit policies that influence encounter rates."
-    ],
-    "sources": [
-      {
-        "id": "art_1797256286410_iowj5",
-        "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
-        "source": "fox",
-        "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility"
-      },
-      {
-        "id": "art_1797256286948_n3q7j",
-        "url": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
-        "source": "fox-politics",
-        "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility"
-      },
-      {
-        "id": "art_1797256287490_aqy33",
-        "url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
-        "source": "fox",
-        "title": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low"
-      },
-      {
-        "id": "art_1797256288031_inexb",
-        "url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
-        "source": "fox-politics",
-        "title": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "20e3f501a924e15c",
-    "topic_label": "Week 14 National Football League Game Results",
-    "event_window_start": "2026-12-14T12:02:28.000Z",
-    "event_window_end": "2026-12-14T13:10:44.000Z",
-    "article_ids": [
-      "art_1797256281812_v2nny",
-      "art_1797256283451_0hbkc",
-      "art_1797256288568_vf2ij"
-    ],
-    "source_ids": [
-      "fox"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-15T10:44:52.649Z",
-    "updated_at": "2026-12-15T10:44:52.649Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Sports / Entertainment",
-    "synthesis": "Professional football games occurred during Week 14 of the NFL season. Outcomes include the Chicago Bears defeating the Miami Dolphins 29-23, the Buffalo Bills defeating the Green Bay Packers 40-37, and the Seattle Seahawks defeating the New York Giants 38-10. Physical actions involved standard gameplay maneuvers, including touchdown passes, goal-line rushing attempts, and post-scoring social gesturing by players.",
-    "consensus": [
-      "Chicago Bears defeated the Miami Dolphins 29-23.",
-      "Buffalo Bills defeated the Green Bay Packers 40-37.",
-      "Seattle Seahawks defeated the New York Giants 38-10.",
-      "Josh Allen executed a fake Lambeau Leap gesture.",
-      "Sam Darnold completed five touchdown passes against the Giants."
-    ],
-    "divergence": [
-      "Fox Sports frames Caleb Williams' sideline demeanor as a focus point despite the team victory.",
-      "Fox Sports highlights Josh Allen's taunting behavior as a central narrative of the Buffalo-Green Bay match.",
-      "Fox Sports utilizes descriptive modifiers like 'brutal' and 'gaffe' to characterize New York Giants personnel performance."
-    ],
-    "sources": [
-      {
-        "id": "art_1797256281812_v2nny",
-        "url": "https://www.foxnews.com/outkick-sports/bears-caleb-williams-expresses-disappointment-highlight-reel-touchdown-vs-dolphins",
-        "source": "fox",
-        "title": "Bears' Caleb Williams expresses some disappointment in highlight-reel touchdown vs Dolphins"
-      },
-      {
-        "id": "art_1797256283451_0hbkc",
-        "url": "https://www.foxnews.com/outkick-sports/bills-josh-allen-fakes-lambeau-leap-taunts-packers-fans-scoring-clutch-touchdown",
-        "source": "fox",
-        "title": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fans after scoring clutch touchdown"
-      },
-      {
-        "id": "art_1797256288568_vf2ij",
-        "url": "https://www.foxnews.com/outkick-sports/jameis-winston-goal-line-gaffe-underscores-giants-poor-performance-loss-seahawks",
-        "source": "fox",
-        "title": "Jameis Winston's goal-line gaffe underscores Giants' poor performance in loss to Seahawks"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "a950e177d0041bc3",
-    "topic_label": "Categorical Analysis of Regional Geopolitical Reporting",
-    "event_window_start": "2026-12-13T06:06:10.000Z",
-    "event_window_end": "2026-12-13T06:28:21.000Z",
-    "article_ids": [
-      "art_1797150008836_9ed3x",
-      "art_1797150009392_b4am5",
-      "art_1797150009952_n35qn",
-      "art_1797150010507_nrhdx"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 4,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-14T00:14:18.947Z",
-    "updated_at": "2026-12-14T00:14:18.947Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Diplomacy / Commentary",
-    "synthesis": "The provided articles represent an aggregate of editorial commentary and localized political reporting regarding regional tensions. The physical actions described range from civil unrest in Lebanon involving Hezbollah supporters clashing with security forces over legal proceedings, to political maneuvering in the Israeli Knesset, and political analysis concerning Ansar Allah's governance in Yemen and US diplomatic rhetoric regarding West Bank violence. No singular kinetic event or synchronized crisis is identified across these distinct reports.",
-    "consensus": [
-      "Hezbollah supporters have engaged in protests in Lebanon for 12 consecutive days.",
-      "Protests in Lebanon were triggered by the referral of a truck explosives case to a special criminal court.",
-      "Gadi Eisenkot has formed an Israeli government cabinet without a Jewish parliamentary majority.",
-      "US Ambassador Mike Huckabee issued a statement characterizing the scale of violence between Palestinians and Israelis in the West Bank.",
-      "Mahdi al-Mashat has headed the Houthi-led Supreme Political Council in Yemen since 2018."
-    ],
-    "divergence": [
-      "Al Jazeera's coverage of Israeli politics frames the formation of the new government as an 'exclusion' of Palestinian citizens, focusing on the absence of political inclusion despite parliamentary reliance on Palestinian-aligned party support.",
-      "Al Jazeera's report on Mike Huckabee contrasts the ambassador's claims of relative violence against specific injury statistics (79 Palestinians injured vs 4 Israelis) to challenge the accuracy of the diplomatic statement.",
-      "The provided articles represent disparate political subjects rather than a single coherent incident, indicating these reports are editorial summaries rather than synchronized news coverage of a specific kinetic development."
-    ],
-    "sources": [
-      {
-        "id": "art_1797150008836_9ed3x",
-        "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "What the Houthis really want"
-      },
-      {
-        "id": "art_1797150009392_b4am5",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Hezbollah supporters protest in Lebanon for 12th straight day"
-      },
-      {
-        "id": "art_1797150009952_n35qn",
-        "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Israel’s new government seals the exclusion of Palestinian citizens"
-      },
-      {
-        "id": "art_1797150010507_nrhdx",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "e5ca1f9e8177d3f7",
-    "topic_label": "Unrelated Disparate News Cycles",
-    "event_window_start": "2026-12-13T03:12:04.000Z",
-    "event_window_end": "2026-12-13T06:34:03.000Z",
-    "article_ids": [
-      "art_1797150008247_5f30n",
-      "art_1797150016160_ouibt",
-      "art_1797150017032_2jaue",
-      "art_1797150017937_75mwp",
-      "art_1797150019107_pcz8n",
-      "art_1797150020793_8a68r",
-      "art_1797150021665_0bphs"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "fox",
-      "fox-politics"
-    ],
-    "article_count": 7,
-    "source_count": 3,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-14T00:14:18.947Z",
-    "updated_at": "2026-12-14T00:14:18.947Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Political / Domestic News",
-    "synthesis": "This analysis consolidates multiple unrelated reporting streams. Al Jazeera reports on the interior decoration choices of a US Senator involving an inert bomb casing. Fox News and related outlets report on the electoral outcomes of Louisiana Congressional runoff elections and electoral aftermath, specifically the victory of candidates Gabe Firment and Blake Miguez, alongside broader discourse on the 2026 midterm election results and party standings.",
-    "consensus": [
-      "Republican Gabe Firment defeated Democrat Pat Moore in Louisiana's 5th Congressional District runoff.",
-      "Republican Blake Miguez defeated Democrat Chauna Banks in Louisiana's 6th Congressional District runoff.",
-      "Associated Press verified the election results.",
-      "Senator James Lankford (R-OK) maintains a decorated inert bomb casing in his office."
-    ],
-    "divergence": [
-      "Al Jazeera focuses on Senator Lankford's choice of office decor, which is absent from Fox News reporting.",
-      "Fox News frames the election results within the context of 'midterm bloodbaths' and 'Trump country victories,' which Al Jazeera does not address.",
-      "The sources provided cover entirely separate domains of news (legislative office decor vs. regional election results) with no overlap in event narrative."
-    ],
-    "sources": [
-      {
-        "id": "art_1797150008247_5f30n",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "US Senator displays bomb casing decorated for Christmas"
-      },
-      {
-        "id": "art_1797150016160_ouibt",
-        "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
-        "source": "fox",
-        "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture"
-      },
-      {
-        "id": "art_1797150017032_2jaue",
-        "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
-        "source": "fox-politics",
-        "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture"
-      },
-      {
-        "id": "art_1797150017937_75mwp",
-        "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
-        "source": "fox",
-        "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown"
-      },
-      {
-        "id": "art_1797150019107_pcz8n",
-        "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
-        "source": "fox-politics",
-        "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown"
-      },
-      {
-        "id": "art_1797150020793_8a68r",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Vance warns against the rise of socialism in US"
-      },
-      {
-        "id": "art_1797150021665_0bphs",
-        "url": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first",
-        "source": "fox",
-        "title": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "010a17c9914383f3",
-    "topic_label": "Multinational Political and Immigration Policy Developments",
-    "event_window_start": "2026-12-13T04:13:21.000Z",
-    "event_window_end": "2026-12-13T05:32:43.000Z",
-    "article_ids": [
-      "art_1797150012187_zh02y",
-      "art_1797150012746_4z39l",
-      "art_1797150014996_38psw"
-    ],
-    "source_ids": [
-      "aljazeera",
-      "bbc"
-    ],
-    "article_count": 3,
-    "source_count": 2,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-14T00:14:18.947Z",
-    "updated_at": "2026-12-14T00:14:18.947Z",
-    "region_tag": "middle-east",
-    "severity": "LOW",
-    "incident_type": "Political / Diplomatic",
-    "synthesis": "Current events involve distinct, unrelated socio-political developments across three jurisdictions: Italian citizens are organizing demonstrations against the Meloni administration regarding economic policy; French political actor David Lisnard has scheduled a public campaign rally in Lyon to contest the presidency; and the United States Supreme Court is reviewing the legal framework of an immigration policy involving the deportation of non-citizens to third-party nations.",
-    "consensus": [
-      "Italian protesters are publicly demanding the resignation of the Meloni government.",
-      "David Lisnard is conducting a political campaign rally in Lyon with an expected attendance of 12,000.",
-      "The US Supreme Court is hearing oral arguments regarding the legality of third-country deportation programs."
-    ],
-    "divergence": [
-      "Al Jazeera frames the Italian protests as a reaction to systemic economic failure and wage stagnation.",
-      "Al Jazeera frames David Lisnard’s rally as a strategic maneuver within the established French electoral poll rankings.",
-      "BBC frames the US deportation program through the lens of personal migrant narratives and specific legal oversight, contrasting with the general political reporting of the other articles."
-    ],
-    "sources": [
-      {
-        "id": "art_1797150012187_zh02y",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Protests in Italy call for Meloni’s resignation over high cost of living"
-      },
-      {
-        "id": "art_1797150012746_4z39l",
-        "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "French right-wing mayor to hold first major presidential campaign rally"
-      },
-      {
-        "id": "art_1797150014996_38psw",
-        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-        "source": "bbc",
-        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "cb22336d5ebd698b",
-    "topic_label": "Analysis of Disparate Sports and Entertainment Media Reports",
-    "event_window_start": "2026-12-13T03:25:34.000Z",
-    "event_window_end": "2026-12-13T01:45:11.000Z",
-    "article_ids": [
-      "art_1797150006270_hy3we",
-      "art_1797150011631_u8cvu",
-      "art_1797150013854_ac15x",
-      "art_1797150019658_rylet"
-    ],
-    "source_ids": [
-      "fox"
-    ],
-    "article_count": 4,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-14T00:14:18.947Z",
-    "updated_at": "2026-12-14T00:14:18.947Z",
-    "region_tag": "global",
-    "severity": "LOW",
-    "incident_type": "Media Content Aggregation",
-    "synthesis": "The provided text fragments are unrelated news snippets from a single media source concerning various professional and collegiate athletic events. These include athlete personnel changes such as Drew Mestemaker declaring for the NFL Draft, athletic performance highlights including Alicia Tournebize's dunk at a college basketball game, and the results of a professional mixed martial arts event (UFC 335) involving Charles Oliveira and Diego Lopes. None of these reports describe a singular kinetic event or security incident.",
-    "consensus": [
-      "Drew Mestemaker has declared for the NFL Draft.",
-      "Alicia Tournebize completed a two-handed dunk during a college basketball game.",
-      "UFC 335 occurred at the T-Mobile Arena in Las Vegas.",
-      "Danny Ramirez and Fernando Mendoza are public figures referenced in separate entertainment and sports contexts."
-    ],
-    "divergence": [
-      "The source focuses exclusively on sports and entertainment content.",
-      "There is no shared narrative or event connection between the four provided text fragments; they are distinct, unrelated news items.",
-      "The source includes affiliate marketing links for sports betting, which functions as a secondary purpose to the reported information."
-    ],
-    "sources": [
-      {
-        "id": "art_1797150006270_hy3we",
-        "url": "https://www.foxnews.com/outkick-sports/avengers-doomsday-hero-finds-reason-dislike-raiders-qb-fernando-mendoza",
-        "source": "fox",
-        "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza"
-      },
-      {
-        "id": "art_1797150011631_u8cvu",
-        "url": "https://www.foxnews.com/outkick-sports/diego-lopes-defeats-charles-oliveira-brutal-first-round-knockout-ufc-335-main-event",
-        "source": "fox",
-        "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event"
-      },
-      {
-        "id": "art_1797150013854_ac15x",
-        "url": "https://www.foxnews.com/outkick-sports/south-carolina-tallest-player-alicia-tournebize-dunks-rare-womens-college-basketball-feat",
-        "source": "fox",
-        "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat"
-      },
-      {
-        "id": "art_1797150019658_rylet",
-        "url": "https://www.foxnews.com/outkick-sports/major-domino-falls-highly-touted-qb-class-oklahoma-state-drew-mestemaker-officially-enters-nfl-draft",
-        "source": "fox",
-        "title": "Major domino falls in highly touted QB class as Oklahoma State's Drew Mestemaker officially enters NFL Draft"
-      }
-    ],
-    "model_used": "gemini-3.1-flash-lite"
-  },
-  {
-    "cluster_id": "b9f7934f0ef5b769",
-    "topic_label": "Security Breach: Unauthorized Minor Access to Restricted Airside and International Flight at OR Tambo International Airport",
-    "event_window_start": "2026-12-13T04:37:08.000Z",
-    "event_window_end": "2026-12-13T06:59:45.000Z",
-    "article_ids": [
-      "art_1797150007002_ohi1s",
-      "art_1797150011069_qrs2b",
-      "art_1797150013301_y3mio"
-    ],
-    "source_ids": [
-      "aljazeera"
-    ],
-    "article_count": 3,
-    "source_count": 1,
-    "qualification_status": "qualified",
-    "qualification_score": 0.9,
-    "primary_geography": null,
-    "topic_type": null,
-    "created_at": "2026-12-14T00:14:18.947Z",
-    "updated_at": "2026-12-14T00:14:18.947Z",
-    "region_tag": "middle-east",
-    "severity": "CRITICAL",
-    "incident_type": "Aviation Security Breach",
-    "synthesis": "A 16-year-old individual successfully bypassed all mandatory passenger screening, immigration checkpoints, and boarding verification protocols at OR Tambo International Airport in Johannesburg on December 5. The subject accessed restricted airside zones and boarded an international flight bound for Hong Kong without a valid passport or ticket. The incident indicates a total failure of physical security, access control, and identity verification systems at a major international transit hub.",
-    "consensus": [
-      "A 16-year-old male breached security at OR Tambo International Airport on December 5.",
-      "The subject boarded an international flight to Hong Kong without undergoing document or identity checks.",
-      "The subject bypassed standard check-in and boarding procedures entirely.",
-      "Airports Company South Africa (ACSA) confirmed an investigation is underway but has not provided details on how the subject accessed restricted areas."
-    ],
-    "divergence": [
-      "Al Jazeera focuses on the procedural failure and the resulting investigation, omitting specific details on how the subject physically evaded ground crew during the boarding process.",
-      "The reporting frames the event as an 'incident' rather than a catastrophic failure of national border security and aviation infrastructure."
-    ],
-    "sources": [
-      {
-        "id": "art_1797150007002_ohi1s",
-        "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "Escaped tiger captured in India after eight-day search"
-      },
-      {
-        "id": "art_1797150011069_qrs2b",
-        "url": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "South Africa’s poorest pupils still learning under asbestos roofs"
-      },
-      {
-        "id": "art_1797150013301_y3mio",
-        "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
-        "source": "aljazeera",
-        "title": "South Africa probing teen’s flight to Hong Kong without documents check"
       }
     ],
     "model_used": "gemini-3.1-flash-lite"
